@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-11-28T17:58:06.842Z",
+  "updatedAt": "2026-11-28T21:36:49.450Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461672",
-      "titre": "Suite de l’examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs)",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-25T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
-      "organisateur": "PO420120"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31067",
-      "titre": "Suite de la discussion de la proposition de résolution européenne relative à la révision de la directive « Services de médias audiovisuels » et à la défense de l’exception culturelle européenne",
-      "type": "seance_type",
-      "dateDebut": "2026-11-25T20:30:00.000Z",
-      "dateFin": "2026-11-25T21:35:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDC461849",
       "titre": "nomination du bureau ;",

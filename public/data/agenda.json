@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-11-28T09:50:44.129Z",
+  "updatedAt": "2026-11-28T12:47:48.061Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461681",
-      "titre": "examen, ouvert à la presse, selon la procédure de législation en commission, de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaire français et à améliorer leur indemnisation (n° 2852) (M. Didier Le Gac et Mme Mereana Reid Arbelot, rapporteurs).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-25T10:00:00.000Z",
-      "dateFin": "2026-11-25T11:10:00.000Z",
-      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
-      "organisateur": "PO59046"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461626",
-      "titre": "nomination de rapporteurs sur le bilan annuel de l’application des lois en vue de la séance de contrôle du mercredi 3 février 2027.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-25T10:05:00.000Z",
-      "dateFin": "2026-11-25T11:15:00.000Z",
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419610"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461734",
-      "titre": "examen, en deuxième lecture, de la proposition de loi, rejetée par le Sénat, visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile (n° 162) (Mme Julie Laernoes, rapporteure).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-25T10:15:00.000Z",
-      "dateFin": "2026-11-25T11:05:00.000Z",
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461556",
-      "titre": "examen, ouvert à la presse, et vote sur les projets de loi suivants :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-25T10:15:00.000Z",
-      "dateFin": "2026-11-25T11:20:00.000Z",
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO59047"
-    },
     {
       "uid": "RUANR5L17S2027IDC461807",
       "titre": "audition du GDI Jérôme De Roquefeuil, directeur du Service de la Maintenance Industrielle Terrestre (SMITer)",

@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-11-30T03:57:55.648Z",
+  "updatedAt": "2026-11-30T15:01:32.497Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461799",
-      "titre": "audition de M. Thomas Gomart, directeur de l’Institut français des relations internationales",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-11-27T13:30:00.000Z",
-      "dateFin": "2026-11-27T14:30:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO885429"
-    },
     {
       "uid": "RUANR5L17S2027IDC461888",
       "titre": "audition de M. Chems Chkioua, directeur général de l’aviation civile.",

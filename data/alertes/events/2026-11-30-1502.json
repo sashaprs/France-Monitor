@@ -1,0 +1,49 @@
+{
+ "genere_le": "2026-11-30T15:02:39.103Z",
+ "evenements": [
+  {
+   "id": "dossier-statut:DLR5L17N51095:promulgue",
+   "type": "changement_etape",
+   "date": "2026-11-30T15:02:39.103Z",
+   "titre": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer — promulgué",
+   "detail": "Statut : « adopté » → « promulgué »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51095",
+   "dossier_id": "DLR5L17N51095",
+   "texte_matchable": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer Affaires économiques Christian Baptiste",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO419865B3419P0D1N000078",
+   "type": "nouvel_amendement",
+   "date": "2026-11-30T15:02:39.103Z",
+   "titre": "Amendement n° CD78 de Sylvie Ferrer (LFI-NFP) — ART. PREMIER",
+   "detail": "Par cet amendement, les député.es de la France insoumise proposent de renforcer la prévention des incendies en inscrivant des mesures concrètes de protection des écosystèmes forestiers dans le progra…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3419/CION-DVP/CD78",
+   "dossier_id": "DLR5L17N55191",
+   "texte_matchable": "Par cet amendement, les député.es de la France insoumise proposent de renforcer la prévention des incendies en inscrivant des mesures concrètes de protection des écosystèmes forestiers dans le progra… ART. PREMIER Sylvie Ferrer LFI-NFP Mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses e…",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3499P0D1N000002",
+   "type": "nouvel_amendement",
+   "date": "2026-11-30T15:02:39.103Z",
+   "titre": "Amendement n° 2 de Emmanuel Fernandes (LFI-NFP) — ART. 3",
+   "detail": "Avec cet amendement, les député·es du groupe parlementaire La France insoumise proposent de supprimer la possibilité d'appliquer aux entreprises et aux particuliers un taux de surprime CatNat différe…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3499/AN/2",
+   "dossier_id": "DLR5L17N53067",
+   "texte_matchable": "Avec cet amendement, les député·es du groupe parlementaire La France insoumise proposent de supprimer la possibilité d'appliquer aux entreprises et aux particuliers un taux de surprime CatNat différe… ART. 3 Emmanuel Fernandes LFI-NFP Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3499P0D1N000001",
+   "type": "nouvel_amendement",
+   "date": "2026-11-30T15:02:39.103Z",
+   "titre": "Amendement n° 1 de Emmanuel Fernandes (LFI-NFP) — ART. 3",
+   "detail": "Par cet amendement, les député·es du groupe La France insoumise proposent de supprimer le caractère automatique de la revalorisation de la surprime CatNat. En 1 ère lecture, l’Assemblée nationale a a…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3499/AN/1",
+   "dossier_id": "DLR5L17N53067",
+   "texte_matchable": "Par cet amendement, les député·es du groupe La France insoumise proposent de supprimer le caractère automatique de la revalorisation de la surprime CatNat. En 1 ère lecture, l’Assemblée nationale a a… ART. 3 Emmanuel Fernandes LFI-NFP Reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
+   "profils": []
+  }
+ ]
+}

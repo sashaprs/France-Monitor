@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:07:31.947Z",
+  "updatedAt": "2026-12-01T06:29:00.775Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461888",
@@ -33,7 +33,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (n° 3494) (Mme Caroline Yadan, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-11-30T14:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T14:50:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -51,7 +51,7 @@
       "titre": "Discussion de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
       "type": "seance_type",
       "dateDebut": "2026-11-30T15:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T19:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -60,7 +60,7 @@
       "titre": "examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-11-30T15:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T19:05:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -69,7 +69,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion sur la proposition de loi visant à moderniser les communications d’urgence (n° 3319) (M. Sébastien Huyghe, rapporteur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-11-30T17:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T17:05:00.000Z",
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
     },
@@ -78,7 +78,7 @@
       "titre": "examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-11-30T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T22:50:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -90,6 +90,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461896",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements déposés sur la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (n° 2852) (Mme Mereana Reid Arbelot et M. Didier Le Gac, co-rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T11:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
     },
     {
       "uid": "RUANR5L17S2027IDC461546",
@@ -117,6 +126,15 @@
       "dateFin": "2026-12-01T14:00:00.000Z",
       "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
       "organisateur": "PO880795"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461903",
+      "titre": "Table ronde « dessalement », avec la participation de :\r. Veolia :\r- M. Arnaud Valleteau de Mouillac, CEO Engineering and procurement project - Water tech Veolia\r- M. Frédéric Blanchet, Expert eau, Veolia Eau France \r- M. Tristan Mathieu, directeur des affaires publiques, du RSE et du développement durable de Veolia Eau France \r. Suez :\r- Mme Sophie Bertrand, directrice adjointe coordination commerciale\r- M. Cyrille Charbonnier, chef du milieu ressources et milieux aquatiques\r- M. Rodolphe Vincent, responsable affaires publiques chargé de l’eau\r. Watera (ex-Osmosun) :\r- M. Maxime Therrillion, directeur général adjoint",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T13:00:00.000Z",
+      "dateFin": "2026-12-01T14:00:00.000Z",
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO885393"
     },
     {
       "uid": "RUANR5L17S2027IDC461721",
@@ -147,12 +165,30 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461894",
-      "titre": "audition de représentants du groupe Aéroport de Paris (ADP) et de sa filiale Hologarde.",
+      "titre": "audition de M. Thierry Lamaire, président d'Hologarde, de M. Xavier Hurstel, DGA du Groupe ADP et de Mme Linda Zouari, cheffe du département Sécurités et Crises.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T14:00:00.000Z",
       "dateFin": "2026-12-01T15:00:00.000Z",
       "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
       "organisateur": "PO880795"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461904",
+      "titre": "Fédération nationale des collectivités concédantes et régies (FNCCR) :\r- M. Christophe Lime, président de France Eau Publique (FEP) et vice-président du SIEVO\r- M. Nicolas Juillet, vice-président de France Eau Publique (FEP) et président du SDDEA\r- M. Nicolas Pujos, responsable de la coordination du réseau France Eau Publique",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T15:00:00.000Z",
+      "dateFin": "2026-12-01T16:00:00.000Z",
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461897",
+      "titre": "- table ronde :\r– Fédération syndicale unitaire (FSU) – Mme Sophie Vénétitay, secrétaire nationale, et M. Axel Benoist, secrétaire national\r– Syndicat national des lycées, collèges, écoles et du supérieur (Snalc) – M. Jean-Rémi Girard, président\r– SUD Éducation – Mme Coline Wiatrowski, co-secrétaire fédérale\r– Union nationale des syndicats autonomes (Unsa) Éducation – Mme Béatrice Laurent, secrétaire nationale éducation et culture, et M. Jérôme Fournier, secrétaire national du syndicat des enseignants Unsa (SE-Unsa) en charge du système éducatif et des conditions d’apprentissage",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7044 – 101 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDC461617",
@@ -183,7 +219,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461774",
-      "titre": "examen du rapport de la mission « flash » sur l’impact environnemental des aliments ultra transformés (MM. Antoine Vermorel et Loïc Prud’homme, rapporteurs) ;",
+      "titre": "examen, en application de l’article 88 du règlement, des amendements restant en discussion sur la proposition de loi, modifiée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance (n° 3352) (M. Fabrice Barusseau, rapporteur) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T15:30:00.000Z",
       "dateFin": null,
@@ -209,6 +245,15 @@
       "organisateur": "PO59051"
     },
     {
+      "uid": "RUANR5L17S2027IDC461905",
+      "titre": "Fédération Professionnelle des Entreprises de l’Eau (FP2E) :\r- Mme Aurélie Colas, déléguée générale \r- Mme Claire Baldacci, conseillère affaires publiques\r- Mme Maëlle Lafourcade, stagiaire affaires publiques",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T16:00:00.000Z",
+      "dateFin": "2026-12-01T17:00:00.000Z",
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461889",
       "titre": "audition du général de corps d’armée Frédéric Barbry, directeur du service national et de la jeunesse (DSNJ).",
       "type": "reunionCommission_type",
@@ -225,6 +270,15 @@
       "dateFin": null,
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461898",
+      "titre": "inspection générale de l'éducation, du sport et de la recherche (IGÉSR) – Mme Dominique Marchand, cheffe de l’inspection générale, M. Érick Roser et Mme Catherine Biaggi, inspecteurs généraux de l’éducation, du sport et de la recherche",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T17:15:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDS31105",
@@ -252,6 +306,15 @@
       "dateFin": null,
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461899",
+      "titre": "association de la convention citoyenne sur les temps de l’enfant – M. Mathieu Alison, co-président, Mme Thérèse Collinet,  M. Mohamed Benrais et Mme Laetitia Courtens, citoyens",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-02T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDC461753",
@@ -452,6 +515,15 @@
       "organisateur": "PO881975"
     },
     {
+      "uid": "RUANR5L17S2027IDC461906",
+      "titre": "Table ronde « collectivités ultramarines », avec la participation de :\r. Syndicat Les Eaux de Mayotte — LEMA :\r- M. Maanrifa Ibrahima Said, président du Syndicat Les Eaux de Mayotte ;\r- M. Ibrahima Aboubacar, directeur général des services ;\r- M. Ydare Madi Soilihi, directeur des services juridiques et de la recherche de financements.\r. Syndicat mixte de gestion de l’eau et de l’assainissement de Guadeloupe — SMGEAG :\r- M. Gérald Negraud, directeur général adjoint technique\r. CAP Nord Martinique (sous réserve)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-02T14:00:00.000Z",
+      "dateFin": "2026-12-02T15:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461805",
       "titre": "audition, ouverte à la presse, de M. Eric Signarbieux, délégué général de l’Union nationale des centres communaux d’action sociale (Unccas).",
       "type": "reunionCommission_type",
@@ -488,6 +560,15 @@
       "organisateur": "PO419865"
     },
     {
+      "uid": "RUANR5L17S2027IDC461907",
+      "titre": "Table ronde « offices de l’eau ultramarins », avec la participation de :\r. Office de l’eau de la Martinique :\r- Mme Michéla Adin, directrice générale\r- M. Loic Mangeot, directeur adjoint de l’Office de l'Eau Martinique\r. Office de l’eau de Mayotte (sous réserve)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-02T15:30:00.000Z",
+      "dateFin": "2026-12-02T17:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461885",
       "titre": "Météo France – Mme Virginie Schwarz, présidente-directrice générale, et M. Benoît Thomé, directeur des relations institutionnelles",
       "type": "reunionCommission_type",
@@ -495,6 +576,15 @@
       "dateFin": null,
       "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
       "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461900",
+      "titre": "- table ronde :\r– Direction générale de la Police nationale (DGPN) – Mme Virginie Brunner, directrice générale adjointe de la police nationale, et M. Alain Chastrusse, adjoint au conseiller missions de police\r– Direction générale de la Gendarmerie nationale (DGGN) – délégation en attente\r– Services statistiques ministériels de la sécurité intérieure (SSMSI) – Mme Isabelle Kabla-Langlois, cheffe du service, et M. Mickaël Portela, chef du bureau de la valorisation des statistiques et des services aux publics",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-02T16:30:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDC461748",
@@ -605,6 +695,15 @@
       "organisateur": "PO885320"
     },
     {
+      "uid": "RUANR5L17S2027IDC461901",
+      "titre": "- table ronde :\r– Secrétariat général des ministères de l’éducation nationale, de l’enseignement supérieur et de la recherche – Mme Mélanie Joder, secrétaire générale, haut fonctionnaire de défense et de sécurité (HFDS), M. Christophe Peyrel, haut fonctionnaire adjoint de défense et de sécurité, chef du service de défense et de sécurité, et Mme Adeline Jaffre, adjointe du chef du service de défense et de sécurité\r– Ministère de l’éducation nationale, direction générale de l’enseignement scolaire (Dgesco) – Mme Caroline Pascal, directrice générale et M. Pierre Desbiolles, chef du service de l’instruction publique, de l’action et de l’accompagnement pédagogique\r– Ministère de l’enseignement supérieur, de la recherche et de l’espace, direction générale de l’enseignement supérieur et de l’insertion professionnelle (Dgesip) – M. Olivier Ginez, directeur général, et Mme Hélène Caplat-Lancry, cheffe de service de l’offre de formation et de la vie étudiante",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-03T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31102",
       "titre": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
       "type": "seance_type",
@@ -621,6 +720,15 @@
       "dateFin": null,
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461902",
+      "titre": "mme Valérie Pécresse, présidente de la région Île-de-France, MM. Olivier Achtouk, directeur de cabinet adjoint, et Madjid Ouriachi, conseiller lycées au cabinet",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-03T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDC461886",

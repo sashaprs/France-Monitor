@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:34:12.226Z",
+  "updatedAt": "2026-12-02T04:00:38.302Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461888",
@@ -87,7 +87,7 @@
       "titre": "Suite de la discussion d'une proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
       "type": "seance_type",
       "dateDebut": "2026-11-30T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-11-30T23:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -96,7 +96,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements déposés sur la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (n° 2852) (Mme Mereana Reid Arbelot et M. Didier Le Gac, co-rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T11:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T11:10:00.000Z",
       "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
       "organisateur": "PO59046"
     },
@@ -150,7 +150,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion sur la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons (n° 388).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T13:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T13:50:00.000Z",
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
     },
@@ -159,7 +159,7 @@
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
       "dateDebut": "2026-12-01T14:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T19:05:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -222,16 +222,16 @@
       "titre": "examen, en application de l’article 88 du règlement, des amendements restant en discussion sur la proposition de loi, modifiée par le Sénat, visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance (n° 3352) (M. Fabrice Barusseau, rapporteur) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T17:10:00.000Z",
       "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419865"
     },
     {
       "uid": "RUANR5L17S2027IDC461744",
-      "titre": "suite de l’examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples et des femmes non mariées engagées dans une démarche d’assistance médicale à la procréation (n° 3531) (Mme Constance de Pélichy, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T19:00:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -240,9 +240,18 @@
       "titre": "examen de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local (n° 3414) (Mme Blandine Brocard, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T19:05:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461912",
+      "titre": "Le groupe français de l’UIP se réunira en Assemblée générale.\rL’ordre du jour portera notamment sur l’élection de son nouveau président exécutif et la reconstitution de son comité directeur suite aux élections sénatoriales de septembre 2026.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-01T16:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO206064"
     },
     {
       "uid": "RUANR5L17S2027IDC461905",
@@ -282,10 +291,10 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31105",
-      "titre": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
       "type": "seance_type",
       "dateDebut": "2026-12-01T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T22:50:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -303,7 +312,7 @@
       "titre": "suite de l’examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-01T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-01T22:30:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -363,7 +372,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461746",
-      "titre": "examen de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie (n° 3243) (Mme Delphine Lingemann, rapporteure) ;",
+      "titre": "nomination de rapporteurs sur les propositions de loi :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-02T08:30:00.000Z",
       "dateFin": null,
@@ -569,6 +578,15 @@
       "organisateur": "PO885393"
     },
     {
+      "uid": "RUANR5L17S2027IDC461913",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-02T16:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO889436"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461885",
       "titre": "Météo France – Mme Virginie Schwarz, présidente-directrice générale, et M. Benoît Thomé, directeur des relations institutionnelles",
       "type": "reunionCommission_type",
@@ -597,7 +615,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31107",
-      "titre": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
       "type": "seance_type",
       "dateDebut": "2026-12-02T20:30:00.000Z",
       "dateFin": null,
@@ -669,7 +687,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461856",
-      "titre": "audition de M. Maurice Barate, préfet de la Haute-Vienne, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
+      "titre": "audition de M. Maurice Barate, préfet de la Haute-Vienne, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-03T10:00:00.000Z",
       "dateFin": null,
@@ -687,7 +705,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461892",
-      "titre": "Audition de M. Jérôme d’Harcourt, délégué interministériel pour l’hébergement et l’accès au logement, accompagné de M. Charles-Henri Bescond, directeur de la mission budgétaire, Mme Léonore Belghiti, sous-directrice de la mission pilotage et transformation de l’hébergement, et M. Manuel Hennin, adjoint au délégué interministériel, Délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL).",
+      "titre": "– audition de M. Jérôme d’Harcourt, délégué interministériel pour l’hébergement et l’accès au logement, accompagné de M. Charles-Henri Bescond, directeur de la mission budgétaire, Mme Sophia Bouzid, adjointe à la sous-directrice de la mission pilotage et transformation de l’hébergement, et M. Manuel Hennin, adjoint au délégué interministériel, Délégation interministérielle à l’hébergement et à l’accès au logement (DIHAL).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-03T10:30:00.000Z",
       "dateFin": null,
@@ -759,7 +777,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31138",
-      "titre": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
       "type": "seance_type",
       "dateDebut": "2026-12-04T08:00:00.000Z",
       "dateFin": null,
@@ -767,8 +785,17 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC461911",
+      "titre": "audition de M. Frédéric Gimbert, maître de conférences de l’Université Pasteur de Besançon, accompagné de Mme Elsa Schmidt, doctorante.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-04T13:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887401"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31139",
-      "titre": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
       "type": "seance_type",
       "dateDebut": "2026-12-04T14:00:00.000Z",
       "dateFin": null,
@@ -777,7 +804,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31140",
-      "titre": "Suite de la discussion de la proposition de loi, modifiée par le Sénat, visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
       "type": "seance_type",
       "dateDebut": "2026-12-04T20:30:00.000Z",
       "dateFin": null,
@@ -822,12 +849,21 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31112",
-      "titre": "Questions orales sans débat (salle Larmartine)",
+      "titre": "Questions orales sans débat (salle Lamartine)",
       "type": "seance_type",
       "dateDebut": "2026-12-08T08:00:00.000Z",
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461914",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO889173"
     },
     {
       "uid": "RUANR5L17S2027IDS31113",
@@ -1038,7 +1074,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31116",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
       "type": "seance_type",
       "dateDebut": "2026-12-09T20:30:00.000Z",
       "dateFin": null,
@@ -1350,6 +1386,69 @@
       "dateFin": null,
       "lieu": "9e Bureau",
       "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31142",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-05T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31143",
+      "titre": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
+      "type": "seance_type",
+      "dateDebut": "2027-01-05T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31144",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-06T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31145",
+      "titre": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
+      "type": "seance_type",
+      "dateDebut": "2027-01-06T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31146",
+      "titre": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+      "type": "seance_type",
+      "dateDebut": "2027-01-07T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31147",
+      "titre": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+      "type": "seance_type",
+      "dateDebut": "2027-01-07T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31148",
+      "titre": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+      "type": "seance_type",
+      "dateDebut": "2027-01-07T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
     },
     {
       "uid": "RUANR5L17S2027IDFL461395",

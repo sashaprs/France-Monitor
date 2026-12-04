@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-04T16:42:59.953Z",
+  "updatedAt": "2026-12-04T22:20:28.538Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461898",
-      "titre": "inspection générale de l'éducation, du sport et de la recherche (IGÉSR) – Mme Dominique Marchand, cheffe de l’inspection générale, M. Érick Roser et Mme Catherine Biaggi, inspecteurs généraux de l’éducation, du sport et de la recherche",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-01T17:15:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887464"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31105",
-      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-      "type": "seance_type",
-      "dateDebut": "2026-12-01T20:30:00.000Z",
-      "dateFin": "2026-12-01T22:50:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461775",
-      "titre": "éventuellement, suite de l'ordre du jour de l'après-midi.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-01T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419865"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461745",
-      "titre": "suite de l’examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2027 (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-01T20:30:00.000Z",
-      "dateFin": "2026-12-01T22:30:00.000Z",
-      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
-      "organisateur": "PO420120"
-    },
     {
       "uid": "RUANR5L17S2027IDC461899",
       "titre": "association de la convention citoyenne sur les temps de l’enfant – M. Mathieu Alison, co-président, Mme Thérèse Collinet,  M. Mohamed Benrais et Mme Laetitia Courtens, citoyens",
@@ -587,6 +551,15 @@
       "organisateur": "PO884520"
     },
     {
+      "uid": "RUANR5L17S2027IDC461972",
+      "titre": "Fédération nationale des sapeurs-pompiers – M. Marc Vermeulen, contrôleur général, vice-président et directeur du SDIS 33, et M. Fabien Matras, conseiller Relations institutionnelles et ancien député.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-07T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO888915"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31110",
       "titre": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
       "type": "seance_type",
@@ -614,13 +587,13 @@
       "organisateur": "PO851749"
     },
     {
-      "uid": "RUANR5L17S2027IDC461806",
-      "titre": "audition en cours de programmation.",
+      "uid": "RUANR5L17S2027IDC461973",
+      "titre": "Communes forestières France – M. Philippe Canot, président, et Mme Françoise Alriq, directrice générale adjointe.",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T17:00:00.000Z",
+      "dateDebut": "2026-12-07T16:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle à déterminer",
-      "organisateur": "PO884567"
+      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO888915"
     },
     {
       "uid": "RUANR5L17S2027IDS31111",
@@ -648,6 +621,42 @@
       "dateFin": null,
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO889173"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461953",
+      "titre": "audition du Médecin général des armées Jacques Margery, directeur central du Service de santé des armées (DCSSA).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T11:00:00.000Z",
+      "dateFin": "2026-12-08T13:00:00.000Z",
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO889334"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461977",
+      "titre": "- Banque des territoires\rM. Gil Vauquelin, directeur de la transformation écologique\rMme Solène Le Fur, directrice du programme Aquagir et responsable de l’offre transverse Biodiversité\rMme Nasrine Maameri, conseillère relations institutionnelles",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T12:00:00.000Z",
+      "dateFin": "2026-12-08T13:00:00.000Z",
+      "lieu": "salle 3 - 95, rue de l'Université",
+      "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461978",
+      "titre": "- Cercle Français de l’Eau (CFE) :\rMme Florence Daumas, déléguée générale\rMme Maria Salvetti, directrice du département « Eau et Déchets » à la Florence School of Regulation",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T13:00:00.000Z",
+      "dateFin": "2026-12-08T14:00:00.000Z",
+      "lieu": "salle 3 -95, rue de l'Université",
+      "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461948",
+      "titre": "audition de M. Antoine Marie, chercheur au CEVIPOF.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T13:00:00.000Z",
+      "dateFin": "2026-12-08T14:30:00.000Z",
+      "lieu": "Salle 4204 –  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO884365"
     },
     {
       "uid": "RUANR5L17S2027IDC461939",
@@ -686,6 +695,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC461979",
+      "titre": "Table ronde « Conseil et assistance aux collectivités », avec la participation de :\r- Espelia :\r. Mme Laura Durkheim, directrice cycles de l’eau\r. Mme Faustine Briot, responsable du club Ressources, Climat, Biodiversité\r. M. Nicolas Crinquant, directeur senior associé en charge de l’eau \r- Sepia Conseils : \r(sous réserve)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T15:00:00.000Z",
+      "dateFin": "2026-12-08T16:30:00.000Z",
+      "lieu": "salle 3 -95, rue de l'Université",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461865",
       "titre": "examen du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860) (Mme Anne Genetet, rapporteure).",
       "type": "reunionCommission_type",
@@ -704,6 +722,15 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC461956",
+      "titre": "audition de M. Gérard Sadik, responsable national asile, La Cimade.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T15:30:00.000Z",
+      "dateFin": "2026-12-08T16:30:00.000Z",
+      "lieu": "Salle 4204 –  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO885535"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461820",
       "titre": "audition conjointe, ouverte à la presse, de :",
       "type": "reunionCommission_type",
@@ -720,6 +747,69 @@
       "dateFin": "2026-12-08T17:00:00.000Z",
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO888212"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461974",
+      "titre": "Délégation interministérielle à la forêt, au bois et à ses usages – Mme Anne Clerc, déléguée interministérielle à la forêt, au bois et à ses usages.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Visconti – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461947",
+      "titre": "audition de Mme Johanna Brousse, vice-procureure et cheffe de la section J3 du parquet de Paris.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T16:00:00.000Z",
+      "dateFin": "2026-12-08T17:30:00.000Z",
+      "lieu": "Salle 4203 –  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO884365"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461954",
+      "titre": "audition du Général de brigade Patrice Bellon, délégué interarmées aux réserves (DIAR) et de chef de la division « cohésion nationale », EMA.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T16:00:00.000Z",
+      "dateFin": "2026-12-08T18:00:00.000Z",
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO889334"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461980",
+      "titre": "- Direction générale de la santé (DGS) :\rMme Adeline Croyère, sous directrice prévention des risques liés à l’environnement et à l’alimentation\rMme Mathilde Merlo, cheffe du bureau de la qualité de eaux",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T16:30:00.000Z",
+      "dateFin": "2026-12-08T17:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461957",
+      "titre": "audition de M. Jeremy Perelman, directeur des affaires internationales de Sciences Po et de Mme Marie Azuelos, directrice adjointe de la direction des affaires internationales.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T16:30:00.000Z",
+      "dateFin": "2026-12-08T17:30:00.000Z",
+      "lieu": "Salle 4204 –  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO885535"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461975",
+      "titre": "Centre national de la propriété forestière (CNPF) – Mme Anne-Marie Bareau, présidente (en visio), et M. Roland de Lary, directeur général.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T16:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Visconti – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461806",
+      "titre": "audition, ouverte à la presse, de M. Éric Signarbieux, délégué général de l’Union nationale des centres communaux d’action sociale (Unccas).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T17:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO884567"
     },
     {
       "uid": "RUANR5L17S2027IDC461866",
@@ -857,6 +947,51 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC461955",
+      "titre": "audition du Général de corps d’armée Frédéric Barbry, directeur du service national et de la jeunesse (DSNJ) et du Général de brigade Thibault de Brebisson, sous-directeur de la préparation des mobilisations.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T10:15:00.000Z",
+      "dateFin": "2026-12-09T11:30:00.000Z",
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO889334"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461960",
+      "titre": "audition de M. Luis Vassy, directeur de Sciences Po Paris.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T10:30:00.000Z",
+      "dateFin": "2026-12-09T11:30:00.000Z",
+      "lieu": "Salle 4088 –  9 rue de Bourgogne, Rez-de-chaussée",
+      "organisateur": "PO885460"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461981",
+      "titre": "Table ronde « gestion des eaux pluviales et des risques d’inondation » :\r- Groupe de recherche, animation technique et information sur l’eau (Graie)\r. Mme Elodie Brelot, directrice générale – Pôle Eau & Territoires \r- Association pour le développement opérationnel et la promotion des techniques alternatives (Adopta)\r. M. Franck Degrasse, directeur \r- Société Vertuoso\r. M. Romain Garcin, fondateur et dirigeant",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T12:00:00.000Z",
+      "dateFin": "2026-12-09T12:45:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461949",
+      "titre": "audition des représentants de Naval Group : Mme Sylvia Skoric, Directrice des affaires publiques, M. Eric Balufin, Directeur Services et M. Eric Pages, Conseiller Marine de la Direction des services.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T13:00:00.000Z",
+      "dateFin": "2026-12-09T14:15:00.000Z",
+      "lieu": "Salle 4085, 9 rue de Bourgogne",
+      "organisateur": "PO880826"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461982",
+      "titre": "- Comité national de la conchyliculture (CNC) :\rM. Philippe Le Gal, président\rMme Marie Rode, chargée de relations institutionnelles\rM. Stéphane Claireaux, responsable des affaires publiques et de la communication",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T13:00:00.000Z",
+      "dateFin": "2026-12-09T14:00:00.000Z",
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31115",
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
@@ -864,6 +999,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461961",
+      "titre": "audition de représentants de la direction générale des Étrangers en France (DGEF).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T13:30:00.000Z",
+      "dateFin": "2026-12-09T14:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885460"
     },
     {
       "uid": "RUANR5L17S2027IDC461941",
@@ -875,17 +1019,8 @@
       "organisateur": "PO880795"
     },
     {
-      "uid": "RUANR5L17S2027IDC461871",
-      "titre": "audition en cours de programmation.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-09T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle à déterminer",
-      "organisateur": "PO884567"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461419",
-      "titre": "– Création d’un statut de réfugié climatique au sein de l’Union européenne (n° 1761) : examen de la proposition de résolution européenne ;\r– Réponse diplomatique européenne aux enlèvements internationaux d'enfants (n° 3052) : examen de la proposition de résolution européennes.",
+      "titre": "création d’un statut de réfugié climatique au sein de l’Union européenne (n° 1761) : examen de la proposition de résolution européenne ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:00:00.000Z",
       "dateFin": null,
@@ -900,6 +1035,15 @@
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO881975"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461950",
+      "titre": "audition de représentants de la Direction des affaires juridiques, Ministère des Armées : Mme Clémence Olsina, directrice des affaires juridiques.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T14:15:00.000Z",
+      "dateFin": "2026-12-09T15:30:00.000Z",
+      "lieu": "Salle 4085, 9 rue de Bourgogne",
+      "organisateur": "PO880826"
     },
     {
       "uid": "RUANR5L17S2027IDC461937",
@@ -921,7 +1065,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461942",
-      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs)",
+      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs) .",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:30:00.000Z",
       "dateFin": null,
@@ -938,6 +1082,15 @@
       "organisateur": "PO881975"
     },
     {
+      "uid": "RUANR5L17S2027IDC461983",
+      "titre": "Table ronde « agences de l’eau et comités de bassin » :\r- Agence de l’eau Rhône Méditerranée Corse\r. M. Martial Saddier, président du comité de bassin\r. M. Nicolas Mourlon, directeur général\r- Agence de l’eau Loire-Bretagne\r. M. Loïc Obled, directeur général\r. Mme Bernadette Doret, directrice des politiques d’intervention",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T15:30:00.000Z",
+      "dateFin": "2026-12-09T17:00:00.000Z",
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO885393"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461822",
       "titre": "audition, ouverte à la presse, de M. Édouard Geffray ministre de l’éducation nationale.",
       "type": "reunionCommission_type",
@@ -945,6 +1098,24 @@
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO881975"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461958",
+      "titre": "audition de Mme Marie-George Buffet, ancienne ministre de la Jeunesse et des Sports.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T16:00:00.000Z",
+      "dateFin": "2026-12-09T17:00:00.000Z",
+      "lieu": "Salle 4204 –  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO885535"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461976",
+      "titre": "Table ronde de chercheurs :\r- Centre national de la recherche scientifique (CNRS) – Mme Christine Bouisset, M. Jean-Baptiste Filippi, Mme Aude Védrines et Mme Sara Bouleis en présentiel\r- Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (Inrae) – délégation à préciser",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T17:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO888915"
     },
     {
       "uid": "RUANR5L17S2027IDC461938",
@@ -983,6 +1154,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC461951",
+      "titre": "audition commune du Vice-amiral Laurent Bechler, Sous-Chef d’État-Major Soutiens-Finances (SCSF), de Madame l’ingénieur général Cécile Sellier, Directrice centrale du service de soutien de la flotte (DSSF) et du Capitaine de vaisseau Bruno Lacroix, Directeur du service logistique de la Marine (DSLM).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:00:00.000Z",
+      "dateFin": "2026-12-10T10:00:00.000Z",
+      "lieu": "Salle 4060, 9 rue de Bourgogne",
+      "organisateur": "PO880826"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461758",
       "titre": "Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique",
       "type": "reunionCommission_type",
@@ -990,6 +1170,15 @@
       "dateFin": null,
       "lieu": "Sénat (Salle 213 - commission des affaires sociales - Palais du Luxembourg)",
       "organisateur": "PO273589"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461959",
+      "titre": "audition de Mmes Bénédicte Durand, présidente du Cnous et Emmanuelle Dubrana, directrice générale déléguée et de M. Xavier-Txabi Bertrand, sous-directeur de la vie étudiante par intérim.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:30:00.000Z",
+      "dateFin": "2026-12-10T09:30:00.000Z",
+      "lieu": "Salle 4075 –  9 rue de Bourgogne, Rez-de-chaussée",
+      "organisateur": "PO885460"
     },
     {
       "uid": "RUANR5L17S2027IDC461920",
@@ -1001,6 +1190,42 @@
       "organisateur": "PO889180"
     },
     {
+      "uid": "RUANR5L17S2027IDC461965",
+      "titre": "audition du général de division Jean de Monicault, commandant supérieur des Forces armées de la zone Sud de l’océan Indien (FAZSOI).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:30:00.000Z",
+      "dateFin": "2026-12-10T09:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885429"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461962",
+      "titre": "audition de magistrats de la Cour des comptes",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T09:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461952",
+      "titre": "audition des représentants de KNDS : M. Alexandre Dupuy, directeur des Affaires gouvernementales et institutionnelles, M. François-Xavier Mercey, Expert opérationnel MCO et M. Paul Canneva, Chargé de mission affaires publiques France et Europe.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T10:00:00.000Z",
+      "dateFin": "2026-12-10T11:30:00.000Z",
+      "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
+      "organisateur": "PO880826"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461963",
+      "titre": "audition de magistrats de chambres régionales des comptes.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461759",
       "titre": "Audition de l’EFSA en lien avec la note scientifique sur l'acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
       "type": "reunionCommission_type",
@@ -1010,6 +1235,33 @@
       "organisateur": "PO273589"
     },
     {
+      "uid": "RUANR5L17S2027IDC461964",
+      "titre": "audition de M. Jérôme Fournier, directeur des sports, et Mme Claudine Macresy-Duport, cheffe de service, adjointe au directeur, direction des sports, ministère des sports, de la jeunesse et de la vie associative.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T11:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461966",
+      "titre": "audition du vice-amiral d’escadre Emmanuel Slaars, préfet maritime de la Manche et de la mer du Nord.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T13:00:00.000Z",
+      "dateFin": "2026-12-10T14:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885429"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461967",
+      "titre": "audition du capitaine de vaisseau Sébastien Perruchio, coordonnateur ministériel pour la sécurité et la sureté des espaces maritimes et adjoint au directeur des affaires de sécurité internationale, direction générale des Relations internationales et de la Stratégie (DGRIS).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T14:00:00.000Z",
+      "dateFin": "2026-12-10T15:00:00.000Z",
+      "lieu": "Salle 4085 –  9 rue de Bourgogne, Rez-de-chaussée",
+      "organisateur": "PO885429"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31118",
       "titre": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
       "type": "seance_type",
@@ -1017,6 +1269,24 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461968",
+      "titre": "audition de Mme Anne-Marie Masquay, ambassadrice, représentante permanente de la France auprès de l’organisation maritime internationale.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T15:00:00.000Z",
+      "dateFin": "2026-12-10T16:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885429"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461969",
+      "titre": "audition de M. Olivier Poivre d’Arvor, ambassadeur et envoyé spécial du Président de la République pour l’océan et les pôles.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T16:00:00.000Z",
+      "dateFin": "2026-12-10T17:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO885429"
     },
     {
       "uid": "RUANR5L17S2027IDS31119",
@@ -1307,6 +1577,15 @@
       "organisateur": "PO415287"
     },
     {
+      "uid": "RUANR5L17S2027IDC461971",
+      "titre": "audition, ouverte à la presse, de M. Jean-Pierre Farandou, ministre du travail et des solidarités.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle à déterminer",
+      "organisateur": "PO884567"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461876",
       "titre": "éventuellement, suite de l’examen projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Danielle Brulebois et M. Jean-Luc Fugit, rapporteurs).",
       "type": "reunionCommission_type",
@@ -1314,6 +1593,15 @@
       "dateFin": null,
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461871",
+      "titre": "audition en cours de programmation.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle à déterminer",
+      "organisateur": "PO884567"
     },
     {
       "uid": "RUANR5L17S2027IDC461870",

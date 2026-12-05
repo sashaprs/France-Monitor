@@ -1,12 +1,10 @@
 {
- "execute_le": "2026-12-05T00:45:28.859Z",
+ "execute_le": "2026-12-05T13:04:29.660Z",
  "dry_run": false,
  "profils": {
   "test-nomoslab": {
-   "evenements": 1,
-   "canaux": {
-    "email": "envoyé"
-   }
+   "evenements": 0,
+   "statut": "rien à notifier"
   }
  }
 }

@@ -1,0 +1,38 @@
+{
+ "genere_le": "2026-12-05T13:04:29.411Z",
+ "evenements": [
+  {
+   "id": "dossier-statut:DLR5L17N55127:en_commission",
+   "type": "changement_etape",
+   "date": "2026-12-05T13:04:29.411Z",
+   "titre": "Instaurer un plan décennal de rénovation du bâti scolaire — en commission",
+   "detail": "Statut : « en séance » → « en commission »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_instaurer_un_plan_decennal_de_renovation_du_bati_scolaire_17e",
+   "dossier_id": "DLR5L17N55127",
+   "texte_matchable": "Instaurer un plan décennal de rénovation du bâti scolaire Instaurer un plan décennal de rénovation du bâti scolaire Affaires culturelles et éducation Arnaud Bonnet",
+   "profils": []
+  },
+  {
+   "id": "dossier-statut:DLR5L17N53375:en_commission",
+   "type": "changement_etape",
+   "date": "2026-12-05T13:04:29.411Z",
+   "titre": "Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution — en commission",
+   "detail": "Statut : « en séance » → « en commission »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/consacrer_exclusivite_revision_constitutionnelle_procedure_article_89_Constitution_17e",
+   "dossier_id": "DLR5L17N53375",
+   "texte_matchable": "Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution Lois Pouria Amirshahi",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO419604B2860P0D1N000001",
+   "type": "nouvel_amendement",
+   "date": "2026-12-05T13:04:29.411Z",
+   "titre": "Amendement n° AC1 de Céline Calvez (EPR) — ART. 2",
+   "detail": "Le présent amendement vise à sécuriser l’accès des établissements d’enseignement supérieur consulaires (EESC) au nouveau régime de l’agrément d’intérêt général. Bien que possédant un statut spécifiqu…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2860/CION-CEDU/AC1",
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Le présent amendement vise à sécuriser l’accès des établissements d’enseignement supérieur consulaires (EESC) au nouveau régime de l’agrément d’intérêt général. Bien que possédant un statut spécifiqu… ART. 2 Céline Calvez EPR Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  }
+ ]
+}

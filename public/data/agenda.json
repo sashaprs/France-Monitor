@@ -1,159 +1,6 @@
 {
-  "updatedAt": "2026-12-05T04:05:09.521Z",
+  "updatedAt": "2026-12-05T13:03:48.593Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461899",
-      "titre": "association de la convention citoyenne sur les temps de l’enfant – M. Mathieu Alison, co-président, Mme Thérèse Collinet,  M. Mohamed Benrais et Mme Laetitia Courtens, citoyens",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO887464"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461753",
-      "titre": "examen du projet de loi relatif à la lutte contre les ingérences étrangères dans la vie démocratique (n° 3388) (M. Jean Terlier, rapporteur) ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:00:00.000Z",
-      "dateFin": "2026-12-02T11:30:00.000Z",
-      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO59051"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461609",
-      "titre": "examen, ouvert à la presse, et vote sur les projets de loi suivants :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:00:00.000Z",
-      "dateFin": "2026-12-02T09:30:00.000Z",
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO59047"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461607",
-      "titre": "audition décentralisée sur les sites du Groupement d’intervention de la gendarmerie nationale (GIGN) et du Groupement blindé de la gendarmerie mobile (GBGM) à Versailles.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:00:00.000Z",
-      "dateFin": "2026-12-02T11:30:00.000Z",
-      "lieu": "Déplacement",
-      "organisateur": "PO59046"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461755",
-      "titre": "désignation de rapporteurs sur le contrôle de l’application des lois ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:30:00.000Z",
-      "dateFin": "2026-12-02T12:00:00.000Z",
-      "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419865"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461746",
-      "titre": "nomination de rapporteurs sur les propositions de loi :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:30:00.000Z",
-      "dateFin": "2026-12-02T12:00:00.000Z",
-      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
-      "organisateur": "PO420120"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461863",
-      "titre": "examen de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France (n° 131) (Mme Sophie Mette, rapporteure) ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:30:00.000Z",
-      "dateFin": "2026-12-02T10:20:00.000Z",
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419604"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461695",
-      "titre": "examen, en application de l’article 148 du Règlement, de la pétition intitulée « Facturation électronique obligatoire, c'est non ! » (n° 5174) (Mme Françoise Buffet, rapporteure).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:35:00.000Z",
-      "dateFin": "2026-12-02T09:40:00.000Z",
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419610"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461816",
-      "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi, rejetée par le Sénat, visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile (n° 162) (Mme Julie Laernoes, rapporteure) ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T08:35:00.000Z",
-      "dateFin": "2026-12-02T09:40:00.000Z",
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461688",
-      "titre": "table ronde, ouverte à la presse, sur les conséquences des élections américaines de mi-mandat -ou Midterms- du 3 novembre 2026 sur la politique extérieure des États-Unis, avec la participation de M. Romuald Sciora, chercheur associé à l’Institut de relations internationales et stratégiques (IRIS), directeur de l’Observatoire politique et géostratégique des États-Unis, et Mme Maya Kandel, chercheuse associée à l’Université Paris 3-Sorbonne Nouvelle (laboratoire CREW).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T09:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO59047"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461787",
-      "titre": "table-ronde conjointe avec la commission des finances, de l’économie générale et du contrôle budgétaire, sur le financement du nouveau nucléaire, réunissant M. Joël Barre, délégué interministériel au nouveau nucléaire (Dinn), M. Kosta Kastrinidis, directeur adjoint de la Banque des territoires et directeur des prêts du groupe Caisse des dépôts, et M. Claude Laruelle, directeur exécutif groupe en charge de la direction finance et impact d’EDF.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T10:00:00.000Z",
-      "dateFin": "2026-12-02T11:50:00.000Z",
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419610"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461736",
-      "titre": "audition, sous forme de table ronde sur le nouveau nucléaire et conjointe avec la commission des affaires économiques, de MM. Joël Barre, délégué interministériel au nouveau nucléaire, Kosta Kastrindis, directeur adjoint de la Banque des territoires et directeur des prêts du groupe Caisse des dépôts, et Claude Laruelle, directeur exécutif Groupe en charge de la direction finance et impact d’EDF.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T10:00:00.000Z",
-      "dateFin": "2026-12-02T11:50:00.000Z",
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO59048"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461859",
-      "titre": "audition conjointe :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T12:00:00.000Z",
-      "dateFin": "2026-12-02T13:00:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887433"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31106",
-      "titre": "Questions au Gouvernement",
-      "type": "seance_type",
-      "dateDebut": "2026-12-02T13:00:00.000Z",
-      "dateFin": "2026-12-02T19:00:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461838",
-      "titre": "audition, ouverte à la presse, de la professeure Céline Gréco, cheffe du service de médecine de la douleur et palliative à l’hôpital Necker-Enfants malades et présidente du comité scientifique permanent pour la refondation de la politique de protection de l’enfance.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T13:00:00.000Z",
-      "dateFin": "2026-12-02T14:15:00.000Z",
-      "lieu": "Salle 7040 – 103 rue de l'Université, 2ème sous-sol",
-      "organisateur": "PO804431"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461880",
-      "titre": "audition de M. Bruno Patier, adjoint du sous-directeur chargé de la 4ème sous direction Budgets des transports, de l'écologie, du développement et de l'aménagement durables, de la transition énergétique, de l'égalité des territoires, et du logement et de la ville, au sein de la direction du budget au ministère de l’Action et des comptes public, et M. Alban Rochard, chef du bureau de la ville, du logement et des territoires.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T13:00:00.000Z",
-      "dateFin": null,
-      "lieu": "salle 8838 - 233 bd Saint Germain",
-      "organisateur": "PO887868"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461860",
-      "titre": "audition conjointe :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-02T13:00:00.000Z",
-      "dateFin": "2026-12-02T14:00:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887433"
-    },
     {
       "uid": "RUANR5L17S2027IDC461895",
       "titre": "audition du colonel Anne-Laure Michel, conseillère défense et sécurité, secrétariat général de la défense et de la sécurité nationale (SGDSN).",
@@ -1002,7 +849,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461961",
-      "titre": "audition de représentants de la direction générale des Étrangers en France (DGEF).",
+      "titre": "audition de M. Ludovic Guinamant, sous-directeur du séjour et du travail, direction générale des Étrangers en France (DGEF).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T13:30:00.000Z",
       "dateFin": "2026-12-09T14:30:00.000Z",
@@ -1065,7 +912,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461942",
-      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs) .",
+      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:30:00.000Z",
       "dateFin": null,
@@ -1137,7 +984,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461776",
-      "titre": "- éventuellement, examen, en application de l’article 88 du règlement, des amendements restant en discussion sur :\r• la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois (n° 3419) (Mme Geneviève Darrieussecq, rapporteure) ;\r• la proposition de loi adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF (n° 3397) (M. Hubert Ott, rapporteur).",
+      "titre": "éventuellement, examen, en application de l’article 88 du règlement, des amendements restant en discussion sur :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T07:45:00.000Z",
       "dateFin": null,

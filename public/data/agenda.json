@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-06T13:00:12.942Z",
+  "updatedAt": "2026-12-06T21:05:30.841Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31102",
-      "titre": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
-      "type": "seance_type",
-      "dateDebut": "2026-12-03T14:00:00.000Z",
-      "dateFin": "2026-12-03T19:00:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461857",
-      "titre": "audition de M. Guillaume Guérin, maire de Limoges, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-03T15:00:00.000Z",
-      "dateFin": "2026-12-03T16:20:00.000Z",
-      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO59051"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461902",
-      "titre": "mme Valérie Pécresse, présidente de la région Île-de-France, MM. Olivier Achtouk, directeur de cabinet adjoint, et Madjid Ouriachi, conseiller lycées au cabinet",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-03T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO887464"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461886",
-      "titre": "Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature – Mme Régine Engström, directrice par intérim à la direction générale de la prévention des risques (DGPR).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-03T16:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO888915"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461887",
-      "titre": "Ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire – Direction générale de la performance économique et environnementale des entreprises – Mme Marie-Aude Stofer, sous-directrice des filières forêt-bois, cheval et bioéconomie.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-03T17:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO888915"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31103",
-      "titre": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
-      "type": "seance_type",
-      "dateDebut": "2026-12-03T20:30:00.000Z",
-      "dateFin": "2026-12-03T22:55:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31138",
       "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",

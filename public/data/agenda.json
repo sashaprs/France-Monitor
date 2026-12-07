@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-07T03:00:29.843Z",
+  "updatedAt": "2026-12-07T14:43:57.009Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31138",
-      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-      "type": "seance_type",
-      "dateDebut": "2026-12-04T08:00:00.000Z",
-      "dateFin": "2026-12-04T10:00:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461911",
-      "titre": "audition de M. Frédéric Gimbert, maître de conférences de l’Université Pasteur de Besançon, accompagné de Mme Elsa Schmidt, doctorante.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-04T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887401"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31139",
-      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-      "type": "seance_type",
-      "dateDebut": "2026-12-04T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31140",
       "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",

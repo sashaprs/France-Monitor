@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-07T14:52:26.326Z",
+  "updatedAt": "2026-12-08T03:59:37.280Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31140",
-      "titre": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-      "type": "seance_type",
-      "dateDebut": "2026-12-04T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDC461922",
       "titre": "- audition, ouverte à la presse, de MM. Didier Lemaire, secrétaire général de l’association Défense des serviteurs de la République, Joaquin Scalbert, vice-président, Stéphane Asseline, membre, et Me Carine Chaix, avocate.",
@@ -42,7 +33,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles (n° 2530) (M. Guillaume Gouffier Valente, rapporteur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-07T11:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-07T11:05:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -78,7 +69,7 @@
       "titre": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
       "type": "seance_type",
       "dateDebut": "2026-12-07T15:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-07T18:35:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -87,7 +78,7 @@
       "titre": "audition de M. Philippe Baptiste, ministre de l’enseignement supérieur, de la recherche et de l’espace, sur le projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860), et discussion générale sur ce projet de loi (Mme Anne Genetet, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-07T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-07T17:05:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
     },
@@ -137,6 +128,15 @@
       "organisateur": "PO889173"
     },
     {
+      "uid": "RUANR5L17S2027IDC462005",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T09:00:00.000Z",
+      "dateFin": null,
+      "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
+      "organisateur": "PO889793"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461953",
       "titre": "audition du Médecin général des armées Jacques Margery, directeur central du Service de santé des armées (DCSSA).",
       "type": "reunionCommission_type",
@@ -173,6 +173,15 @@
       "organisateur": "PO884365"
     },
     {
+      "uid": "RUANR5L17S2027IDC461987",
+      "titre": "Table ronde \"Compagnies maritimes\", avec la participation de :\r- DFDS Seaways SAS\r. M. Rémi Bocquillon Liger-Belair, directeur général France\r- Corsica Linea\r. Mme Lucie Junet, directrice Affaires publiques\r- Brittany Ferries \r. M. Jean-Marc Roué, président \r. M. Bruno Denoyelle, directeur des affaires publiques\r- Armateurs de France\r. M. Laurent Martens, délégué général \r. Mme Agathe Rinaudo, directrice de la communication et des relations institutionnelles \r. Mme Emma Poznanski, chargée de mission sûreté-sécurité",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T13:00:00.000Z",
+      "dateFin": "2026-12-08T14:30:00.000Z",
+      "lieu": "Salle N° 23 – 3 Aristide Briand, 1er sous-sol",
+      "organisateur": "PO889686"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461939",
       "titre": "audition du Général de division Philippe Le Carff, sous-chef d’état-major de l’armée de Terre Plans et Programmes de l'État-major de l’armée de Terre.",
       "type": "reunionCommission_type",
@@ -180,6 +189,15 @@
       "dateFin": "2026-12-08T14:00:00.000Z",
       "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
       "organisateur": "PO880795"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462004",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T13:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
+      "organisateur": "PO889807"
     },
     {
       "uid": "RUANR5L17S2027IDC461927",
@@ -207,6 +225,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461988",
+      "titre": "Table ronde \"Ports\", avec la participation de :\r- Union des ports de France (UPF) :\r. M. Jean-Frédéric Laurent, délégué général\r- Société publique locale Cherbourg port :\r.M. Yann Ermisse, directeur général",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T14:30:00.000Z",
+      "dateFin": "2026-12-08T16:00:00.000Z",
+      "lieu": "Salle N° 23 – 3 Aristide Briand, 1er sous-sol",
+      "organisateur": "PO889686"
     },
     {
       "uid": "RUANR5L17S2027IDC461979",
@@ -443,6 +470,15 @@
       "organisateur": "PO59051"
     },
     {
+      "uid": "RUANR5L17S2027IDC461989",
+      "titre": "- Commission européenne, direction générale de la migration et des affaires intérieures (DG HOME)\r[à confirmer]",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T09:00:00.000Z",
+      "dateFin": "2026-12-09T10:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO889686"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461921",
       "titre": "présentation, à huis clos, par certains membres de la commission de leurs activités récentes et derniers déplacements à l’étranger en lien avec l’actualité internationale ou les intérêts nationaux, et échanges de vues avec la commission.",
       "type": "reunionCommission_type",
@@ -486,6 +522,15 @@
       "dateFin": "2026-12-09T12:45:00.000Z",
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO885393"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462003",
+      "titre": "table ronde :\r-- vitrines de Rouen – Association des Commerçants et Artisans de Rouen (ACAR)\rM. Fabrice Antoncic, président \r-- association LabelVille de Grenoble\r(sous réserve de confirmation)\r--association des Commerçants, Artisans et Prestataires de Saint-Étienne (ACAPSE)\rM. Tristan Thomas, président\r-- plein centre - Association des commerçants et artisans nantais\rMme Sara Gangloff, déléguée générale",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO888681"
     },
     {
       "uid": "RUANR5L17S2027IDC461949",
@@ -578,6 +623,15 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC461984",
+      "titre": "m. François Dubet et Mme Marie Duru-Bellat, sociologues et auteurs de l’article « Comment être lycéen ».",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T14:30:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461942",
       "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs).",
       "type": "reunionCommission_type",
@@ -605,6 +659,24 @@
       "organisateur": "PO885393"
     },
     {
+      "uid": "RUANR5L17S2027IDC462006",
+      "titre": "Table ronde des associations\r– Canopée – M. Sylvain Angerand, directeur \r– Société pour l’étude, la protection et l’aménagement de la nature dans le Sud-Ouest (SEPANSO) – M. Philippe Barbedienne, président de la SEPANSO Gironde, Vice-président de la Fédération SEPANSO Aquitaine \r– WWF France – Mme Julie Marsaud",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461985",
+      "titre": "- table ronde réunissant :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "4ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO887464"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461822",
       "titre": "audition, ouverte à la presse, de M. Édouard Geffray ministre de l’éducation nationale.",
       "type": "reunionCommission_type",
@@ -623,13 +695,31 @@
       "organisateur": "PO885535"
     },
     {
+      "uid": "RUANR5L17S2027IDC461918",
+      "titre": "Entretien avec une délégation conduite par M. Ibrahim Bahr Al-Ouloum, Ancien ministre irakien du Pétrole, président de la Fondation Bahr Al-Ouloum et responsable de l’Institut Al-Alameen d’études supérieures",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T16:30:00.000Z",
+      "dateFin": "2026-12-09T17:30:00.000Z",
+      "lieu": "2e bureau",
+      "organisateur": "PO851729"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461976",
-      "titre": "Table ronde de chercheurs :\r- Centre national de la recherche scientifique (CNRS) – Mme Christine Bouisset, M. Jean-Baptiste Filippi, Mme Aude Védrines et Mme Sara Bouleis en présentiel\r- Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (Inrae) – délégation à préciser",
+      "titre": "TTable ronde de chercheurs\r– AgroParisTech (à confirmer)\r– Centre national de la recherche scientifique (CNRS) – Mme Christine Bouisset, M. Jean-Baptiste Filippi, Mme Aude Védrines et Mme Sara Bouleis en présentiel\r– Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (Inrae) – M. François Pimont, ingénieur de recherche, chef de l’équipe Physique et Ecologie du feu, Unité de recherche Écologie des Forêts Méditerranéennes (URFM), et M. Marc Gauchée, conseiller du PDG pour les relations parlementaires et institutionnelles",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T17:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
+      "lieu": "Visioconférence sans salle",
       "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461986",
+      "titre": "- table ronde réunissant :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T17:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887464"
     },
     {
       "uid": "RUANR5L17S2027IDC461938",
@@ -678,7 +768,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461758",
-      "titre": "Audition du CCNE sur son avis préalable à une future révision des lois de bioéthique",
+      "titre": "audition du CCNE sur son avis préalable à une future révision des lois de bioéthique.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T08:30:00.000Z",
       "dateFin": null,
@@ -741,7 +831,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461759",
-      "titre": "Audition de l’EFSA en lien avec la note scientifique sur l'acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
+      "titre": "audition de l’EFSA en lien avec la note scientifique sur l'acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T10:00:00.000Z",
       "dateFin": null,
@@ -765,6 +855,15 @@
       "dateFin": "2026-12-10T14:00:00.000Z",
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO885429"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461990",
+      "titre": "Table ronde \"Ministère de l’intérieur : contrôle aux frontières \", avec la participation de :\r- Direction nationale de la police aux frontières (DNPAF)\r- Direction générale des étrangers en France (DGEF) : bureau de la circulation transfrontalière et section « frontières intelligentes »\r- Direction de la transformation numérique (DTNUM)\r[en attente noms des participants]",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T13:30:00.000Z",
+      "dateFin": "2026-12-10T14:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO889686"
     },
     {
       "uid": "RUANR5L17S2027IDC461967",
@@ -822,7 +921,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461946",
-      "titre": "audition de représentants du Commandement de l'Aviation légère de l'armée de Terre.",
+      "titre": "audition du Général Fabrice Talarico, Commandant de l'Aviation légère de l'armée de Terre.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-11T08:00:00.000Z",
       "dateFin": "2026-12-11T09:30:00.000Z",
@@ -918,15 +1017,6 @@
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461918",
-      "titre": "Entretien avec une délégation conduite par M. Ibrahim Bahr Al-Ouloum, Ancien ministre irakien du Pétrole, président de la Fondation Bahr Al-Ouloum et responsable de l’Institut Al-Alameen d’études supérieures",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T16:30:00.000Z",
-      "dateFin": "2026-12-15T17:30:00.000Z",
-      "lieu": "2e bureau",
-      "organisateur": "PO851729"
     },
     {
       "uid": "RUANR5L17S2027IDC461872",

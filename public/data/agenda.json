@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:52:08.881Z",
+  "updatedAt": "2026-12-08T15:22:29.526Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461922",
@@ -122,8 +122,8 @@
       "uid": "RUANR5L17S2027IDC461914",
       "titre": "nomination du bureau ;",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T08:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-08T08:10:00.000Z",
+      "dateFin": "2026-12-08T09:05:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO889173"
     },
@@ -255,7 +255,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461697",
-      "titre": "sous réserve de son inscription à l’ordre du jour, examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
+      "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T15:30:00.000Z",
       "dateFin": null,
@@ -372,7 +372,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461936",
-      "titre": "sous réserve de son inscription à l’ordre du jour, examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
+      "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T20:30:00.000Z",
       "dateFin": null,
@@ -417,7 +417,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461928",
-      "titre": "audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.",
+      "titre": "- audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.\r- examen, en application de l’article 88 du Règlement, des amendements à :\r&#9679; la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie (n° 3545) (Mme Delphine Lingemann, rapporteure)\r&#9679; la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (n° 3549) (Mme Louise Morel, rapporteure)",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
       "dateFin": null,
@@ -426,7 +426,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461698",
-      "titre": "sous réserve de son inscription à l’ordre du jour, examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
+      "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
       "dateFin": null,
@@ -606,7 +606,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461937",
-      "titre": "éventuellement, sous réserve de son inscription à l’ordre du jour, examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
+      "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:15:00.000Z",
       "dateFin": null,
@@ -723,7 +723,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461938",
-      "titre": "éventuellement, sous réserve de son inscription à l’ordre du jour, examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
+      "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T20:30:00.000Z",
       "dateFin": null,
@@ -750,7 +750,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31117",
-      "titre": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+      "titre": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
       "type": "seance_type",
       "dateDebut": "2026-12-10T08:00:00.000Z",
       "dateFin": null,
@@ -876,7 +876,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31118",
-      "titre": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+      "titre": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
       "type": "seance_type",
       "dateDebut": "2026-12-10T14:00:00.000Z",
       "dateFin": null,
@@ -903,7 +903,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31119",
-      "titre": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+      "titre": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
       "type": "seance_type",
       "dateDebut": "2026-12-10T20:30:00.000Z",
       "dateFin": null,

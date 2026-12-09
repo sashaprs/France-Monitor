@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:26:53.351Z",
+  "updatedAt": "2026-12-09T14:19:58.858Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461922",
@@ -347,8 +347,8 @@
       "uid": "RUANR5L17S2027IDC461806",
       "titre": "audition, ouverte à la presse, de M. Éric Signarbieux, délégué général de l’Union nationale des centres communaux d’action sociale (Unccas).",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T17:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-08T17:20:00.000Z",
+      "dateFin": "2026-12-08T18:10:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO884567"
     },
@@ -357,7 +357,7 @@
       "titre": "éventuellement, suite de l’ordre du jour de l’après-midi.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T20:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T22:55:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
     },
@@ -375,7 +375,7 @@
       "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T21:25:00.000Z",
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
     },
@@ -411,13 +411,13 @@
       "titre": "suite de l’examen du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860) (Mme Anne Genetet, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T09:50:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
     },
     {
       "uid": "RUANR5L17S2027IDC461928",
-      "titre": "audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.",
+      "titre": "-- examen, en application de l’article 88 du Règlement, des amendements à :\r&#9679; la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie (n° 3545) (Mme Delphine Lingemann, rapporteure)\r&#9679; la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (n° 3549) (Mme Louise Morel, rapporteure)\r-- audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
       "dateFin": null,
@@ -465,7 +465,7 @@
       "titre": "examen des articles 33 et 34, délégués au fond par la commission des Affaires économiques, du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Laure Miller, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T09:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T10:15:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -524,6 +524,15 @@
       "organisateur": "PO885393"
     },
     {
+      "uid": "RUANR5L17S2027IDC462013",
+      "titre": "table ronde table ronde de psychologues scolaires, médecins scolaires, infirmiers scolaires et assistants sociaux :\r- syndicat national des médecins scolaires et universitaires (SNMSU-UNSA Éducation) – Dr Agnès Bernard-Breillat, membre du bureau national ;\r- association française des psychologues de l’éducation nationale (AFPEN) – Mme Nelly Levalet, membre du conseil d'administration ;\r- syndicat national des assistants sociaux de l’éducation nationale (SNASEN UNSA Éducation) – sous réserve de confirmation;\r- syndicat national des infirmières conseillères de santé (SNICS FSU) – sous réserve de confirmation.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T12:00:00.000Z",
+      "dateFin": "2026-12-09T13:30:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462003",
       "titre": "table ronde :\r-- vitrines de Rouen – Association des Commerçants et Artisans de Rouen (ACAR)\rM. Fabrice Antoncic, président \r-- association LabelVille de Grenoble\r(sous réserve de confirmation)\r--association des Commerçants, Artisans et Prestataires de Saint-Étienne (ACAPSE)\rM. Tristan Thomas, président\r-- plein centre - Association des commerçants et artisans nantais\rMme Sara Gangloff, déléguée générale",
       "type": "reunionCommission_type",
@@ -567,6 +576,15 @@
       "dateFin": "2026-12-09T14:30:00.000Z",
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO885460"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462014",
+      "titre": "table ronde de syndicats d’enseignants :\r- fédération syndicale unitaire (FSU) – Mme Clarisse Macé et M. Julien Vanhée, secrétaires nationaux ;\r- union nationale des syndicats autonomes (UNSA) – Françoise Moreux, membre du secrétariat général ;\r- fédération de la formation et de l'enseignement privés CFDT (FEP CFDT Enseignement privé) – M. Alexis Guitton, secrétaire national ;\r- confédération générale du travail de l’enseignement privé (CGT EP) – Mme Marie Troadec, représentante syndicale.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T13:30:00.000Z",
+      "dateFin": "2026-12-09T15:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
     },
     {
       "uid": "RUANR5L17S2027IDC461941",
@@ -776,6 +794,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462015",
+      "titre": "audition de la Fédération nationale de la Propriété Privée Rurale - M. Bruno Keller, président, et M. Olivier de Schonen, vice-président.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 3 au 95 rue de l'Université",
+      "organisateur": "PO885414"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462007",
       "titre": "- Union des ports de France (UPF) :\r. M. Jean-Frédéric Laurent, délégué général",
       "type": "reunionCommission_type",
@@ -840,11 +867,11 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461962",
-      "titre": "audition de magistrats de la Cour des comptes",
+      "titre": "audition de magistrats de la Cour des comptes : M. Paul Serre, président de chambre, rapporteur général, M. Emmanuel Suard, président de section à la 3e chambre, conseiller maître, M. Arnaud Oseredczuk, président de section à la 5e chambre, conseiller maître, Mme Lise Fechner, conseillère référendaire en service extraordinaire à la 3e chambre, accompagnés de Mme Aude Bornens, conseillère référendaire en service extraordinaire, chargée de mission auprès du rapporteur général.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T09:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
       "organisateur": "PO885320"
     },
     {
@@ -858,11 +885,11 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461963",
-      "titre": "audition de magistrats de chambres régionales des comptes.",
+      "titre": "audition de magistrats de chambres régionales des comptes (CRC) : Mme Valérie Renet, présidente de la CRC Occitanie, M. Vincent Léna, président de la CRC Nouvelle-Aquitaine, M. Luc Héritier, président de la CRC Pays-de-la-Loire, et M. François Fontaine, premier conseiller à la CRC Pays-de-la-Loire.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T10:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
       "organisateur": "PO885320"
     },
     {
@@ -880,7 +907,7 @@
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T11:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
       "organisateur": "PO885320"
     },
     {
@@ -1325,6 +1352,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462016",
+      "titre": "table ronde\r– Terre de liens\rM. Tanguy Martin, médiateur foncier Pays de la Loire, chargé de plaidoyer nationale\r– Association pour l'Amélioration de la Gouvernance de la Terre, de l'Eau et des Ressources Naturelles (AGTER)\rM. Robert Levesque, président\rM. Mathieu Perdriault, coordinateur de l'association",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO885414"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462017",
+      "titre": "- audition du Conseil National de l'Expertise Foncière Agricole et Forestière (CNEFAF)\rM. Xavier Couzon, membre du Comité \rMme Véronique Duflos, déléguée générale \rMme Célia Houver, conseil auprès du CNEFAF",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T09:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO885414"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31132",
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
       "type": "seance_type",
@@ -1563,6 +1608,15 @@
       "titre": "Audition du Club du bouledogue français sur le thème de la situation actuelle de l’élevage canin et des enjeux autour des races brachycéphales.",
       "type": "reunionInitParlementaire_type",
       "dateDebut": "2027-02-02T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "salon Gabriel (101 rue de l'Université)",
+      "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDFL462018",
+      "titre": "Audition de l’Union des voleries, des fauconneries et des éleveurs sur le thème des difficultés croissantes rencontrées dans les domaines de la fauconnerie, des voleries fixes et mobiles, de l'élevage de rapaces, de l'effarouchement et de la régulation aviaire.",
+      "type": "reunionInitParlementaire_type",
+      "dateDebut": "2027-02-16T13:00:00.000Z",
       "dateFin": null,
       "lieu": "salon Gabriel (101 rue de l'Université)",
       "organisateur": "PO854354"

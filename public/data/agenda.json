@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:53:23.782Z",
+  "updatedAt": "2026-12-09T01:40:39.643Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461922",
@@ -114,7 +114,7 @@
       "titre": "Questions orales sans débat (salle Lamartine)",
       "type": "seance_type",
       "dateDebut": "2026-12-08T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T11:30:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -131,8 +131,8 @@
       "uid": "RUANR5L17S2027IDC462005",
       "titre": "nomination du bureau ;",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T09:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-08T09:05:00.000Z",
+      "dateFin": "2026-12-08T09:55:00.000Z",
       "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
       "organisateur": "PO889793"
     },
@@ -195,7 +195,7 @@
       "titre": "nomination du bureau ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T13:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T14:00:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO889807"
     },
@@ -204,7 +204,7 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements au projet de loi de financement de la sécurité sociale pour 2027, en nouvelle lecture (n° 3488) (M. Thibault Bazin, rapporteur général ; Mme Christine Loir, M. Louis Boyard, Mme Sandrine Runel et Mme Danielle Simonnet, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T13:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T13:50:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO420120"
     },
@@ -222,13 +222,13 @@
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
       "dateDebut": "2026-12-08T14:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T15:45:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
     {
       "uid": "RUANR5L17S2027IDC461988",
-      "titre": "Table ronde \"Ports\", avec la participation de :\r- Union des ports de France (UPF) :\r. M. Jean-Frédéric Laurent, délégué général\r- Société publique locale Cherbourg port :\r.M. Yann Ermisse, directeur général",
+      "titre": "Table ronde \"Ports\", avec la participation de :\r- Société publique locale Cherbourg port :\r.M. Yann Ermisse, directeur général\r- Grand port maritime de Marseille (en visioconférence)\rM. Sylvain Furstos, chef du Département Sûreté Défense à la Direction Capitainerie Sûreté\rM. Serge Marigliano, chargé de mission Sûreté Défense à la Direction Capitainerie Sûreté",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T14:30:00.000Z",
       "dateFin": "2026-12-08T16:00:00.000Z",
@@ -245,20 +245,11 @@
       "organisateur": "PO885393"
     },
     {
-      "uid": "RUANR5L17S2027IDC461865",
-      "titre": "examen du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860) (Mme Anne Genetet, rapporteure).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419604"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461697",
       "titre": "examen, en nouvelle lecture, du projet de loi visant la relance et la décentralisation du logement (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T19:05:00.000Z",
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
     },
@@ -276,7 +267,7 @@
       "titre": "audition conjointe, ouverte à la presse, de :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-08T15:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-08T16:45:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO881975"
     },
@@ -297,6 +288,15 @@
       "dateFin": null,
       "lieu": "Salon Visconti – 101 rue de l'Université, Rez-de-chaussée",
       "organisateur": "PO888915"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461865",
+      "titre": "examen du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860) (Mme Anne Genetet, rapporteure).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T15:45:00.000Z",
+      "dateFin": "2026-12-08T19:00:00.000Z",
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
     },
     {
       "uid": "RUANR5L17S2027IDC461947",
@@ -417,7 +417,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461928",
-      "titre": "- audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.\r- examen, en application de l’article 88 du Règlement, des amendements à :\r&#9679; la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie (n° 3545) (Mme Delphine Lingemann, rapporteure)\r&#9679; la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (n° 3549) (Mme Louise Morel, rapporteure)",
+      "titre": "audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
       "dateFin": null,
@@ -471,7 +471,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461989",
-      "titre": "- Commission européenne, direction générale de la migration et des affaires intérieures (DG HOME)\r[à confirmer]",
+      "titre": "- Commission européenne, direction générale de la migration et des affaires intérieures (DG HOME) :\r. M. Marc Sulon, chef de l'unité « Interopérabilité et digitalisation au sein de la Direction générale de la migration et des affaires intérieures (DG HOME)\r. Mme Vaya Mousa, cheffe d’équipe EES",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T09:00:00.000Z",
       "dateFin": "2026-12-09T10:00:00.000Z",
@@ -576,6 +576,15 @@
       "dateFin": "2026-12-09T14:30:00.000Z",
       "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
       "organisateur": "PO880795"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462008",
+      "titre": "Audition de représentants de la direction générale de la sécurité civile et de la gestion des crises (DGSCGC), ministère de l’intérieur : M. Danyl Afsoud, adjoint au chef de service, directeur des moyens nationaux, M. Grégory Pienoz, adjoint au sous-directeur du déminage, M. Édouard Hannauer, chef de la division technique, sous-direction du déminage, M. Philippe Delemotte, conseiller technique auprès du directeur des moyens nationaux, chef du centre de déminage de Bordeaux, M. Xavier Grandchamp, agent de la division technique.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO887401"
     },
     {
       "uid": "RUANR5L17S2027IDC461419",
@@ -740,6 +749,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462010",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO890642"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461776",
       "titre": "éventuellement, examen, en application de l’article 88 du règlement, des amendements restant en discussion sur :",
       "type": "reunionCommission_type",
@@ -758,6 +776,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462007",
+      "titre": "- Union des ports de France (UPF) :\r. M. Jean-Frédéric Laurent, délégué général",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:00:00.000Z",
+      "dateFin": "2026-12-10T09:00:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO889686"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461951",
       "titre": "audition commune du Vice-amiral Laurent Bechler, Sous-Chef d’État-Major Soutiens-Finances (SCSF), de Madame l’ingénieur général Cécile Sellier, Directrice centrale du service de soutien de la flotte (DSSF) et du Capitaine de vaisseau Bruno Lacroix, Directeur du service logistique de la Marine (DSLM).",
       "type": "reunionCommission_type",
@@ -765,6 +792,15 @@
       "dateFin": "2026-12-10T10:00:00.000Z",
       "lieu": "Salle 4060, 9 rue de Bourgogne",
       "organisateur": "PO880826"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462009",
+      "titre": "audition conjointe de représentants des villes de Saint-Nazaire, Lorient, Dunkerque : M. Jean-François Montagne, vice-président en charge de la santé, de la transition écologique et de la commande publique à la Communauté urbaine de Dunkerque ; M. Bruno Paris, adjoint délégué à la nature, à l’environnement et à la transition énergétique de la ville de Lorient, vice-président de Lorient Agglomération en charge du climat, de la transition énergétique et de la résilience ; M. Mathieu Failler, adjoint en charge de l'espace public de la ville de Saint-Nazaire, accompagné de Mme Céline Le Cars, directrice générale adjointe en charge du cadre de vie.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887401"
     },
     {
       "uid": "RUANR5L17S2027IDC461758",
@@ -893,6 +929,15 @@
       "organisateur": "PO885429"
     },
     {
+      "uid": "RUANR5L17S2027IDC462011",
+      "titre": "discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe JUVIN, rapporteur général).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461969",
       "titre": "audition de M. Olivier Poivre d’Arvor, ambassadeur et envoyé spécial du Président de la République pour l’océan et les pôles.",
       "type": "reunionCommission_type",
@@ -947,8 +992,17 @@
       "organisateur": "PO880730"
     },
     {
+      "uid": "RUANR5L17S2027IDC462012",
+      "titre": "examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe JUVIN, rapporteur général).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-11T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31121",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
       "type": "seance_type",
       "dateDebut": "2026-12-11T14:00:00.000Z",
       "dateFin": null,
@@ -957,7 +1011,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31122",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
       "type": "seance_type",
       "dateDebut": "2026-12-11T20:30:00.000Z",
       "dateFin": null,
@@ -969,6 +1023,24 @@
       "titre": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
       "type": "seance_type",
       "dateDebut": "2026-12-14T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31150",
+      "titre": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+      "type": "seance_type",
+      "dateDebut": "2026-12-14T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31151",
+      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+      "type": "seance_type",
+      "dateDebut": "2026-12-14T20:30:00.000Z",
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
@@ -1038,7 +1110,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31128",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
       "type": "seance_type",
       "dateDebut": "2026-12-15T20:30:00.000Z",
       "dateFin": null,
@@ -1227,7 +1299,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31130",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
       "type": "seance_type",
       "dateDebut": "2026-12-16T20:30:00.000Z",
       "dateFin": null,
@@ -1317,7 +1389,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31143",
-      "titre": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
+      "titre": "Suite du débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
       "type": "seance_type",
       "dateDebut": "2027-01-05T20:30:00.000Z",
       "dateFin": null,
@@ -1365,6 +1437,114 @@
       "titre": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
       "type": "seance_type",
       "dateDebut": "2027-01-07T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31152",
+      "titre": "Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+      "type": "seance_type",
+      "dateDebut": "2027-01-11T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31153",
+      "titre": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+      "type": "seance_type",
+      "dateDebut": "2027-01-11T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31154",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-12T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31155",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-12T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31156",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-13T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31157",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-13T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31158",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-14T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31159",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-14T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31160",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-14T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31161",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-15T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31162",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-15T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31163",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "type": "seance_type",
+      "dateDebut": "2027-01-15T20:30:00.000Z",
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"

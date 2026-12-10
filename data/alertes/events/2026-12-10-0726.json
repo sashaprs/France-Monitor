@@ -1,0 +1,472 @@
+{
+ "genere_le": "2026-12-10T07:26:43.431Z",
+ "evenements": [
+  {
+   "id": "dossier-statut:DLR5L17N54923:adopte",
+   "type": "changement_etape",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Projet de loi autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’I… — adopté",
+   "detail": "Statut : « en séance » → « adopté »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54923",
+   "dossier_id": "DLR5L17N54923",
+   "texte_matchable": "Projet de loi autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune Affaires étrangères Stéphane Hablot",
+   "profils": []
+  },
+  {
+   "id": "dossier-statut:DLR5L17N54762:adopte",
+   "type": "changement_etape",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Accord multilatéral crypto-actifs — adopté",
+   "detail": "Statut : « en séance » → « adopté »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54762",
+   "dossier_id": "DLR5L17N54762",
+   "texte_matchable": "Projet de loi autorisant l'approbation de l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l'approbation de l'addendum à l'accord multilatéral entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers Accord multilatéral crypto-actifs Affaires étrangères Constance Le Grip",
+   "profils": []
+  },
+  {
+   "id": "dossier-nouveau:DLR5L17N52584",
+   "type": "nouveau_dossier",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Nouveau dossier : Création d’un statut de réfugié climatique au sein de l’Union européenne",
+   "detail": "Résolution · commission : Affaires étrangères",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/creation_statut_refugie_climatique_union_europeenne",
+   "dossier_id": "DLR5L17N52584",
+   "texte_matchable": "Création d’un statut de réfugié climatique au sein de l’Union européenne Création d’un statut de réfugié climatique au sein de l’Union européenne Résolution Affaires étrangères",
+   "profils": []
+  },
+  {
+   "id": "dossier-nouveau:DLR5L17N55394",
+   "type": "nouveau_dossier",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Nouveau dossier : DOSSIER : rapport d'information déposé en application de l'article 145 du règlement, par la commission des finances, de l'économie générale et du contrôle budg…",
+   "detail": "Rapport d'information sans mission",
+   "url": null,
+   "dossier_id": "DLR5L17N55394",
+   "texte_matchable": "DOSSIER : rapport d'information déposé en application de l'article 145 du règlement, par la commission des finances, de l'économie générale et du contrôle budgétaire, en conclusion des travaux d'une mission d'information sur le coût, la légitimité et l’efficacité des dispositifs d’aides publiques aux entreprises rapport d'information déposé en application de l'article 145 du règlement, par la commission des finances, de l'économie générale et du contrôle budgétaire, en conclusion des travaux d'une mission d'information sur le coût, la légitimité et l’efficacité des dispositifs d’aides publiques aux entreprises Rapport d'information sans mission",
+   "profils": []
+  },
+  {
+   "id": "dossier-statut:DLR5L17N54767:adopte",
+   "type": "changement_etape",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Accord UE-Vietnam investissements — adopté",
+   "detail": "Statut : « en séance » → « adopté »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54767",
+   "dossier_id": "DLR5L17N54767",
+   "texte_matchable": "Projet de loi autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part Accord UE-Vietnam investissements Affaires étrangères Cendrine Chazé",
+   "profils": []
+  },
+  {
+   "id": "dossier-statut:DLR5L17N55091:retire",
+   "type": "changement_etape",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Abolir la chasse à courre, à cor et à cri — retiré",
+   "detail": "Statut : « en commission » → « retiré »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_abolir_la_chasse_a_courre_a_cor_et_a_cri_17e",
+   "dossier_id": "DLR5L17N55091",
+   "texte_matchable": "Abolir la chasse à courre, à cor et à cri Abolir la chasse à courre, à cor et à cri Développement durable",
+   "profils": []
+  },
+  {
+   "id": "dossier-statut:DLR5L17N54567:adopte",
+   "type": "changement_etape",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanis… — adopté",
+   "detail": "Statut : « en séance » → « adopté »",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54567",
+   "dossier_id": "DLR5L17N54567",
+   "texte_matchable": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières Affaires étrangères Carole Guillerm",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901B3488P0D1N001336",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 1336 du Gouvernement — ART. 14 TER",
+   "detail": "Le présent amendement vise à supprimer l’article 14 ter adopté par amendement lors de la première lecture du projet de loi de financement de la sécurité sociale au Sénat. Cet article prévoit de retar…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3488/AN/1336",
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Le présent amendement vise à supprimer l’article 14 ter adopté par amendement lors de la première lecture du projet de loi de financement de la sécurité sociale au Sénat. Cet article prévoit de retar… ART. 14 TER Gouvernement rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000014",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 14 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/14",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000009",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 9 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/9",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000003",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 3 de Marianne Maximi (LFI-NFP) — ART. 15",
+   "detail": "Amendement de coordination",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/3",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination ART. 15 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000001",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 1 de Marianne Maximi (LFI-NFP) — ART. 7",
+   "detail": "Amendement de coordination juridique.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/1",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination juridique. ART. 7 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000011",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 11 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/11",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000005",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 5 de Marianne Maximi (LFI-NFP) — ART. 15",
+   "detail": "Amendement de coordination",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/5",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination ART. 15 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000008",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 8 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/8",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000016",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 16 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/16",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000018",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 18 de Marianne Maximi (LFI-NFP) — ART. 6",
+   "detail": "Amendement de précision.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/18",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de précision. ART. 6 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000015",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 15 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/15",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000002",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 2 de Marianne Maximi (LFI-NFP) — ART. 7 BIS D",
+   "detail": "Amendement de coordination juridique.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/2",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination juridique. ART. 7 BIS D Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000010",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 10 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/10",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000006",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 6 de Marianne Maximi (LFI-NFP) — ART. 15",
+   "detail": "Amendement de coordination",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/6",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination ART. 15 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000007",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 7 de Marianne Maximi (LFI-NFP) — ART. 15",
+   "detail": "Amendement de coordination",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/7",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination ART. 15 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000013",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 13 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/13",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000017",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 17 de Marianne Maximi (LFI-NFP) — ART. 6",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/17",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 6 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000004",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 4 de Marianne Maximi (LFI-NFP) — ART. 15",
+   "detail": "Amendement de coordination",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/4",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination ART. 15 Marianne Maximi LFI-NFP Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-nouveau:AMANR5L17PO838901BTC3558P0D1N000012",
+   "type": "nouvel_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° 12 de Nathalie Colin-Oesterlé (HOR) — ART. 5",
+   "detail": "Amendement de coordination.",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/3558/AN/12",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "Amendement de coordination. ART. 5 Nathalie Colin-Oesterlé HOR Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  },
+  {
+   "id": "amdt-sort:AMANR5L17PO59048B2518P0D1N000019:Rejeté",
+   "type": "sort_amendement",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Amendement n° CF19 de Maxime Laisney (LFI-NFP) : Rejeté",
+   "detail": "Par cet amendement technique, le groupe LFI propose d’éviter une rédaction imprécise. Nous proposons donc de préciser que cette disposition introduite par le Sénat est valable pour les prestataires d…",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/amendements/2518/CION_FIN/CF19",
+   "dossier_id": "DLR5L17N53140",
+   "texte_matchable": "Par cet amendement technique, le groupe LFI propose d’éviter une rédaction imprécise. Nous proposons donc de préciser que cette disposition introduite par le Sénat est valable pour les prestataires d… ART. 4 BIS Maxime Laisney LFI-NFP Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’inf…",
+   "profils": []
+  },
+  {
+   "id": "odj:fbfae126ff973bc2",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour — Finances : Projet de loi de finances pour 2027",
+   "detail": "jeudi 10 décembre à 16:00 · discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général). Finances Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:621b42abd1072c88",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : Motion de censure 49.3",
+   "detail": "vendredi 11 décembre à 09:00 · Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurit…",
+   "url": null,
+   "dossier_id": "DLR5L17N55353",
+   "texte_matchable": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurit… Assemblée Motion de censure 49.3",
+   "profils": []
+  },
+  {
+   "id": "odj:ff8ab81a8d61a92c",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour — Finances : Projet de loi de finances pour 2027",
+   "detail": "vendredi 11 décembre à 14:00 · examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général). Finances Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:3e26240527e6f466",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "vendredi 11 décembre à 15:00 · Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "odj:e8fe4d251ee289f2",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "vendredi 11 décembre à 21:30 · Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "odj:b7008d68f4787709",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "lundi 14 décembre à 09:00 · Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "odj:f2db75a2617be32d",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi de finances pour 2027",
+   "detail": "lundi 14 décembre à 09:00 · Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027 Assemblée Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:0beb4a9cbf979692",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "lundi 14 décembre à 16:00 · Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "odj:2ddf69065c50143c",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "lundi 14 décembre à 21:30 · Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10383",
+   "type": "resultat_scrutin",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Scrutin n° 10383 : l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+   "detail": "420 pour · 0 contre · 1 abstentions (2026-12-09)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383",
+   "dossier_id": "DLR5L17N53279",
+   "texte_matchable": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire). Fin du devoir conjugal",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10384",
+   "type": "resultat_scrutin",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Scrutin n° 10384 : l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture).",
+   "detail": "74 pour · 18 contre · 21 abstentions (2026-12-09)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10384",
+   "dossier_id": "DLR5L17N54567",
+   "texte_matchable": "l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture). Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanis…",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10382",
+   "type": "resultat_scrutin",
+   "date": "2026-12-10T07:26:43.431Z",
+   "titre": "Scrutin n° 10382 : l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+   "detail": "321 pour · 5 contre · 138 abstentions (2026-12-09)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382",
+   "dossier_id": "DLR5L17N54372",
+   "texte_matchable": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire). Projet de loi relatif à la protection des enfants",
+   "profils": [
+    "test-nomoslab"
+   ]
+  }
+ ]
+}

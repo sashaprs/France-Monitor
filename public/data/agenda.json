@@ -1,114 +1,6 @@
 {
-  "updatedAt": "2026-12-10T07:26:05.581Z",
+  "updatedAt": "2026-12-10T22:00:07.127Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461922",
-      "titre": "- audition, ouverte à la presse, de MM. Didier Lemaire, secrétaire général de l’association Défense des serviteurs de la République, Joaquin Scalbert, vice-président, Stéphane Asseline, membre, et Me Carine Chaix, avocate.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T09:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461923",
-      "titre": "- audition de Me Céline Boyard, avocate.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T10:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461924",
-      "titre": "- audition, ouverte à la presse, de M. Nicolas Bourez, médiateur de prévention de la violence scolaire de la circonscription de Drancy (Seine-Saint-Denis).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T11:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461930",
-      "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles (n° 2530) (M. Guillaume Gouffier Valente, rapporteur).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T11:00:00.000Z",
-      "dateFin": "2026-12-07T11:05:00.000Z",
-      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO59051"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461925",
-      "titre": "- audition, ouverte à la presse, de Mme Magda Tomasini, directrice de l’évaluation, de la prospective et de la performance (Depp) du ministère de l’éducation nationale, et M. Mikaël Beatriz, chef du bureau des études sur les établissements et l’éducation prioritaire.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T13:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461926",
-      "titre": "- audition de Mme Céline Berthon, directrice générale de la sécurité intérieure (DGSI).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461972",
-      "titre": "Fédération nationale des sapeurs-pompiers – M. Marc Vermeulen, contrôleur général, vice-président et directeur du SDIS 33, et M. Fabien Matras, conseiller Relations institutionnelles et ancien député.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T15:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO888915"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31110",
-      "titre": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-      "type": "seance_type",
-      "dateDebut": "2026-12-07T15:00:00.000Z",
-      "dateFin": "2026-12-07T18:35:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461864",
-      "titre": "audition de M. Philippe Baptiste, ministre de l’enseignement supérieur, de la recherche et de l’espace, sur le projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé (n° 2860), et discussion générale sur ce projet de loi (Mme Anne Genetet, rapporteure).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T15:30:00.000Z",
-      "dateFin": "2026-12-07T17:05:00.000Z",
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419604"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461840",
-      "titre": "Échange avec M. Marwan Issa, responsable du plaidoyer d'Oxfam au Liban",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T15:30:00.000Z",
-      "dateFin": "2026-12-07T16:30:00.000Z",
-      "lieu": "Salon Mars I, 101 rue de l'Université",
-      "organisateur": "PO851749"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461973",
-      "titre": "Communes forestières France – M. Philippe Canot, président, et Mme Françoise Alriq, directrice générale adjointe.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-07T16:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO888915"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31111",
-      "titre": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-      "type": "seance_type",
-      "dateDebut": "2026-12-07T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31112",
       "titre": "Questions orales sans débat (salle Lamartine)",
@@ -786,10 +678,10 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461776",
-      "titre": "éventuellement, examen, en application de l’article 88 du règlement, des amendements restant en discussion sur :",
+      "titre": "examen, en application de l’article 88 du règlement, des amendements restant en discussion sur :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T07:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T07:50:00.000Z",
       "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419865"
     },
@@ -798,9 +690,18 @@
       "titre": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
       "type": "seance_type",
       "dateDebut": "2026-12-10T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T12:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUSNR5L17S2027IDS31168",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-10T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
     },
     {
       "uid": "RUANR5L17S2027IDC462015",
@@ -843,7 +744,7 @@
       "titre": "audition du CCNE sur son avis préalable à une future révision des lois de bioéthique.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T09:55:00.000Z",
       "lieu": "Sénat (Salle 213 - commission des affaires sociales - Palais du Luxembourg)",
       "organisateur": "PO273589"
     },
@@ -857,15 +758,6 @@
       "organisateur": "PO885460"
     },
     {
-      "uid": "RUANR5L17S2027IDC461920",
-      "titre": "nomination du bureau ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T08:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO889180"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461965",
       "titre": "audition du général de division Jean de Monicault, commandant supérieur des Forces armées de la zone Sud de l’océan Indien (FAZSOI).",
       "type": "reunionCommission_type",
@@ -873,6 +765,15 @@
       "dateFin": "2026-12-10T09:30:00.000Z",
       "lieu": "Visioconférence sans salle",
       "organisateur": "PO885429"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461920",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-10T08:40:00.000Z",
+      "dateFin": "2026-12-10T10:40:00.000Z",
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO889180"
     },
     {
       "uid": "RUANR5L17S2027IDC461962",
@@ -906,7 +807,7 @@
       "titre": "audition de l’EFSA en lien avec la note scientifique sur l'acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T10:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T11:15:00.000Z",
       "lieu": "Sénat (Salle 213 - commission des affaires sociales - Palais du Luxembourg)",
       "organisateur": "PO273589"
     },
@@ -948,7 +849,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31118",
-      "titre": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+      "titre": "Discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
       "type": "seance_type",
       "dateDebut": "2026-12-10T14:00:00.000Z",
       "dateFin": null,
@@ -968,8 +869,8 @@
       "uid": "RUANR5L17S2027IDC462011",
       "titre": "discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T15:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-10T15:05:00.000Z",
+      "dateFin": "2026-12-10T16:00:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO59048"
     },
@@ -984,7 +885,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31119",
-      "titre": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+      "titre": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
       "type": "seance_type",
       "dateDebut": "2026-12-10T20:30:00.000Z",
       "dateFin": null,
@@ -1082,6 +983,51 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462040",
+      "titre": "audition, ouverte à la presse, de M. Georges Fotinos, ancien inspecteur d’académie-inspecteur pédagogique régional (IA-IPR), chargé de mission d’inspection générale.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T09:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884520"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462056",
+      "titre": "Ministère de la justice – service statistique ministériel de la justice – M. Pascal Chevalier, chef du service, et M. Thierry Ziliotto, chef du bureau des études, de l’évaluation et de la communication",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T09:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462041",
+      "titre": "audition, ouverte à la presse, de M. Jean-Pierre Bellon, président du Centre de ressources et d’études systémiques contre les intimidations scolaires (ReSIS), Mmes Marie Quartier, directrice générale, et Camille Eudier-Blaizot, responsable de la communication et des partenariats.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884520"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462057",
+      "titre": "Ministère de l’enseignement supérieur, de la recherche et de l’espace – Direction générale de l'enseignement supérieur et de l'insertion professionnelle (Dgesip) – Mme Hélène Caplat-Lancry, cheffe de service de l’offre de formation et de la vie étudiante, et M. Charles Duportail, sous-directeur de la vie étudiante et des enjeux sociétaux",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462042",
+      "titre": "audition, ouverte à la presse, de MM. Grégory Maciazek, directeur de cabinet du recteur de l’académie de Nice, Jean-Claude Nicolas, chef du pôle Valeurs de la République, et Michaël Masson, conseiller technique sécurité et chef des équipes mobiles académiques de sécurité.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T11:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884520"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462020",
       "titre": "audition de M. Cédric Audenis directeur des études et synthèses économiques de l’Institut national de la statistique et des études économiques (Insee), accompagné de M. Corentin Trévien responsable de la division « marché et entreprises » au sein de cette direction.",
       "type": "reunionCommission_type",
@@ -1136,6 +1082,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462055",
+      "titre": "nomination du bureau ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
+      "organisateur": "PO889814"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462064",
+      "titre": "audition de Google et YouTube – M. Arnaud Vergnes et Mme Sarah Cledy, responsables des affaires publiques et institutionnelles.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO883902"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461841",
       "titre": "Audition de Son Exc. M. Alexis Loyer, ambassadeur de France à Maurice",
       "type": "reunionCommission_type",
@@ -1143,6 +1107,24 @@
       "dateFin": "2026-12-15T11:00:00.000Z",
       "lieu": "salle 4088 ODG",
       "organisateur": "PO851633"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462066",
+      "titre": "audition du Bureau de liaison des industries cinématographiques (Blic) – Mme Hélène Herschel, secrétaire générale, et déléguée générale de la Fédération nationale des éditeurs de films (Fnef), Mme Hortense de Labriffe, déléguée générale de l’Association des producteurs indépendants (API), et M. Stephen Bender, délégué général de la Fédération des industries du cinéma, de l’audiovisuel et du multimédia (Ficam).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO883902"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462067",
+      "titre": "audition du Bureau de liaison des organisations du cinéma (Bloc) – M. Stéphane Demoustier, coprésident et membre du conseil d’administration de la Société des réalisatrices et réalisateurs de films (SRF), Mme Margaux Lacoste, déléguée général adjointe de la SRF, Mme Julie Lorimy, déléguée générale du Syndicat de la production indépendante (SPI), Mme Marion Golléty, déléguée du cinéma du SPI, Mme Albane de Jourdan, membre du conseil de direction de l’Union des producteurs de cinéma (UPC), et M. Jean Pierre Giansilj, délégué général de l’UPC.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T13:45:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO883902"
     },
     {
       "uid": "RUANR5L17S2027IDS31127",
@@ -1154,6 +1136,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462058",
+      "titre": "-Table ronde de syndicats étudiants – lycéens :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462043",
+      "titre": "audition, ouverte à la presse, de Mme Alice Rufo, ministre déléguée auprès de la ministre des Armées et des Anciens combattants (cycle « Monde combattant : liens avec la Nation, mémoire et résilience »).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461931",
       "titre": "audition de M. Louis Laugier, directeur général de la police nationale et du Général d'armée Hubert Bonneau, directeur général de la gendarmerie nationale, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
       "type": "reunionCommission_type",
@@ -1163,13 +1163,40 @@
       "organisateur": "PO59051"
     },
     {
+      "uid": "RUANR5L17S2027IDC462031",
+      "titre": "table ronde, ouverte à la presse, des représentants des partenaires sociaux sur le projet de loi de transposition de la directive dite « transparence des rémunérations », qui réunira :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6756, Palais Bourbon, 3ème étage",
+      "organisateur": "PO201269"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461685",
+      "titre": "audition, ouverte à la presse, de Mme Alice Rufo, ministre déléguée auprès de la ministre des Armées et des Anciens combattants (cycle « Monde combattant : liens avec la Nation, mémoire et résilience »).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461915",
-      "titre": "examen pour avis du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Virginie Duby-Muller, rapporteure) ;",
+      "titre": "examen de la proposition de loi visant à créer une amende de responsabilisation scolaire (n° 3514) (Mme Béatrice Piron, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T15:30:00.000Z",
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462059",
+      "titre": "-Table ronde d’associations de protection des enfants :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T16:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
     },
     {
       "uid": "RUANR5L17S2027IDC461872",
@@ -1227,7 +1254,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461868",
-      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs).",
+      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
       "dateFin": null,
@@ -1245,7 +1272,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461916",
-      "titre": "table ronde sur le thème « les 40 ans du baccaulauréat professionnel : a-t-il atteint ses objectifs ? » ;",
+      "titre": "table ronde sur le thème « les 40 ans du baccalauréat professionnel : a-t-il atteint ses objectifs ? » réunissant M. Lorenzo Bonoli, professeur et chercheur à la Haute école fédérale en formation professionnelle de Renens (Suisse), Mme Anne Bordet, responsable mécénat et partenariat de la Fondation CGénial, M. Jean-Pierre Collignon, vice-président national de l’Association française pour le développement de l’enseignement technique (Afdet), et M. Jean-François Giret, directeur général du Centre d’études et de recherches sur les qualifications (Cereq) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
       "dateFin": null,
@@ -1254,7 +1281,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461684",
-      "titre": "examen, ouvert à la presse, du rapport de la mission d’information sur « l’avenir de la cavalerie » (MM. Michel Criaud et Romain Tonussi, rapporteurs).",
+      "titre": "examen, ouvert à la presse, du rapport de la mission d’information sur l’avenir de la cavalerie (MM. Michel Criaud et Romain Tonussi, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
       "dateFin": null,
@@ -1298,13 +1325,22 @@
       "organisateur": "PO419610"
     },
     {
-      "uid": "RUANR5L17S2027IDC461685",
-      "titre": "audition, ouverte à la presse, de Mme Alice Rufo, ministre déléguée auprès de la ministre des Armées et des Anciens combattants (cycle « Monde combattant : liens avec la Nation, mémoire et résilience »).",
+      "uid": "RUANR5L17S2027IDC462065",
+      "titre": "examen de la proposition de résolution visant à renforcer la transparence fiscale publique des multinationales dans l’Union européenne (n° 3192) (M. Carlos Martens Bilongo, rapporteur).",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T10:00:00.000Z",
+      "dateDebut": "2026-12-16T10:30:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
-      "organisateur": "PO59046"
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462048",
+      "titre": "audition de M. Jacques Baudrier, adjoint au maire de Paris chargé du logement, de la rénovation thermique, de l'encadrement des loyers et de la défense des locataires.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO887868"
     },
     {
       "uid": "RUANR5L17S2027IDS31129",
@@ -1334,8 +1370,17 @@
       "organisateur": "PO59051"
     },
     {
+      "uid": "RUANR5L17S2027IDC462049",
+      "titre": "audition de la Direction de l’habitat, de l’urbanisme et des paysages (DHUP).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO887868"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461760",
-      "titre": "Nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (n° 3180) : examen de la proposition de résolution européenne ;",
+      "titre": "- Nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (n° 3180) : examen de la proposition de résolution européenne ;\r- Déplacement d’une délégation de la commission à Lampedusa : communication ;\r– Nomination de rapporteur sur : \r- la proposition de résolution européenne relative aux actes d’agression et de répression commis par la Fédération de Russie (n° 3473) ;\r- la proposition de résolution européenne visant à interdire toute relation commerciale avec les colonies israéliennes illégales installées dans le Territoire palestinien occupé et sur le plateau du Golan (n° 3474).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T14:00:00.000Z",
       "dateFin": null,
@@ -1344,11 +1389,11 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461971",
-      "titre": "audition, ouverte à la presse, de M. Jean-Pierre Farandou, ministre du travail et des solidarités.",
+      "titre": "audition, ouverte à la presse, de M. Jean-Pierre Farandou, ministre du travail et des solidarités, et de Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T14:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle à déterminer",
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO884567"
     },
     {
@@ -1361,22 +1406,58 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC462060",
+      "titre": "-Audition d’un syndicat du service de la protection judiciaire de la jeunesse :\rSNPES – PJJ /FSU – Mme Marielle Hauchecorne et M Matthieu Herblin",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T14:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462050",
+      "titre": "audition de M. Alexandre Dozières, directeur adjoint du climat, de l’efficacité énergétique et de l’air à la direction générale de l’énergie et du climat (DGEC).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
+      "organisateur": "PO887868"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461871",
-      "titre": "audition en cours de programmation.",
+      "titre": "audition conjointe, ouverte à la presse, de M. Stéphane Troussel, président du conseil départemental de la Seine-Saint-Denis et de M. Olivier Veber, directeur général des services du département, ainsi que de M. Olivier Amrane, président du conseil départemental de l’Ardèche.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T15:30:00.000Z",
       "dateFin": null,
-      "lieu": "Salle à déterminer",
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO884567"
     },
     {
+      "uid": "RUANR5L17S2027IDC462061",
+      "titre": "-Table ronde de syndicats de magistrats :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T15:45:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461870",
-      "titre": "audition de M. Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères, sur la situation internationale.",
+      "titre": "audition, à strict huis clos, de M. Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères, sur la situation internationale.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T16:00:00.000Z",
       "dateFin": null,
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462068",
+      "titre": "- examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T19:45:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
     },
     {
       "uid": "RUANR5L17S2027IDC461935",
@@ -1433,6 +1514,15 @@
       "organisateur": "PO885414"
     },
     {
+      "uid": "RUANR5L17S2027IDC462062",
+      "titre": "-Table ronde d’associations de parents d’élèves : sous réserve de confirmation",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31132",
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
       "type": "seance_type",
@@ -1440,6 +1530,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462063",
+      "titre": "-Table ronde d’associations d’élus locaux :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
     },
     {
       "uid": "RUANR5L17S2027IDS31133",
@@ -1505,6 +1604,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462032",
+      "titre": "- examen pour avis du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Virginie Duby-Muller, rapporteure)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31144",
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
@@ -1512,6 +1620,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462038",
+      "titre": "Extension des compétences du parquet européen à la question des traites d’êtres humains : communication et examen d’un projet d’avis politique.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
+      "organisateur": "PO415287"
     },
     {
       "uid": "RUANR5L17S2027IDS31145",
@@ -1593,6 +1710,24 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462053",
+      "titre": "examen du rapport, à huis clos.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
+      "organisateur": "PO884567"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462039",
+      "titre": "Audition de S.E.M. Arnoldas Pranckevi&#269;ius, ambassadeur de Lituanie en France, sur les priorités de la présidence du Conseil ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
+      "organisateur": "PO415287"
     },
     {
       "uid": "RUANR5L17S2027IDS31157",

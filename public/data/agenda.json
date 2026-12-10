@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:43:23.023Z",
+  "updatedAt": "2026-12-10T05:29:31.330Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC461922",
@@ -393,16 +393,25 @@
       "titre": "audition, à huis clos, de M. Emmanuel Puig, délégué à la planification stratégique à la direction générale des relations internationales et de la stratégie (DGRIS) du Ministère des Armées et des Anciens combattants, sur l’actualité géostratégique ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T09:50:00.000Z",
       "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
       "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUSNR5L17S2027IDS31167",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-09T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
     },
     {
       "uid": "RUANR5L17S2027IDC461768",
       "titre": "table ronde, ouverte à la presse, sur la situation aux Proche et Moyen-Orients, avec la participation de M. Romaric Roignan, directeur de l'Afrique du Nord et du Moyen-Orient au ministère de l’Europe et des affaires étrangères, M. Clément Therme, docteur en histoire des relations internationales, chercheur associé au programme Turquie / Moyen-Orient de l’Institut français des relations internationales (IFRI) et membre du Centre d’études turques, ottomanes, balkaniques et centrasiatiques de l’École des hautes études en sciences sociales (EHESS), et M. Anthony Samrani, directeur de la rédaction du quotidien L’Orient-Le Jour ;",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-09T08:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-09T08:05:00.000Z",
+      "dateFin": "2026-12-09T10:15:00.000Z",
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
     },
@@ -417,10 +426,10 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461928",
-      "titre": "-- examen, en application de l’article 88 du Règlement, des amendements à :\r&#9679; la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie (n° 3545) (Mme Delphine Lingemann, rapporteure)\r&#9679; la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (n° 3549) (Mme Louise Morel, rapporteure)\r-- audition de M. Thibaut Guilluy, dont le renouvellement aux fonctions de directeur général de l’institution nationale publique mentionnée à l’article L. 5312-1 du code du travail, dénommée « France Travail », est proposé (M. Nicolas Turquois, rapporteur), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements à :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T10:40:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -447,16 +456,16 @@
       "titre": "examen, en application de l’article 88 du Règlement, des amendements à la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (n° 3412) (M. Éric Martineau, rapporteur) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T10:20:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO59048"
     },
     {
       "uid": "RUANR5L17S2027IDC461628",
-      "titre": "table ronde sur les algues vertes, avec la participation de M. Vincent Rebours, maire d’Hillion, de M. Jean-Alain Divanac’h, président de la chambre d’agriculture du Finistère, de M. Patrick Durand, directeur de recherche à l’INRAE, et de M. Philippe Le Gal, président du comité national de la conchyliculture.",
+      "titre": "table ronde sur les algues vertes, avec la participation de M. Patrick Durand, directeur de recherche à l’INRAE, M. Vincent Rebours, maire d’Hillion, M. Jean-Alain Divanac’h, président de la chambre d’agriculture du Finistère, et M. Philippe Le Gal, président du comité national de la conchyliculture.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T09:40:00.000Z",
       "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419865"
     },
@@ -564,7 +573,7 @@
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
       "dateDebut": "2026-12-09T13:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T18:55:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -606,7 +615,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461419",
-      "titre": "création d’un statut de réfugié climatique au sein de l’Union européenne (n° 1761) : examen de la proposition de résolution européenne ;",
+      "titre": "nomination de rapporteur sur la proposition de résolution européenne visant à la création d’un statut de réfugié climatique au sein de l’union européenne (n° 1761) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:00:00.000Z",
       "dateFin": null,
@@ -617,8 +626,8 @@
       "uid": "RUANR5L17S2027IDC461821",
       "titre": "élection, à huis clos, du président de la mission d’information.",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-09T14:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-09T14:05:00.000Z",
+      "dateFin": "2026-12-09T14:15:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO881975"
     },
@@ -659,22 +668,22 @@
       "organisateur": "PO887464"
     },
     {
-      "uid": "RUANR5L17S2027IDC461942",
-      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-09T14:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461919",
       "titre": "audition, ouverte à la presse, de MM. Emmanuel Suard, président de section à la 3e chambre de la Cour des comptes, et François Larrouturou, conseiller référendaire en service extraordinaire à la 3e chambre.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T14:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T15:20:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO881975"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461942",
+      "titre": "présentation du rapport d’information relatif au coût, à la légitimité et à l’efficacité des dispositifs d’aides publiques aux entreprises (Mme Mathilde Feld et M. JeanPaul Mattei, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-09T14:35:00.000Z",
+      "dateFin": "2026-12-09T16:20:00.000Z",
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
     },
     {
       "uid": "RUANR5L17S2027IDC461983",
@@ -708,7 +717,7 @@
       "titre": "audition, ouverte à la presse, de M. Édouard Geffray ministre de l’éducation nationale.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T15:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T17:10:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO881975"
     },
@@ -771,7 +780,7 @@
       "titre": "nomination du bureau ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-09T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-09T21:25:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO890642"
     },
@@ -957,7 +966,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462011",
-      "titre": "discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe JUVIN, rapporteur général).",
+      "titre": "discussion sur la nouvelle lecture du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-10T15:00:00.000Z",
       "dateFin": null,
@@ -984,7 +993,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31120",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
       "type": "seance_type",
       "dateDebut": "2026-12-11T08:00:00.000Z",
       "dateFin": null,
@@ -1020,7 +1029,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462012",
-      "titre": "examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe JUVIN, rapporteur général).",
+      "titre": "examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-11T13:00:00.000Z",
       "dateFin": null,
@@ -1046,6 +1055,42 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDS31164",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "type": "seance_type",
+      "dateDebut": "2026-12-13T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31166",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "type": "seance_type",
+      "dateDebut": "2026-12-13T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31165",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "type": "seance_type",
+      "dateDebut": "2026-12-14T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462020",
+      "titre": "audition de M. Cédric Audenis directeur des études et synthèses économiques de l’Institut national de la statistique et des études économiques (Insee), accompagné de M. Corentin Trévien responsable de la division « marché et entreprises » au sein de cette direction.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO888178"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31125",
       "titre": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
       "type": "seance_type",
@@ -1053,6 +1098,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462021",
+      "titre": "audition de Mme Karima Delli, présidente de l'association Respire, accompagnée de M. Tony Renucci, directeur général.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-14T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO888178"
     },
     {
       "uid": "RUANR5L17S2027IDS31150",
@@ -1152,6 +1206,15 @@
       "dateFin": null,
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDFL462030",
+      "titre": "Audition de représentants du Collectif Handicaps.",
+      "type": "reunionInitParlementaire_type",
+      "dateDebut": "2026-12-16T07:30:00.000Z",
+      "dateFin": null,
+      "lieu": "salon Mansart (32 rue Saint-Dominique)",
+      "organisateur": "PO854471"
     },
     {
       "uid": "RUANR5L17S2027IDC461933",

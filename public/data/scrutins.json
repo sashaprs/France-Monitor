@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-09T17:43:21.461Z",
+  "updatedAt": "2026-12-10T05:29:29.565Z",
   "scrutins": [
+    {
+      "numero": "10383",
+      "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+      "date": "2026-12-09",
+      "sort": null,
+      "nombreVotants": "421",
+      "pour": "420",
+      "contre": "0",
+      "abstentions": "1",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10384",
+      "titre": "l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture).",
+      "date": "2026-12-09",
+      "sort": null,
+      "nombreVotants": "113",
+      "pour": "74",
+      "contre": "18",
+      "abstentions": "21",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10382",
+      "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+      "date": "2026-12-09",
+      "sort": null,
+      "nombreVotants": "464",
+      "pour": "321",
+      "contre": "5",
+      "abstentions": "138",
+      "nonVotants": "1"
+    },
     {
       "numero": "10374",
       "titre": "l'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
@@ -516,39 +549,6 @@
       "pour": "25",
       "contre": "64",
       "abstentions": "0",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10334",
-      "titre": "l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "date": "2026-12-03",
-      "sort": null,
-      "nombreVotants": "91",
-      "pour": "30",
-      "contre": "61",
-      "abstentions": "0",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10321",
-      "titre": "l'amendement n° 49 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "date": "2026-12-03",
-      "sort": null,
-      "nombreVotants": "89",
-      "pour": "25",
-      "contre": "63",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10327",
-      "titre": "l'amendement n° 1 de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
-      "date": "2026-12-03",
-      "sort": null,
-      "nombreVotants": "71",
-      "pour": "27",
-      "contre": "42",
-      "abstentions": "2",
       "nonVotants": "2"
     }
   ]

@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-11T11:30:04.557Z",
+  "updatedAt": "2026-12-11T20:34:40.446Z",
   "scrutins": [
+    {
+      "numero": "10419",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+      "date": "2026-12-11",
+      "sort": null,
+      "nombreVotants": "125",
+      "pour": "125",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10420",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+      "date": "2026-12-11",
+      "sort": null,
+      "nombreVotants": "172",
+      "pour": "172",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
     {
       "numero": "10407",
       "titre": "l'amendement n° 12 de Mme Erodi à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
@@ -527,28 +549,6 @@
       "pour": "79",
       "contre": "0",
       "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10371",
-      "titre": "l'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "74",
-      "pour": "31",
-      "contre": "40",
-      "abstentions": "3",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10379",
-      "titre": "l'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "77",
-      "pour": "67",
-      "contre": "0",
-      "abstentions": "10",
       "nonVotants": "2"
     }
   ]

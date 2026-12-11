@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-11T01:16:19.502Z",
+  "updatedAt": "2026-12-11T11:30:05.641Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31112",
-      "titre": "Questions orales sans débat (salle Lamartine)",
-      "type": "seance_type",
-      "dateDebut": "2026-12-08T08:00:00.000Z",
-      "dateFin": "2026-12-08T11:30:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461914",
-      "titre": "nomination du bureau ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T08:10:00.000Z",
-      "dateFin": "2026-12-08T09:05:00.000Z",
-      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO889173"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462005",
-      "titre": "nomination du bureau ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T09:05:00.000Z",
-      "dateFin": "2026-12-08T09:55:00.000Z",
-      "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
-      "organisateur": "PO889793"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461953",
-      "titre": "audition du Médecin général des armées Jacques Margery, directeur central du Service de santé des armées (DCSSA).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-08T11:00:00.000Z",
-      "dateFin": "2026-12-08T13:00:00.000Z",
-      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
-      "organisateur": "PO889334"
-    },
     {
       "uid": "RUANR5L17S2027IDC461977",
       "titre": "- Banque des territoires\rM. Gil Vauquelin, directeur de la transformation écologique\rMme Solène Le Fur, directrice du programme Aquagir et responsable de l’offre transverse Biodiversité\rMme Nasrine Maameri, conseillère relations institutionnelles",
@@ -117,6 +81,15 @@
       "dateFin": "2026-12-08T15:45:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462076",
+      "titre": "audition, non ouverte à la presse, de M. Jean Brun, Délégué Général de Locales.tv",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-08T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO879996"
     },
     {
       "uid": "RUANR5L17S2027IDC461988",
@@ -852,7 +825,7 @@
       "titre": "Discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
       "type": "seance_type",
       "dateDebut": "2026-12-10T14:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T19:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -888,7 +861,7 @@
       "titre": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
       "type": "seance_type",
       "dateDebut": "2026-12-10T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-10T23:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -1118,6 +1091,15 @@
       "organisateur": "PO883902"
     },
     {
+      "uid": "RUANR5L17S2027IDC462079",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion, en nouvelle lecture, sur le projet de loi, modifié par l’Assemblée nationale, visant la relance et la décentralisation du logement (n° 3604) (Mme Annaïg Le Meur, rapporteure)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T13:45:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462067",
       "titre": "audition du Bureau de liaison des organisations du cinéma (Bloc) – M. Stéphane Demoustier, coprésident et membre du conseil d’administration de la Société des réalisatrices et réalisateurs de films (SRF), Mme Margaux Lacoste, déléguée général adjointe de la SRF, Mme Julie Lorimy, déléguée générale du Syndicat de la production indépendante (SPI), Mme Marion Golléty, déléguée du cinéma du SPI, Mme Albane de Jourdan, membre du conseil de direction de l’Union des producteurs de cinéma (UPC), et M. Jean Pierre Giansilj, délégué général de l’UPC.",
       "type": "reunionCommission_type",
@@ -1289,8 +1271,8 @@
       "organisateur": "PO59046"
     },
     {
-      "uid": "RUANR5L17S2027IDC461874",
-      "titre": "audition de M. Alain Di Crescenzo, président de CCI France.",
+      "uid": "RUANR5L17S2027IDC462080",
+      "titre": "– nomination d’un rapporteur sur le projet de nomination, en application de l’article 13 de la Constitution, de M. Éric Bothorel aux fonctions de président de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep) ;\r– nomination d’un rapporteur sur le projet de renouvellement, en application de l’article 13 de la Constitution, de M. Benoît Coeuré aux fonctions de président de l’Autorité de la concurrence ;\r– nomination de rapporteurs en vue de la séance thématique de contrôle du 3 février 2027 sur le thème « Superposition des normes : coût réel pour l’économie, les entreprises et les collectivités » ;\r– audition de M. Franck Lebeugle, directeur général de l’Association française de normalisation (Afnor).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:30:00.000Z",
       "dateFin": null,
@@ -1314,6 +1296,15 @@
       "dateFin": null,
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461874",
+      "titre": "audition de M. Alain Di Crescenzo, président de CCI France.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
     },
     {
       "uid": "RUANR5L17S2027IDC461875",
@@ -1380,7 +1371,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461760",
-      "titre": "- Nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (n° 3180) : examen de la proposition de résolution européenne ;\r- Déplacement d’une délégation de la commission à Lampedusa : communication ;\r– Nomination de rapporteur sur : \r- la proposition de résolution européenne relative aux actes d’agression et de répression commis par la Fédération de Russie (n° 3473) ;\r- la proposition de résolution européenne visant à interdire toute relation commerciale avec les colonies israéliennes illégales installées dans le Territoire palestinien occupé et sur le plateau du Golan (n° 3474).",
+      "titre": "nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (n° 3180) : examen de la proposition de résolution européenne ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T14:00:00.000Z",
       "dateFin": null,
@@ -1514,6 +1505,15 @@
       "organisateur": "PO885414"
     },
     {
+      "uid": "RUANR5L17S2027IDC462075",
+      "titre": "audition à huis clos de M. Hugues Bricq, directeur du renseignement de la préfecture de police de Paris et de M. Bertrand Chamoulaud, directeur national de renseignement territorial, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO59051"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462062",
       "titre": "-Table ronde d’associations de parents d’élèves : sous réserve de confirmation",
       "type": "reunionCommission_type",
@@ -1530,6 +1530,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462077",
+      "titre": "table ronde, dans le cadre des travaux d’enquête menés sur les événements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958), regroupant les organisations syndicales de la police suivants :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T14:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle Lamartine – 101 rue de l'Université, 1er sous-sol",
+      "organisateur": "PO59051"
     },
     {
       "uid": "RUANR5L17S2027IDC462063",
@@ -1595,6 +1604,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462081",
+      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-05T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462082",
+      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-05T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31143",
       "titre": "Suite du débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
       "type": "seance_type",
@@ -1602,6 +1629,24 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462078",
+      "titre": "Examen de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (n°2479) (M. Jean Terlier, rapporteur) ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
+      "organisateur": "PO59051"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462083",
+      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
     },
     {
       "uid": "RUANR5L17S2027IDC462032",
@@ -1631,6 +1676,15 @@
       "organisateur": "PO415287"
     },
     {
+      "uid": "RUANR5L17S2027IDC462084",
+      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T14:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31145",
       "titre": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias",
       "type": "seance_type",
@@ -1638,6 +1692,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462085",
+      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
     },
     {
       "uid": "RUANR5L17S2027IDS31146",

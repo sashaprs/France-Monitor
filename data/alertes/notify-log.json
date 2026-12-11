@@ -1,9 +1,9 @@
 {
- "execute_le": "2026-12-10T07:26:44.510Z",
+ "execute_le": "2026-12-11T01:17:04.170Z",
  "dry_run": false,
  "profils": {
   "test-nomoslab": {
-   "evenements": 19,
+   "evenements": 21,
    "canaux": {
     "email": "échec : Resend HTTP 401 : {\"message\":\"API key is invalid\",\"name\":\"validation_error\",\"statusCode\":401}"
    }

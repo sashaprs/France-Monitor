@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:34:41.827Z",
+  "updatedAt": "2026-12-12T05:13:34.522Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC462019",
@@ -696,7 +696,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31121",
-      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
       "type": "seance_type",
       "dateDebut": "2026-12-11T14:00:00.000Z",
       "dateFin": "2026-12-11T15:30:00.000Z",
@@ -750,7 +750,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31165",
-      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
       "type": "seance_type",
       "dateDebut": "2026-12-14T08:00:00.000Z",
       "dateFin": null,
@@ -912,7 +912,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462079",
-      "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion, en nouvelle lecture, sur le projet de loi, modifié par l’Assemblée nationale, visant la relance et la décentralisation du logement (n° 3604) (Mme Annaïg Le Meur, rapporteure)",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion, en nouvelle lecture, sur le projet de loi, modifié par l’Assemblée nationale, visant la relance et la décentralisation du logement (n° 3604) (Mme Annaïg Le Meur, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T13:45:00.000Z",
       "dateFin": null,
@@ -1011,7 +1011,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462112",
-      "titre": "- Table ronde sur le rôle des facteurs environnementaux dans la recrudescence des épidémies :",
+      "titre": "table ronde sur le rôle des facteurs environnementaux dans la recrudescence des épidémies :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T15:30:00.000Z",
       "dateFin": null,
@@ -1109,6 +1109,15 @@
       "organisateur": "PO59047"
     },
     {
+      "uid": "RUANR5L17S2027IDS31169",
+      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+      "type": "seance_type",
+      "dateDebut": "2026-12-16T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461943",
       "titre": "désignation de rapporteurs sur la mission flash sur la gestion des événements climatiques de l’été 2026 et les moyens d’y faire face à l’avenir ;",
       "type": "reunionCommission_type",
@@ -1137,7 +1146,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462113",
-      "titre": "Examen de la proposition de loi visant à ce que toute amende soit payée (n° 3516) (Mme Nathalie Colin Oesterlé, rapporteure)",
+      "titre": "examen de la proposition de loi visant à ce que toute amende soit payée (n° 3516) (Mme Nathalie Colin Oesterlé, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:30:00.000Z",
       "dateFin": null,
@@ -1146,7 +1155,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462080",
-      "titre": "– nomination d’un rapporteur sur le projet de nomination, en application de l’article 13 de la Constitution, de M. Éric Bothorel aux fonctions de président de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep) ;\r– nomination d’un rapporteur sur le projet de renouvellement, en application de l’article 13 de la Constitution, de M. Benoît Coeuré aux fonctions de président de l’Autorité de la concurrence ;\r– nomination de rapporteurs en vue de la séance thématique de contrôle du 3 février 2027 sur le thème « Superposition des normes : coût réel pour l’économie, les entreprises et les collectivités » ;\r– audition de M. Franck Lebeugle, directeur général de l’Association française de normalisation (Afnor).",
+      "titre": "nomination d’un rapporteur sur le projet de nomination, en application de l’article 13 de la Constitution, de M. Éric Bothorel aux fonctions de président de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:30:00.000Z",
       "dateFin": null,
@@ -1434,7 +1443,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462068",
-      "titre": "- éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
+      "titre": "éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T19:45:00.000Z",
       "dateFin": null,

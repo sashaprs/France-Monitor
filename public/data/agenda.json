@@ -1,51 +1,6 @@
 {
-  "updatedAt": "2026-12-13T08:24:40.611Z",
+  "updatedAt": "2026-12-13T09:27:01.534Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461758",
-      "titre": "audition du CCNE sur son avis préalable à une future révision des lois de bioéthique.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T08:30:00.000Z",
-      "dateFin": "2026-12-10T09:55:00.000Z",
-      "lieu": "Sénat (Salle 213 - commission des affaires sociales - Palais du Luxembourg)",
-      "organisateur": "PO273589"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461959",
-      "titre": "audition de Mmes Bénédicte Durand, présidente du Cnous et Emmanuelle Dubrana, directrice générale déléguée et de M. Xavier-Txabi Bertrand, sous-directeur de la vie étudiante par intérim.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T08:30:00.000Z",
-      "dateFin": "2026-12-10T09:30:00.000Z",
-      "lieu": "Salle 4075 –  9 rue de Bourgogne, Rez-de-chaussée",
-      "organisateur": "PO885460"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461965",
-      "titre": "audition du général de division Jean de Monicault, commandant supérieur des Forces armées de la zone Sud de l’océan Indien (FAZSOI).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T08:30:00.000Z",
-      "dateFin": "2026-12-10T09:30:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO885429"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461920",
-      "titre": "nomination du bureau ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T08:40:00.000Z",
-      "dateFin": "2026-12-10T10:40:00.000Z",
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO889180"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461962",
-      "titre": "audition de magistrats de la Cour des comptes : M. Paul Serre, président de chambre, rapporteur général, M. Emmanuel Suard, président de section à la 3e chambre, conseiller maître, M. Arnaud Oseredczuk, président de section à la 5e chambre, conseiller maître, Mme Lise Fechner, conseillère référendaire en service extraordinaire à la 3e chambre, accompagnés de Mme Aude Bornens, conseillère référendaire en service extraordinaire, chargée de mission auprès du rapporteur général.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-10T09:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salon Gabriel – 101 rue de l'Université, Rez-de-chaussée",
-      "organisateur": "PO885320"
-    },
     {
       "uid": "RUANR5L17S2027IDC461952",
       "titre": "audition des représentants de KNDS : M. Alexandre Dupuy, directeur des Affaires gouvernementales et institutionnelles, M. François-Xavier Mercey, Expert opérationnel MCO et M. Paul Canneva, Chargé de mission affaires publiques France et Europe.",

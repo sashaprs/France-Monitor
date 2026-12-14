@@ -1,69 +1,6 @@
 {
-  "updatedAt": "2026-12-14T01:38:20.014Z",
+  "updatedAt": "2026-12-14T16:55:03.912Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31120",
-      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-      "type": "seance_type",
-      "dateDebut": "2026-12-11T08:00:00.000Z",
-      "dateFin": "2026-12-11T11:00:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461946",
-      "titre": "audition du Général Fabrice Talarico, Commandant de l'Aviation légère de l'armée de Terre.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-11T08:00:00.000Z",
-      "dateFin": "2026-12-11T09:30:00.000Z",
-      "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
-      "organisateur": "PO880730"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461945",
-      "titre": "audition du GCA Bruno Baratz, commandant du Commandement du combat futur.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-11T09:30:00.000Z",
-      "dateFin": "2026-12-11T11:00:00.000Z",
-      "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
-      "organisateur": "PO880730"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461944",
-      "titre": "audition de M. Cédric Goubet, président de Safran Helicopter Engines.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-11T12:00:00.000Z",
-      "dateFin": "2026-12-11T13:30:00.000Z",
-      "lieu": "Salle 4016 –  9 rue de Bourgogne, Rez-de-chaussée",
-      "organisateur": "PO880730"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462012",
-      "titre": "examen, en nouvelle lecture, en application de l’article 88 du Règlement, des amendements au projet de loi de finances pour 2027 (n°3609) (M. Philippe Juvin, rapporteur général).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-11T13:00:00.000Z",
-      "dateFin": "2026-12-11T13:20:00.000Z",
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31121",
-      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-      "type": "seance_type",
-      "dateDebut": "2026-12-11T14:00:00.000Z",
-      "dateFin": "2026-12-11T15:30:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462088",
-      "titre": "Thales \rM. Philippe Vallée, directeur général adjoint cybersécurité et identité numérique",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-11T16:00:00.000Z",
-      "dateFin": "2026-12-11T16:45:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO889686"
-    },
     {
       "uid": "RUANR5L17S2027IDS31122",
       "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
@@ -147,7 +84,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462042",
-      "titre": "audition, ouverte à la presse, de MM. Grégory Maciazek, directeur de cabinet du recteur de l’académie de Nice, Jean-Claude Nicolas, chef du pôle Valeurs de la République, et Michaël Masson, conseiller technique sécurité et chef des équipes mobiles académiques de sécurité.",
+      "titre": "audition, ouverte à la presse, du rectorat de l'académie de Nice, MM Jean-Claude Nicolas, chef du pôle Valeurs de la République, et Michaël Masson, conseiller technique sécurité et chef des équipes mobiles académiques de sécurité.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-14T11:00:00.000Z",
       "dateFin": null,
@@ -857,6 +794,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462123",
+      "titre": "audition conjointe d’associations représentatives des collectivités : M. Yves Le Breton, préfet, directeur général de Départements de France ; Mme Sarah Persil, vice-présidente de la région Bourgogne-Franche-Comté, représentant Régions de France.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462016",
       "titre": "table ronde\r– Terre de liens\rM. Tanguy Martin, médiateur foncier Pays de la Loire, chargé de plaidoyer nationale\r– Association pour l'Amélioration de la Gouvernance de la Terre, de l'Eau et des Ressources Naturelles (AGTER)\rM. Robert Levesque, président\rM. Mathieu Perdriault, coordinateur de l'association",
       "type": "reunionCommission_type",
@@ -864,6 +810,15 @@
       "dateFin": null,
       "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
       "organisateur": "PO885414"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462125",
+      "titre": "audition de M. Pascal Brice, président, et Mme Nathalie Latour, directrice générale, Fédération des acteurs de la solidarité (FAS).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T09:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
     },
     {
       "uid": "RUANR5L17S2027IDC462111",
@@ -900,6 +855,15 @@
       "dateFin": "2026-12-17T12:00:00.000Z",
       "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
       "organisateur": "PO889334"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462126",
+      "titre": "audition de M. Martin Bobel, vice-président en charge des sujets de financement, Mme Brigitte Clavagnier, membre du conseil d’administration, et M. David Ratinaud, responsable plaidoyer, Le Mouvement associatif.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-17T10:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 8838 – 233 boulevard Saint-Germain, 8ème étage",
+      "organisateur": "PO885320"
     },
     {
       "uid": "RUANR5L17S2027IDC462098",
@@ -1244,6 +1208,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462124",
+      "titre": "Audition publique sur la souveraineté française et européenne en matière d’IA (rapporteurs : Alexandre Sabatou, député, et Martine Berthet, sénatrice)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-14T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat (Salle Olympe de Gouges – 4 rue Casimir Delavigne)",
+      "organisateur": "PO273589"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31159",
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
       "type": "seance_type",
@@ -1298,6 +1271,24 @@
       "organisateur": "PO854354"
     },
     {
+      "uid": "RUANR5L17S2027IDC462127",
+      "titre": "Audition publique sur les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-21T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale (Salle 7040 – 103 rue de l'Université, 2ème sous-sol)",
+      "organisateur": "PO273589"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462128",
+      "titre": "Examen des conclusions des auditions publiques sur :\r• La souveraineté française et européenne en matière d’IA (rapporteurs : Alexandre Sabatou, député, et Martine Berthet, sénatrice)\r• L’enseignement des sciences (rapporteurs : Pascal Lecamp, député, et Didier Rambaud, sénateur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-28T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat (Salle Olympe de Gouges – 4 rue Casimir Delavigne)",
+      "organisateur": "PO273589"
+    },
+    {
       "uid": "RUANR5L17S2027IDFL461590",
       "titre": "Audition du Club du bouledogue français sur le thème de la situation actuelle de l’élevage canin et des enjeux autour des races brachycéphales.",
       "type": "reunionInitParlementaire_type",
@@ -1307,6 +1298,15 @@
       "organisateur": "PO854354"
     },
     {
+      "uid": "RUANR5L17S2027IDC462129",
+      "titre": "Examen des conclusions de l’audition publique sur :\r• Les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)\rExamen de trois notes scientifiques :\r• La colonisation de Mars (rapporteur : Arnaud Saint Martin, député)\r• Les nouvelles technologies d’exploitation minière (rapporteurs : Gérard Leseul et Olga Givernet, députés, et Martine Berthet, sénatrice)\r• Les impacts environnementaux et sanitaires de l’acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-11T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale (Salle 7040 – 103 rue de l'Université, 2ème sous-sol)",
+      "organisateur": "PO273589"
+    },
+    {
       "uid": "RUANR5L17S2027IDFL462018",
       "titre": "Audition de l’Union des voleries, des fauconneries et des éleveurs sur le thème des difficultés croissantes rencontrées dans les domaines de la fauconnerie, des voleries fixes et mobiles, de l'élevage de rapaces, de l'effarouchement et de la régulation aviaire.",
       "type": "reunionInitParlementaire_type",
@@ -1314,6 +1314,15 @@
       "dateFin": null,
       "lieu": "salon Gabriel (101 rue de l'Université)",
       "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462130",
+      "titre": "Examen de trois notes scientifiques :\r• L’adaptation de la forêt au changement climatique (rapporteurs : Dominique Voynet, députée, et Michaël Weber, sénateur)\r• La vérification en ligne de l’âge des internautes (rapporteurs : Alexandre Sabatou, député, et David Ros, sénateur)\r• Les semi-conducteurs, un enjeu stratégique (rapporteurs : Emeric Salmon, député, et Ludovic Haye, sénateur)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-25T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat (Salle Olympe de Gouges – 4 rue Casimir Delavigne)",
+      "organisateur": "PO273589"
     }
   ]
 }

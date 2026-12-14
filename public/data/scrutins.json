@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-14T01:38:18.189Z",
+  "updatedAt": "2026-12-14T16:55:02.973Z",
   "scrutins": [
+    {
+      "numero": "10422",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "172",
+      "pour": "172",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10421",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "130",
+      "pour": "130",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "2"
+    },
     {
       "numero": "10419",
       "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
@@ -525,28 +547,6 @@
       "sort": null,
       "nombreVotants": "82",
       "pour": "81",
-      "contre": "0",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10376",
-      "titre": "l'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "77",
-      "pour": "75",
-      "contre": "1",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10375",
-      "titre": "l'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "80",
-      "pour": "79",
       "contre": "0",
       "abstentions": "1",
       "nonVotants": "2"

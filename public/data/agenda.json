@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-14T16:55:03.912Z",
+  "updatedAt": "2026-12-14T20:33:12.076Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31122",
-      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-      "type": "seance_type",
-      "dateDebut": "2026-12-11T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31164",
       "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",

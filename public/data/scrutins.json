@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:33:10.431Z",
+  "updatedAt": "2026-12-15T13:10:16.333Z",
   "scrutins": [
     {
       "numero": "10422",
@@ -21,6 +21,61 @@
       "pour": "130",
       "contre": "0",
       "abstentions": "0",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10425",
+      "titre": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "312",
+      "pour": "312",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10423",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "125",
+      "pour": "125",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10424",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "166",
+      "pour": "166",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10427",
+      "titre": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "292",
+      "pour": "230",
+      "contre": "58",
+      "abstentions": "4",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10426",
+      "titre": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+      "date": "2026-12-14",
+      "sort": null,
+      "nombreVotants": "296",
+      "pour": "220",
+      "contre": "0",
+      "abstentions": "76",
       "nonVotants": "2"
     },
     {
@@ -190,7 +245,7 @@
     },
     {
       "numero": "10418",
-      "titre": "l'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés (première lecture).",
+      "titre": "l'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (première lecture).",
       "date": "2026-12-10",
       "sort": null,
       "nombreVotants": "58",
@@ -494,61 +549,6 @@
       "pour": "63",
       "contre": "0",
       "abstentions": "11",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10381",
-      "titre": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "85",
-      "pour": "75",
-      "contre": "9",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10365",
-      "titre": "l'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "74",
-      "pour": "57",
-      "contre": "10",
-      "abstentions": "7",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10370",
-      "titre": "l'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "81",
-      "pour": "34",
-      "contre": "46",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10373",
-      "titre": "l'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "83",
-      "pour": "67",
-      "contre": "11",
-      "abstentions": "5",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10377",
-      "titre": "l'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "82",
-      "pour": "81",
-      "contre": "0",
-      "abstentions": "1",
       "nonVotants": "2"
     }
   ]

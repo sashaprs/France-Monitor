@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:33:12.076Z",
+  "updatedAt": "2026-12-15T13:10:17.923Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDS31164",
@@ -33,9 +33,18 @@
       "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
       "type": "seance_type",
       "dateDebut": "2026-12-14T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-14T13:20:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUSNR5L17S2027IDS31170",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-14T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
     },
     {
       "uid": "RUANR5L17S2027IDC462040",
@@ -114,7 +123,7 @@
       "titre": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
       "type": "seance_type",
       "dateDebut": "2026-12-14T15:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-14T18:30:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -141,7 +150,7 @@
       "titre": "nomination du bureau ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-15T09:00:00.000Z",
       "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
       "organisateur": "PO889814"
     },
@@ -174,21 +183,12 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462066",
-      "titre": "audition du Bureau de liaison des industries cinématographiques (Blic) – Mme Hélène Herschel, secrétaire générale, et déléguée générale de la Fédération nationale des éditeurs de films (Fnef), Mme Hortense de Labriffe, déléguée générale de l’Association des producteurs indépendants (API), et M. Stephen Bender, délégué général de la Fédération des industries du cinéma, de l’audiovisuel et du multimédia (Ficam).",
+      "titre": "audition du Bureau de liaison des industries cinématographiques (Blic) –Mme Sidonie Dumas, présidente du Blic et présidente de l'Association des producteurs indépendants (API), Mme Hélène Herschel, secrétaire générale, et déléguée générale de la Fédération nationale des éditeurs de films (Fnef), Mme Hortense de Labriffe, déléguée générale de l’Association des producteurs indépendants (API), et M. Stephen Bender, délégué général de la Fédération des industries du cinéma, de l’audiovisuel et du multimédia (Ficam).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T13:00:00.000Z",
       "dateFin": null,
       "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
       "organisateur": "PO883902"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462087",
-      "titre": "Ambassade du Royaume-Uni en France\rM. Matt Battersby, chargé de liaison principal pour la France à la direction du fret et des frontières du ministère britannique des transports (Department for Transport)",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T13:00:00.000Z",
-      "dateFin": "2026-12-15T13:45:00.000Z",
-      "lieu": "Salle 4075 - 9 rue de Bourgogne",
-      "organisateur": "PO889686"
     },
     {
       "uid": "RUANR5L17S2027IDC462079",
@@ -308,6 +308,15 @@
       "organisateur": "PO419604"
     },
     {
+      "uid": "RUANR5L17S2027IDC462087",
+      "titre": "Thales \rM. Philippe Vallée, directeur général adjoint cybersécurité et identité numérique",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T16:00:00.000Z",
+      "dateFin": "2026-12-15T16:45:00.000Z",
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO889686"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462059",
       "titre": "-Table ronde d’associations de protection des enfants :",
       "type": "reunionCommission_type",
@@ -345,7 +354,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31128",
-      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
       "type": "seance_type",
       "dateDebut": "2026-12-15T20:30:00.000Z",
       "dateFin": null,
@@ -381,7 +390,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC461868",
-      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs) ;",
+      "titre": "présentation, ouverte à la presse, du bilan annuel d’activité des délégations françaises auprès de l’Union interparlementaire et des Assemblées parlementaires de la francophonie, du Conseil de l’Europe, de l’Organisation du traité de l’Atlantique Nord et de l’Organisation pour la sécurité et la coopération en Europe par les chefs de celles-ci, suivie d’un échange de vues sur la portée de leur action en termes de diplomatie parlementaire ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
       "dateFin": null,
@@ -426,7 +435,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462113",
-      "titre": "examen de la proposition de loi visant à ce que toute amende soit payée (n° 3516) (Mme Nathalie Colin Oesterlé, rapporteure) ;",
+      "titre": "création d’une mission « flash » sur la gouvernance du régime de retraite des artistes-auteurs ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:30:00.000Z",
       "dateFin": null,
@@ -462,7 +471,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462107",
-      "titre": "audition de M. Stéphane Delpeyrat-Vincent, maire de Saint-Médard-en-Jalles, et de Mme Marylène Moucheron, maire de Die, sur les conséquences des évènements climatiques de l’été 2026 pour les communes.",
+      "titre": "audition de M. Stéphane Delpeyrat-Vincent, maire de Saint-Médard-en-Jalles, de Mme Marylène Moucheron, maire de Die, de M. Pascal Baudin, maire de Bellegarde en Diois, et de M. Julien Gondard, maire de Fontainebleau, sur les conséquences des évènements climatiques de l’été 2026 pour les communes.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T09:30:00.000Z",
       "dateFin": null,
@@ -1010,6 +1019,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462131",
+      "titre": "table ronde, à strict huis clos, sur les stratégies d’ingérence de grandes puissances contre les intérêts français et européens dans certains pays étrangers, avec la participation notamment de M. Jean-Marc Grosgurin, ambassadeur de France à Madagascar.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462078",
       "titre": "Examen de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (n°2479) (M. Jean Terlier, rapporteur) ;",
       "type": "reunionCommission_type",
@@ -1037,6 +1055,15 @@
       "organisateur": "PO419604"
     },
     {
+      "uid": "RUANR5L17S2027IDC462132",
+      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31144",
       "titre": "Questions au Gouvernement",
       "type": "seance_type",
@@ -1044,6 +1071,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462136",
+      "titre": "audition de M. Hervé Chneiweiss, dont la nomination à la présidence du Comité consultatif national d’éthique pour les sciences de la vie et de la santé est envisagée (Mme Karen Erodi, rapporteure), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
+      "organisateur": "PO420120"
     },
     {
       "uid": "RUANR5L17S2027IDC462038",
@@ -1137,7 +1173,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462114",
-      "titre": "Table ronde sur les aliments ultratransformés",
+      "titre": "table ronde sur les aliments ultratransformés.",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-12T15:30:00.000Z",
       "dateFin": null,
@@ -1152,6 +1188,24 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462133",
+      "titre": "examen, ouvert à la presse, et vote sur les projets de loi suivants :\r- projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles et de la convention d’extradition entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles (n° 3552) (Mme Estelle Youssouffa, rapporteure) ;\r- projet de loi autorisant l’approbation de sept conventions relatives à l’autorisation d’exercer une activité professionnelle rémunérée au profit des conjoints ou membres de la famille des agents des missions officielles de chaque État dans l’autre (Angola, Bosnie-Herzégovine, Cameroun, sultanat d’Oman, Ouzbékistan, Togo, Vietnam) (sous réserve de son dépôt) (NNN., rapporteur).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462134",
+      "titre": "communication, ouverte à la presse, sur le déplacement effectué par une délégation de la commission au Liban et en Syrie, du 11 au 14 décembre 2026 (Mme Carole Guillerm, M. Jean-Paul Lecoq et M. Pierre Pribetich, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T09:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
     },
     {
       "uid": "RUANR5L17S2027IDS31156",
@@ -1260,6 +1314,15 @@
       "dateFin": null,
       "lieu": "9e Bureau",
       "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462135",
+      "titre": "examen, ouvert à la presse, du rapport d’information sur la géopolitique de l’eau douce au XXIe siècle (M. Pierre-Yves Cadalen et M. Stéphane Rambaud, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-20T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
     },
     {
       "uid": "RUANR5L17S2027IDC462127",

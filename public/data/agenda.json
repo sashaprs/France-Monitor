@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:10:17.923Z",
+  "updatedAt": "2026-12-16T00:06:38.260Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDS31164",
@@ -191,15 +191,6 @@
       "organisateur": "PO883902"
     },
     {
-      "uid": "RUANR5L17S2027IDC462079",
-      "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion, en nouvelle lecture, sur le projet de loi, modifié par l’Assemblée nationale, visant la relance et la décentralisation du logement (n° 3604) (Mme Annaïg Le Meur, rapporteure).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T13:45:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419610"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462067",
       "titre": "audition du Bureau de liaison des organisations du cinéma (Bloc) – M. Stéphane Demoustier, coprésident et membre du conseil d’administration de la Société des réalisatrices et réalisateurs de films (SRF), Mme Margaux Lacoste, déléguée général adjointe de la SRF, Mme Julie Lorimy, déléguée générale du Syndicat de la production indépendante (SPI), Mme Marion Golléty, déléguée du cinéma du SPI, Mme Albane de Jourdan, membre du conseil de direction de l’Union des producteurs de cinéma (UPC), et M. Jean Pierre Giansilj, délégué général de l’UPC.",
       "type": "reunionCommission_type",
@@ -207,6 +198,15 @@
       "dateFin": null,
       "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
       "organisateur": "PO883902"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462079",
+      "titre": "examen, en application de l’article 88 du Règlement, des amendements restant en discussion, en nouvelle lecture, sur le projet de loi, modifié par l’Assemblée nationale, visant la relance et la décentralisation du logement (n° 3604) (Mme Annaïg Le Meur, rapporteure).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T13:50:00.000Z",
+      "dateFin": "2026-12-15T13:50:00.000Z",
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
     },
     {
       "uid": "RUANR5L17S2027IDS31127",
@@ -434,6 +434,15 @@
       "organisateur": "PO59046"
     },
     {
+      "uid": "RUANR5L17S2027IDC462065",
+      "titre": "examen de la proposition de résolution européenne visant à renforcer la transparence fiscale publique des multinationales dans l’Union européenne (n° 3192) (M. Carlos Martens Bilongo, rapporteur).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T08:15:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
+      "organisateur": "PO59048"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462113",
       "titre": "création d’une mission « flash » sur la gouvernance du régime de retraite des artistes-auteurs ;",
       "type": "reunionCommission_type",
@@ -506,15 +515,6 @@
       "organisateur": "PO419610"
     },
     {
-      "uid": "RUANR5L17S2027IDC462065",
-      "titre": "examen de la proposition de résolution européenne visant à renforcer la transparence fiscale publique des multinationales dans l’Union européenne (n° 3192) (M. Carlos Martens Bilongo, rapporteur).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T10:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462115",
       "titre": "audition des représentants de l'Agence pour l’enseignement français à l’étranger (aefe) : M. Alexandre Morois, directeur général de l’AEFE, Mme Vanessa Léglise, conseillère aux relations institutionnelles, M. Laurent  Metais, chef du bureau parcours des élèves et orientation, Direction de l’Enseignement, de l’Orientation et de la Formation et M. Gérard Colavecchio, chef du bureau de la formation et de l’innovation, Direction de l’Enseignement, de l’Orientation et de la Formation.",
       "type": "reunionCommission_type",
@@ -552,7 +552,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31129",
-      "titre": "Questions au Gouvernement",
+      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
       "type": "seance_type",
       "dateDebut": "2026-12-16T13:00:00.000Z",
       "dateFin": null,
@@ -651,7 +651,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462060",
-      "titre": "-Audition d’un syndicat du service de la protection judiciaire de la jeunesse :\rSNPES – PJJ /FSU – Mme Marielle Hauchecorne et M Matthieu Herblin",
+      "titre": "-Audition d’un syndicat du service de la protection judiciaire de la jeunesse :\rSNPES – PJJ /FSU – Mme Marielle Hauchecorne et Mme Audrey Gilbert",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T14:30:00.000Z",
       "dateFin": null,
@@ -734,7 +734,7 @@
       "uid": "RUANR5L17S2027IDC462068",
       "titre": "éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T19:45:00.000Z",
+      "dateDebut": "2026-12-16T18:15:00.000Z",
       "dateFin": null,
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO59048"
@@ -750,7 +750,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31130",
-      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
       "type": "seance_type",
       "dateDebut": "2026-12-16T20:30:00.000Z",
       "dateFin": null,
@@ -1236,7 +1236,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDS31157",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
       "type": "seance_type",
       "dateDebut": "2027-01-13T20:30:00.000Z",
       "dateFin": null,
@@ -1307,6 +1307,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDS31171",
+      "titre": "Discussion de la proposition de loi, adoptée par le Sénat, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+      "type": "seance_type",
+      "dateDebut": "2027-01-18T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31172",
+      "titre": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+      "type": "seance_type",
+      "dateDebut": "2027-01-18T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
       "uid": "RUANR5L17S2027IDFL461395",
       "titre": "Audition de Mme Laurence Damoiseau, conceptrice du prototype registre national des interdictions de détenir des animaux (RNIDA), sur le thème de l’amélioration de l’effectivité des interdictions de détention prononcées à l’encontre de certaines personnes et du renforcement de la protection animale.",
       "type": "reunionInitParlementaire_type",
@@ -1314,6 +1332,24 @@
       "dateFin": null,
       "lieu": "9e Bureau",
       "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31173",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-19T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31174",
+      "titre": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+      "type": "seance_type",
+      "dateDebut": "2027-01-19T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
     },
     {
       "uid": "RUANR5L17S2027IDC462135",
@@ -1325,6 +1361,33 @@
       "organisateur": "PO59047"
     },
     {
+      "uid": "RUANR5L17S2027IDS31175",
+      "titre": "Questions au Gouvernement",
+      "type": "seance_type",
+      "dateDebut": "2027-01-20T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31176",
+      "titre": "Sous réserve de sa transmission, suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+      "type": "seance_type",
+      "dateDebut": "2027-01-20T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31177",
+      "titre": "Discussion du projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles",
+      "type": "seance_type",
+      "dateDebut": "2027-01-21T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462127",
       "titre": "Audition publique sur les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)",
       "type": "reunionCommission_type",
@@ -1332,6 +1395,51 @@
       "dateFin": null,
       "lieu": "Assemblée nationale (Salle 7040 – 103 rue de l'Université, 2ème sous-sol)",
       "organisateur": "PO273589"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31178",
+      "titre": "Sous réserve de son dépôt, suite de la discussion du projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles",
+      "type": "seance_type",
+      "dateDebut": "2027-01-21T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31179",
+      "titre": "Sous réserve de son dépôt, suite de la discussion du projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles",
+      "type": "seance_type",
+      "dateDebut": "2027-01-21T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31180",
+      "titre": "Suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+      "type": "seance_type",
+      "dateDebut": "2027-01-22T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31181",
+      "titre": "Suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+      "type": "seance_type",
+      "dateDebut": "2027-01-22T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31182",
+      "titre": "Suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+      "type": "seance_type",
+      "dateDebut": "2027-01-22T20:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
     },
     {
       "uid": "RUANR5L17S2027IDC462128",

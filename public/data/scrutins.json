@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-15T13:10:16.333Z",
+  "updatedAt": "2026-12-16T00:06:37.059Z",
   "scrutins": [
+    {
+      "numero": "10428",
+      "titre": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+      "date": "2026-12-15",
+      "sort": null,
+      "nombreVotants": "240",
+      "pour": "63",
+      "contre": "174",
+      "abstentions": "3",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10429",
+      "titre": "l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+      "date": "2026-12-15",
+      "sort": null,
+      "nombreVotants": "489",
+      "pour": "325",
+      "contre": "159",
+      "abstentions": "5",
+      "nonVotants": "2"
+    },
     {
       "numero": "10422",
       "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
@@ -527,28 +549,6 @@
       "pour": "59",
       "contre": "0",
       "abstentions": "16",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10364",
-      "titre": "l'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "68",
-      "pour": "36",
-      "contre": "31",
-      "abstentions": "1",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10372",
-      "titre": "l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
-      "date": "2026-12-07",
-      "sort": null,
-      "nombreVotants": "74",
-      "pour": "63",
-      "contre": "0",
-      "abstentions": "11",
       "nonVotants": "2"
     }
   ]

@@ -1,0 +1,225 @@
+{
+ "genere_le": "2026-12-16T00:07:24.775Z",
+ "evenements": [
+  {
+   "id": "odj:a0eaafd21736e365",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55411",
+   "detail": "mercredi 16 décembre à 09:00 · Vote sur la motion de censure déposée par M. Peu, Mme Panot, Mme Chatelain et 115 députés",
+   "url": null,
+   "dossier_id": "DLR5L17N55411",
+   "texte_matchable": "Vote sur la motion de censure déposée par M. Peu, Mme Panot, Mme Chatelain et 115 députés Assemblée",
+   "profils": []
+  },
+  {
+   "id": "odj:b5ea7f2cf7fe8e2c",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55411",
+   "detail": "mercredi 16 décembre à 09:00 · Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+   "url": null,
+   "dossier_id": "DLR5L17N55411",
+   "texte_matchable": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés Assemblée",
+   "profils": []
+  },
+  {
+   "id": "odj:0f8ec5d413a50437",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi de finances pour 2027",
+   "detail": "mercredi 16 décembre à 09:00 · Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la seconde partie et ensemble du projet de loi de finances pour 2027) (discussion commune)",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la seconde partie et ensemble du projet de loi de finances pour 2027) (discussion commune) Assemblée Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:f90d0852eacd8cc5",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55412",
+   "detail": "mercredi 16 décembre à 09:00 · Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot, M. Peu et 115 députés",
+   "url": null,
+   "dossier_id": "DLR5L17N55412",
+   "texte_matchable": "Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot, M. Peu et 115 députés Assemblée",
+   "profils": []
+  },
+  {
+   "id": "odj:68b5a964719108ca",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55412",
+   "detail": "mercredi 16 décembre à 09:00 · Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+   "url": null,
+   "dossier_id": "DLR5L17N55412",
+   "texte_matchable": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés Assemblée",
+   "profils": []
+  },
+  {
+   "id": "odj:c6166b07cc676c8a",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour — Finances : Renforcer la transparence fiscale publique des multinationales dans l’Union européenne",
+   "detail": "mercredi 16 décembre à 09:15 · Examen du texte",
+   "url": null,
+   "dossier_id": "DLR5L17N54935",
+   "texte_matchable": "Examen du texte Finances Renforcer la transparence fiscale publique des multinationales dans l’Union européenne",
+   "profils": []
+  },
+  {
+   "id": "odj:14c2761601071d79",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "detail": "mercredi 16 décembre à 14:00 · Éventuellement, lecture définitive du projet de loi de financement de la sécurité sociale pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54951",
+   "texte_matchable": "Éventuellement, lecture définitive du projet de loi de financement de la sécurité sociale pour 2027 Assemblée rapport de la commission mixte paritaire chargée de proposer un texte les dispositions restant en discussion du projet…",
+   "profils": []
+  },
+  {
+   "id": "odj:2a18ad4880cc1396",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi de finances pour 2027",
+   "detail": "mercredi 16 décembre à 14:00 · Lecture définitive du projet de loi de finances pour 2027",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "Lecture définitive du projet de loi de finances pour 2027 Assemblée Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:9841782649cab9a2",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour — Affaires européennes : Refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz",
+   "detail": "mercredi 16 décembre à 15:00 · Nomination de rapporteur",
+   "url": null,
+   "dossier_id": "DLR5L17N55395",
+   "texte_matchable": "Nomination de rapporteur Affaires européennes Refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz",
+   "profils": []
+  },
+  {
+   "id": "odj:5f0bb2bab9957d8a",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour — Finances : Projet de loi de finances pour 2027",
+   "detail": "mercredi 16 décembre à 19:15 · éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
+   "url": null,
+   "dossier_id": "DLR5L17N54629",
+   "texte_matchable": "éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général). Finances Projet de loi de finances pour 2027",
+   "profils": []
+  },
+  {
+   "id": "odj:84c726a40809d594",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour — Affaires économiques : Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "detail": "mardi 5 janvier à 16:30 · sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire (M. Jean-Luc Fugit, rapporteur). (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N55122",
+   "texte_matchable": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire (M. Jean-Luc Fugit, rapporteur). Affaires économiques Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "profils": []
+  },
+  {
+   "id": "odj:5aaed79f3e56bead",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour — Affaires économiques : Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "detail": "mardi 5 janvier à 21:30 · sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire (M. Jean-Luc Fugit, rapporteur) (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N55122",
+   "texte_matchable": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire (M. Jean-Luc Fugit, rapporteur) Affaires économiques Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "profils": []
+  },
+  {
+   "id": "odj:9e8c8313da221412",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "À l'ordre du jour de la séance publique : La prise en charge de l’autisme",
+   "detail": "mardi 5 janvier à 21:30 · Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
+   "url": null,
+   "dossier_id": "DLR5L17N54375",
+   "texte_matchable": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine) Assemblée La prise en charge de l’autisme",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10428",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10428 : la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+   "detail": "63 pour · 174 contre · 3 abstentions (2026-12-15)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10428",
+   "dossier_id": null,
+   "texte_matchable": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10429",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10429 : l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+   "detail": "325 pour · 159 contre · 5 abstentions (2026-12-15)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10429",
+   "dossier_id": null,
+   "texte_matchable": "l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10425",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10425 : l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+   "detail": "312 pour · 0 contre · 0 abstentions (2026-12-14)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425",
+   "dossier_id": null,
+   "texte_matchable": "l'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire).",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10423",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10423 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+   "detail": "125 pour · 0 contre · 0 abstentions (2026-12-14)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10423",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10424",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10424 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "detail": "166 pour · 0 contre · 0 abstentions (2026-12-14)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10424",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10427",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10427 : l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire).",
+   "detail": "230 pour · 58 contre · 4 abstentions (2026-12-14)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427",
+   "dossier_id": "DLR5L17N50731",
+   "texte_matchable": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire). Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10426",
+   "type": "resultat_scrutin",
+   "date": "2026-12-16T00:07:24.775Z",
+   "titre": "Scrutin n° 10426 : l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+   "detail": "220 pour · 0 contre · 76 abstentions (2026-12-14)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426",
+   "dossier_id": null,
+   "texte_matchable": "l'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire).",
+   "profils": []
+  }
+ ]
+}

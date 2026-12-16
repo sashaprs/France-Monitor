@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-16T17:47:55.170Z",
+  "updatedAt": "2026-12-16T22:57:15.569Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31166",
-      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-      "type": "seance_type",
-      "dateDebut": "2026-12-13T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDC462100",
       "titre": "Réception d’une délégation de parlementaires libanais autorisée par le Bureau de l'Assemblée nationale",
@@ -272,15 +263,6 @@
       "organisateur": "PO888915"
     },
     {
-      "uid": "RUANR5L17S2027IDC461915",
-      "titre": "examen de la proposition de loi visant à créer une amende de responsabilisation scolaire (n° 3514) (Mme Béatrice Piron, rapporteure) ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419604"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461931",
       "titre": "audition de M. Louis Laugier, directeur général de la police nationale et du Général d'armée Hubert Bonneau, directeur général de la gendarmerie nationale, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
       "type": "reunionCommission_type",
@@ -297,6 +279,15 @@
       "dateFin": "2026-12-15T16:50:00.000Z",
       "lieu": "Salle 6756, Palais Bourbon, 3ème étage",
       "organisateur": "PO201269"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461915",
+      "titre": "examen de la proposition de loi visant à créer une amende de responsabilisation scolaire (n° 3514) (Mme Béatrice Piron, rapporteure) ;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:35:00.000Z",
+      "dateFin": "2026-12-15T19:20:00.000Z",
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
     },
     {
       "uid": "RUANR5L17S2027IDC462112",
@@ -384,7 +375,7 @@
       "titre": "examen de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants (n° 3515) (Mme Agnès Firmin Le Bodo, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T12:05:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -402,7 +393,7 @@
       "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
       "type": "seance_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T14:20:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -411,7 +402,7 @@
       "titre": "désignation de rapporteurs sur la mission flash sur la gestion des événements climatiques de l’été 2026 et les moyens d’y faire face à l’avenir ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T08:45:00.000Z",
       "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419865"
     },
@@ -420,7 +411,7 @@
       "titre": "table ronde sur le thème « les 40 ans du baccalauréat professionnel : a-t-il atteint ses objectifs ? » réunissant M. Lorenzo Bonoli, professeur et chercheur à la Haute école fédérale en formation professionnelle de Renens (Suisse), Mme Anne Bordet, responsable mécénat et partenariat de la Fondation CGénial, M. Jean-Pierre Collignon, vice-président national de l’Association française pour le développement de l’enseignement technique (Afdet), et M. Jean-François Giret, directeur général du Centre d’études et de recherches sur les qualifications (Cereq) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T10:40:00.000Z",
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
     },
@@ -447,7 +438,7 @@
       "titre": "création d’une mission « flash » sur la gouvernance du régime de retraite des artistes-auteurs ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T11:40:00.000Z",
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
     },
@@ -483,7 +474,7 @@
       "titre": "audition de M. Stéphane Delpeyrat-Vincent, maire de Saint-Médard-en-Jalles, de Mme Marylène Moucheron, maire de Die, de M. Pascal Baudin, maire de Bellegarde en Diois, et de M. Julien Gondard, maire de Fontainebleau, sur les conséquences des évènements climatiques de l’été 2026 pour les communes.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T09:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T11:45:00.000Z",
       "lieu": "Salle 6238 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419865"
     },
@@ -551,15 +542,6 @@
       "organisateur": "PO888681"
     },
     {
-      "uid": "RUANR5L17S2027IDS31129",
-      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-      "type": "seance_type",
-      "dateDebut": "2026-12-16T13:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462093",
       "titre": "audition de M. Olivier Prat, directeur général de CILAS.",
       "type": "reunionCommission_type",
@@ -578,22 +560,22 @@
       "organisateur": "PO885460"
     },
     {
-      "uid": "RUANR5L17S2027IDC461917",
-      "titre": "audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T13:45:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419604"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461934",
       "titre": "suite de l’ordre du jour du matin.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T13:45:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T16:30:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461917",
+      "titre": "audition de M. Martin Ajdari, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T13:50:00.000Z",
+      "dateFin": "2026-12-16T15:05:00.000Z",
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
     },
     {
       "uid": "RUANR5L17S2027IDC462049",
@@ -617,8 +599,8 @@
       "uid": "RUANR5L17S2027IDC461760",
       "titre": "nécessité pour l’Union européenne de se donner les moyens financiers, industriels et politiques de déployer une infrastructure satellitaire d’origine et à vocation pleinement européennes, au service de son autonomie stratégique, de sa sécurité, de sa recherche et des citoyens européens (n° 3180) : examen de la proposition de résolution européenne ;",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T14:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-16T14:05:00.000Z",
+      "dateFin": "2026-12-16T15:20:00.000Z",
       "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
       "organisateur": "PO415287"
     },
@@ -626,8 +608,8 @@
       "uid": "RUANR5L17S2027IDC461971",
       "titre": "audition, ouverte à la presse, de M. Jean-Pierre Farandou, ministre du travail et des solidarités, et de Mme Stéphanie Rist, ministre de la santé, des familles, de l’autonomie et des personnes handicapées.",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T14:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-16T14:05:00.000Z",
+      "dateFin": "2026-12-16T15:15:00.000Z",
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO884567"
     },
@@ -668,6 +650,15 @@
       "organisateur": "PO887433"
     },
     {
+      "uid": "RUANR5L17S2027IDS31129",
+      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+      "type": "seance_type",
+      "dateDebut": "2026-12-16T14:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462050",
       "titre": "audition de M. Alexandre Dozières, directeur adjoint du climat, de l’efficacité énergétique et de l’air à la direction générale de l’énergie et du climat (DGEC).",
       "type": "reunionCommission_type",
@@ -686,15 +677,6 @@
       "organisateur": "PO888681"
     },
     {
-      "uid": "RUANR5L17S2027IDC461871",
-      "titre": "audition conjointe, ouverte à la presse, de M. Stéphane Troussel, président du conseil départemental de la Seine-Saint-Denis et de M. Olivier Veber, directeur général des services du département, ainsi que de M. Olivier Amrane, président du conseil départemental de l’Ardèche.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884567"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462105",
       "titre": "M. Pierre Cordier, député",
       "type": "reunionCommission_type",
@@ -711,6 +693,15 @@
       "dateFin": "2026-12-16T16:30:00.000Z",
       "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
       "organisateur": "PO880826"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461871",
+      "titre": "audition conjointe, ouverte à la presse, de M. Stéphane Troussel, président du conseil départemental de la Seine-Saint-Denis et de M. Olivier Veber, directeur général des services du département, ainsi que de M. Olivier Amrane, président du conseil départemental de l’Ardèche.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T15:35:00.000Z",
+      "dateFin": "2026-12-16T16:30:00.000Z",
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884567"
     },
     {
       "uid": "RUANR5L17S2027IDC462061",
@@ -817,7 +808,7 @@
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T08:00:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
+      "lieu": "Visioconférence sans salle",
       "organisateur": "PO885414"
     },
     {
@@ -835,7 +826,7 @@
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T09:30:00.000Z",
       "dateFin": "2026-12-17T11:30:00.000Z",
-      "lieu": "Salle 4085, 9 rue de Bourgogne",
+      "lieu": "Visioconférence sans salle",
       "organisateur": "PO880826"
     },
     {
@@ -844,7 +835,7 @@
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T09:30:00.000Z",
       "dateFin": null,
-      "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
+      "lieu": "Visioconférence sans salle",
       "organisateur": "PO885414"
     },
     {

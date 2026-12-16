@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-16T06:54:10.689Z",
+  "updatedAt": "2026-12-16T15:10:36.119Z",
   "scrutins": [
+    {
+      "numero": "10460",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "145",
+      "pour": "145",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
     {
       "numero": "10440",
       "titre": "l'amendement n° 119 de M. Piquemal et l'amendement identique suivant de suppression de l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
@@ -538,17 +549,6 @@
       "pour": "30",
       "contre": "89",
       "abstentions": "12",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10395",
-      "titre": "l'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture).",
-      "date": "2026-12-10",
-      "sort": null,
-      "nombreVotants": "136",
-      "pour": "121",
-      "contre": "0",
-      "abstentions": "15",
       "nonVotants": "1"
     }
   ]

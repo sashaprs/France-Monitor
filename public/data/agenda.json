@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-16T06:54:11.831Z",
+  "updatedAt": "2026-12-16T15:10:37.856Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31164",
-      "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-      "type": "seance_type",
-      "dateDebut": "2026-12-13T15:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31166",
       "titre": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
@@ -144,6 +135,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUSNR5L17S2027IDS31183",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-15T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
     },
     {
       "uid": "RUANR5L17S2027IDC462055",
@@ -357,7 +357,7 @@
       "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
       "type": "seance_type",
       "dateDebut": "2026-12-15T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-15T23:00:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },

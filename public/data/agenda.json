@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:10:37.856Z",
+  "updatedAt": "2026-12-16T17:47:55.170Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDS31166",
@@ -438,7 +438,7 @@
       "titre": "examen de la proposition de résolution européenne visant à renforcer la transparence fiscale publique des multinationales dans l’Union européenne (n° 3192) (M. Carlos Martens Bilongo, rapporteur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:15:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T08:45:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO59048"
     },
@@ -804,7 +804,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462123",
-      "titre": "audition conjointe d’associations représentatives des collectivités : M. Yves Le Breton, préfet, directeur général de Départements de France ; Mme Sarah Persil, vice-présidente de la région Bourgogne-Franche-Comté, représentant Régions de France.",
+      "titre": "audition conjointe d’associations représentatives des collectivités : M. Yves Le Breton, préfet, directeur général de Départements de France, accompagné de Mme Nathalie Alazard, conseillère juridique, et de M. Brice Lacourieux, conseiller Relations avec le Parlement ; Mme Sarah Persil, vice-présidente de la région Bourgogne-Franche-Comté, représentant Régions de France.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T08:00:00.000Z",
       "dateFin": null,
@@ -831,7 +831,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462111",
-      "titre": "audition des représentants des syndicats : UNSA défense avec M. Laurent Tintignac et M. Riski Djidda ; CFDT avec M. Thomas Da Cruz, secrétaire national et Mme Isabelle Catard, élue CSAR terre et FS de réseau.",
+      "titre": "audition des représentants des syndicats : UNSA défense avec M. Laurent Tintignac et M. Riski Djidda ; CFDT avec Mme Valérie Prevost, secrétaire nationale, et Mme Isabelle Catard, élue CSAR terre et FS de réseau.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T09:30:00.000Z",
       "dateFin": "2026-12-17T11:30:00.000Z",
@@ -867,7 +867,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462126",
-      "titre": "audition de M. Martin Bobel, vice-président en charge des sujets de financement, Mme Brigitte Clavagnier, membre du conseil d’administration, et M. David Ratinaud, responsable plaidoyer, Le Mouvement associatif.",
+      "titre": "audition de M. Martin Bobel, vice-président en charge des sujets de financement, Mme Brigitte Clavagnier, membre du conseil d’administration, M. Philippe-Henri Dutheil, expert juridique et financier, et M. David Ratinaud, responsable plaidoyer, Le Mouvement associatif.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T10:30:00.000Z",
       "dateFin": null,

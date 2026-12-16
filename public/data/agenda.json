@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:06:38.260Z",
+  "updatedAt": "2026-12-16T06:54:11.831Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDS31164",
@@ -254,24 +254,6 @@
       "organisateur": "PO59046"
     },
     {
-      "uid": "RUANR5L17S2027IDC461931",
-      "titre": "audition de M. Louis Laugier, directeur général de la police nationale et du Général d'armée Hubert Bonneau, directeur général de la gendarmerie nationale, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle Lamartine – 101 rue de l'Université, 1er sous-sol",
-      "organisateur": "PO59051"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462031",
-      "titre": "table ronde, ouverte à la presse, des représentants des partenaires sociaux sur le projet de loi de transposition de la directive dite « transparence des rémunérations », qui réunira :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6756, Palais Bourbon, 3ème étage",
-      "organisateur": "PO201269"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461685",
       "titre": "audition, ouverte à la presse, de Mme Alice Rufo, ministre déléguée auprès de la ministre des Armées et des Anciens combattants (cycle « Monde combattant : liens avec la Nation, mémoire et résilience »).",
       "type": "reunionCommission_type",
@@ -290,15 +272,6 @@
       "organisateur": "PO888915"
     },
     {
-      "uid": "RUANR5L17S2027IDC462112",
-      "titre": "table ronde sur le rôle des facteurs environnementaux dans la recrudescence des épidémies :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
-      "organisateur": "PO420120"
-    },
-    {
       "uid": "RUANR5L17S2027IDC461915",
       "titre": "examen de la proposition de loi visant à créer une amende de responsabilisation scolaire (n° 3514) (Mme Béatrice Piron, rapporteure) ;",
       "type": "reunionCommission_type",
@@ -306,6 +279,33 @@
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419604"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC461931",
+      "titre": "audition de M. Louis Laugier, directeur général de la police nationale et du Général d'armée Hubert Bonneau, directeur général de la gendarmerie nationale, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:35:00.000Z",
+      "dateFin": "2026-12-15T18:05:00.000Z",
+      "lieu": "Salle Lamartine – 101 rue de l'Université, 1er sous-sol",
+      "organisateur": "PO59051"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462031",
+      "titre": "table ronde, ouverte à la presse, des représentants des partenaires sociaux sur le projet de loi de transposition de la directive dite « transparence des rémunérations », qui réunira :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:35:00.000Z",
+      "dateFin": "2026-12-15T16:50:00.000Z",
+      "lieu": "Salle 6756, Palais Bourbon, 3ème étage",
+      "organisateur": "PO201269"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462112",
+      "titre": "table ronde sur le rôle des facteurs environnementaux dans la recrudescence des épidémies :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-15T15:40:00.000Z",
+      "dateFin": "2026-12-15T17:30:00.000Z",
+      "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
+      "organisateur": "PO420120"
     },
     {
       "uid": "RUANR5L17S2027IDC462087",
@@ -348,7 +348,7 @@
       "titre": "examen de la proposition de loi visant à simplifier le régime des nullités en procédure pénale (n° 3234) (M. Laurent Marcangeli, rapporteur).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-15T20:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-15T21:50:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -648,6 +648,15 @@
       "dateFin": null,
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462137",
+      "titre": "audition de M. Raphaël Imbert, directeur général de Campus art Méditerranée.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-16T14:30:00.000Z",
+      "dateFin": "2026-12-16T15:30:00.000Z",
+      "lieu": "Salle 4060 - 9 rue de Bourgogne, Rez-de-chaussée",
+      "organisateur": "PO885460"
     },
     {
       "uid": "RUANR5L17S2027IDC462060",

@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-16T22:57:15.569Z",
+  "updatedAt": "2026-12-16T23:47:06.381Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC462100",
-      "titre": "Réception d’une délégation de parlementaires libanais autorisée par le Bureau de l'Assemblée nationale",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-13T23:00:00.000Z",
-      "dateFin": "2026-12-17T22:59:59.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO851749"
-    },
     {
       "uid": "RUANR5L17S2027IDS31165",
       "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",

@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:27:54.791Z",
+  "updatedAt": "2026-12-17T17:41:34.429Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC462020",
-      "titre": "audition de M. Cédric Audenis directeur des études et synthèses économiques de l’Institut national de la statistique et des études économiques (Insee), accompagné de M. Corentin Trévien responsable de la division « marché et entreprises » au sein de cette direction.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO888178"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31125",
-      "titre": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T15:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462021",
-      "titre": "audition de Mme Karima Delli, présidente de l'association Respire, accompagnée de M. Tony Renucci, directeur général.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T15:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO888178"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31150",
-      "titre": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T15:00:00.000Z",
-      "dateFin": "2026-12-14T18:30:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDS31151",
       "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
@@ -312,7 +276,7 @@
       "titre": "présentation, ouverte à la presse, du bilan annuel d’activité des délégations françaises auprès de l’Union interparlementaire et des Assemblées parlementaires de la francophonie, du Conseil de l’Europe, de l’Organisation du traité de l’Atlantique Nord et de l’Organisation pour la sécurité et la coopération en Europe par les chefs de celles-ci, suivie d’un échange de vues sur la portée de leur action en termes de diplomatie parlementaire ;",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-16T08:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T09:45:00.000Z",
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
     },
@@ -671,8 +635,8 @@
       "uid": "RUANR5L17S2027IDC462068",
       "titre": "éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T18:15:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-16T18:20:00.000Z",
+      "dateFin": "2026-12-16T19:05:00.000Z",
       "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
       "organisateur": "PO59048"
     },
@@ -759,7 +723,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462111",
-      "titre": "audition des représentants des syndicats : UNSA défense avec M. Laurent Tintignac et M. Riski Djidda ; CFDT avec Mme Valérie Prevost, secrétaire nationale, et Mme Isabelle Catard, élue CSAR terre et FS de réseau.",
+      "titre": "audition des représentants des syndicats : UNSA défense avec M. Laurent Tintignac et M. Riski Djidda ; CFDT avec Mme Valérie Prevost et Mme Isabelle Catard ; CFTC Défense avec M. Patrick Onado et Force Ouvrière avec M. Mohamed Anfif et M. Nicolas Fetis.",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T09:30:00.000Z",
       "dateFin": "2026-12-17T11:30:00.000Z",
@@ -938,6 +902,15 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC462139",
+      "titre": "audition, ouverte à la presse, du ministre de l’Éducation nationale, M. Édouard Geffray.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-05T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7040 – 103 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO804431"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462082",
       "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
       "type": "reunionCommission_type",
@@ -1010,6 +983,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462140",
+      "titre": "audition, ouverte à la presse, des syndicats de proviseurs, syndicat Indépendance et direction-FO (ID FO) et Syndicat national des personnels de direction de l'Éducation nationale - UNSA (SNPDEN - UNSA).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7040 – 103 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO804431"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462136",
       "titre": "audition de M. Hervé Chneiweiss, dont la nomination à la présidence du Comité consultatif national d’éthique pour les sciences de la vie et de la santé est envisagée (Mme Karen Erodi, rapporteure), puis vote sur cette proposition de nomination dans les conditions prévues par l’article 29-1 du Règlement.",
       "type": "reunionCommission_type",
@@ -1020,7 +1002,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462038",
-      "titre": "Extension des compétences du parquet européen à la question des traites d’êtres humains : communication et examen d’un projet d’avis politique.",
+      "titre": "examen de la proposition de résolution européenne de M. Jordan Guitton et plusieurs de ses collègues visant à refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz (n° 3614) (M. Jordan Guitton, rapporteur) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T14:00:00.000Z",
       "dateFin": null,
@@ -1164,7 +1146,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462039",
-      "titre": "Audition de S.E.M. Arnoldas Pranckevi&#269;ius, ambassadeur de Lituanie en France, sur les priorités de la présidence du Conseil ;",
+      "titre": "audition de S.E.M. Arnoldas Arnoldas Pranckevi&#269;ius, ambassadeur de Lituanie en France, sur les priorités de la présidence lituanienne du Conseil ;",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-13T14:00:00.000Z",
       "dateFin": null,
@@ -1307,6 +1289,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462141",
+      "titre": "– examen de la proposition de résolution européenne de Mme Sophia Chikirou et plusieurs de ses collègues visant à interdire toute relation commerciale avec les colonies israéliennes illégales installées dans le Territoire palestinien occupé et sur le plateau du Golan (n°3474) (Mme Sophia Chikirou, rapporteure) ;\r– examen du rapport d’information portant sur la stratégie diplomatique de l’Union européenne en Arctique de Mmes Constance Le Grip et Anna Pic, rapporteures d’information.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-20T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
+      "organisateur": "PO415287"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31176",
       "titre": "Sous réserve de sa transmission, suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
       "type": "seance_type",
@@ -1379,6 +1370,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462142",
+      "titre": "examen du rapport d'information portant sur la stratégie européenne de sécurité intérieure de M. Laurent Mazaury et Mme Nathalie Colin Oesterlé, rapporteurs d’information.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-26T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
+      "organisateur": "PO415287"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462143",
+      "titre": "– examen de la proposition de résolution européenne de Mme Danielle Brulebois et plusieurs de ses collègues (n°2918) portant sur la révision des directives européennes relatives aux marchés publics et la consécration d’un critère carbone au service de la décarbonation et de la souveraineté industrielle ;\r– communication de M. Charles Sitzenstuhl portant sur la régulation bancaire européenne.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
+      "organisateur": "PO415287"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462128",
       "titre": "Examen des conclusions des auditions publiques sur :\r• La souveraineté française et européenne en matière d’IA (rapporteurs : Alexandre Sabatou, député, et Martine Berthet, sénatrice)\r• L’enseignement des sciences (rapporteurs : Pascal Lecamp, député, et Didier Rambaud, sénateur)",
       "type": "reunionCommission_type",
@@ -1398,7 +1407,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462129",
-      "titre": "Examen des conclusions de l’audition publique sur :\r• Les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)\rExamen de trois notes scientifiques :\r• La colonisation de Mars (rapporteur : Arnaud Saint Martin, député)\r• Les nouvelles technologies d’exploitation minière (rapporteurs : Gérard Leseul et Olga Givernet, députés, et Martine Berthet, sénatrice)\r• Les impacts environnementaux et sanitaires de l’acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
+      "titre": "Examen des conclusions de l’audition publique sur :\r• Les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)\rExamen de trois notes scientifiques :\r• La vérification en ligne de l’âge des internautes (rapporteurs : Alexandre Sabatou, député, et David Ros, sénateur)\r• Les nouvelles technologies d’exploitation minière (rapporteurs : Gérard Leseul et Olga Givernet, députés, et Martine Berthet, sénatrice)\r• Les impacts environnementaux et sanitaires de l’acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
       "type": "reunionCommission_type",
       "dateDebut": "2027-02-11T08:30:00.000Z",
       "dateFin": null,
@@ -1416,7 +1425,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462130",
-      "titre": "Examen de trois notes scientifiques :\r• L’adaptation de la forêt au changement climatique (rapporteurs : Dominique Voynet, députée, et Michaël Weber, sénateur)\r• La vérification en ligne de l’âge des internautes (rapporteurs : Alexandre Sabatou, député, et David Ros, sénateur)\r• Les semi-conducteurs, un enjeu stratégique (rapporteurs : Emeric Salmon, député, et Ludovic Haye, sénateur)",
+      "titre": "Examen de trois notes scientifiques :\r• La colonisation de Mars (rapporteur : Arnaud SaintMartin, député)\r• L’adaptation de la forêt au changement climatique (rapporteurs : Dominique Voynet, députée, et Michaël Weber, sénateur)\r• Les semi-conducteurs, un enjeu stratégique (rapporteurs : Emeric Salmon, député, et Ludovic Haye, sénateur)",
       "type": "reunionCommission_type",
       "dateDebut": "2027-02-25T08:30:00.000Z",
       "dateFin": null,

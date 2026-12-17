@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-17T17:47:31.821Z",
+  "updatedAt": "2026-12-17T21:49:57.941Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31151",
-      "titre": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31126",
-      "titre": "Suite de la discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUSNR5L17S2027IDS31183",
       "titre": "Discussion",
@@ -744,7 +726,7 @@
       "titre": "audition à huis clos de M. Hugues Bricq, directeur du renseignement de la préfecture de police de Paris et de M. Bertrand Chamoulaud, directeur national de renseignement territorial, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958).",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T10:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-17T12:50:00.000Z",
       "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
       "organisateur": "PO59051"
     },
@@ -875,6 +857,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462155",
+      "titre": "Ministère de l’éducation nationale, Direction générale de l'enseignement scolaire (Dgesco) – M. Jean Hubac, chef du service de la vie de l’élève et des établissements, M. Marc Pelletier, sous directeur de l’inclusion scolaire et de la vie des établissements, et Mme Mélina Snieg, adjointe au chef du bureau du climat scolaire et des relations avec les parents d’élèves",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-04T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
       "uid": "RUANR5L17S2027IDFL461176",
       "titre": "Audition de la Fédération pour la gestion du Livre officiel des origines félines (LOOF) sur le thème des enjeux liés à la sélection, à la santé et aux hypertypes chez le chat.",
       "type": "reunionInitParlementaire_type",
@@ -902,15 +893,6 @@
       "organisateur": "PO419610"
     },
     {
-      "uid": "RUANR5L17S2027IDC462139",
-      "titre": "audition, ouverte à la presse, du ministre de l’Éducation nationale, M. Édouard Geffray.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2027-01-05T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 7040 – 103 rue de l'Université, 2ème sous-sol",
-      "organisateur": "PO804431"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462082",
       "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
       "type": "reunionCommission_type",
@@ -929,15 +911,6 @@
       "organisateur": "PO838901"
     },
     {
-      "uid": "RUANR5L17S2027IDC462131",
-      "titre": "table ronde, à strict huis clos, sur les stratégies d’ingérence de grandes puissances contre les intérêts français et européens dans certains pays étrangers, avec la participation notamment de M. Jean-Marc Grosgurin, ambassadeur de France à Madagascar.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2027-01-06T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO59047"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462078",
       "titre": "Examen de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (n°2479) (M. Jean Terlier, rapporteur) ;",
       "type": "reunionCommission_type",
@@ -947,8 +920,17 @@
       "organisateur": "PO59051"
     },
     {
+      "uid": "RUANR5L17S2027IDC462132",
+      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462083",
-      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "titre": "examen du projet de loi, adopté par le Sénat, en première lecture, après engagement de la procédure accélérée, portant diverses dispositions relatives au secteur nucléaire (1) (n° 3648) (M. Jean-Luc Fugit, rapporteur).",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T08:30:00.000Z",
       "dateFin": null,
@@ -957,7 +939,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462032",
-      "titre": "- examen pour avis du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Virginie Duby-Muller, rapporteure)",
+      "titre": "examen pour avis du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Virginie Duby-Muller, rapporteure) ;",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T08:30:00.000Z",
       "dateFin": null,
@@ -965,8 +947,8 @@
       "organisateur": "PO419604"
     },
     {
-      "uid": "RUANR5L17S2027IDC462132",
-      "titre": "examen, ouvert à la presse, et vote sur l’autorisation de la publication du rapport d’information valant avis de la commission sur le projet de contrat d’objectifs et de moyens (COM) entre l’État et Expertise France pour la période 2027-2029 (Mme Carole Guillerm et M. Aurélien Taché, rapporteurs).",
+      "uid": "RUANR5L17S2027IDC462131",
+      "titre": "table ronde, à strict huis clos, sur les stratégies d’ingérence de grandes puissances contre les intérêts français et européens dans certains pays étrangers, en présence de M. Alexandre Escorcia, ambassadeur de France en Estonie, M. Jean-Marc Grosgurin, ambassadeur de France à Madagascar, et Mme Dominique Waag, ambassadrice de France en Moldavie.",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T10:00:00.000Z",
       "dateFin": null,
@@ -1010,13 +992,31 @@
       "organisateur": "PO415287"
     },
     {
+      "uid": "RUANR5L17S2027IDC462156",
+      "titre": "- Table ronde d’avocats spécialisés :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462084",
-      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "titre": "éventuellement, suite de l’ordre du jour du matin.",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T14:30:00.000Z",
       "dateFin": null,
       "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462157",
+      "titre": "Ministère de la justice, Direction des affaires criminelles et des grâces (DACG) – M. Jean-Cédric Gaux, sous-directeur de la justice pénale générale",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO887433"
     },
     {
       "uid": "RUANR5L17S2027IDS31145",
@@ -1029,7 +1029,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462085",
-      "titre": "sous réserve de sa transmission par le Sénat, examen du projet de loi portant diverses dispositions relatives au secteur nucléaire  (M. Jean-Luc Fugit, rapporteur)",
+      "titre": "suite de l’ordre du jour de l’après-midi.",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T20:30:00.000Z",
       "dateFin": null,
@@ -1046,6 +1046,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462153",
+      "titre": "Audition, ouverte à la presse, de M. Alexandre Rodde, chercheur associé au centre de recherche de la gendarmerie nationale, fondateur de l’entreprise Insight secure, spécialiste du terrorisme et des tueries de masse;",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-07T13:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884520"
+    },
+    {
       "uid": "RUANR5L17S2027IDS31147",
       "titre": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
       "type": "seance_type",
@@ -1053,6 +1062,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462154",
+      "titre": "audition de M. Luc Pham, inspecteur général de l’éducation, du sport et de la recherche",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-07T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO884520"
     },
     {
       "uid": "RUANR5L17S2027IDS31148",
@@ -1091,6 +1109,24 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462158",
+      "titre": "- examen, après engagement de la procédure accélérée, du projet de loi encadrant l’accès des mineurs aux réseaux sociaux (n° 3668) (Mme Laure Miller, rapporteure)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-12T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462139",
+      "titre": "audition, ouverte à la presse, du ministre de l’Éducation nationale, M. Édouard Geffray.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-12T15:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7040 – 103 rue de l'Université, 2ème sous-sol",
+      "organisateur": "PO804431"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462114",
       "titre": "table ronde sur les aliments ultratransformés.",
       "type": "reunionCommission_type",
@@ -1110,7 +1146,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462133",
-      "titre": "examen, ouvert à la presse, et vote sur les projets de loi suivants :\r- projet de loi autorisant l’approbation de la convention d’entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles et de la convention d’extradition entre le Gouvernement de la République française et le Gouvernement de la République des Seychelles (n° 3552) (Mme Estelle Youssouffa, rapporteure) ;\r- projet de loi autorisant l’approbation de sept conventions relatives à l’autorisation d’exercer une activité professionnelle rémunérée au profit des conjoints ou membres de la famille des agents des missions officielles de chaque État dans l’autre (Angola, Bosnie-Herzégovine, Cameroun, sultanat d’Oman, Ouzbékistan, Togo, Vietnam) (sous réserve de son dépôt) (NNN., rapporteur).",
+      "titre": "examen, ouvert à la presse, et vote sur les projets de loi suivants :",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-13T08:00:00.000Z",
       "dateFin": null,
@@ -1118,13 +1154,40 @@
       "organisateur": "PO59047"
     },
     {
+      "uid": "RUANR5L17S2027IDC462149",
+      "titre": "audition de M. Jean-François Loiseau, président de l’Association nationale des industries alimentaires (Ania).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462159",
+      "titre": "- sous réserve que son nom ait été rendu public, audition de la personne pressentie par la Présidente de l’Assemblée nationale pour occuper les fonctions de membre de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom)",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419604"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462134",
-      "titre": "communication, ouverte à la presse, sur le déplacement effectué par une délégation de la commission au Liban et en Syrie, du 11 au 14 décembre 2026 (Mme Carole Guillerm, M. Jean-Paul Lecoq et M. Pierre Pribetich, rapporteurs).",
+      "titre": "communication, ouverte à la presse, sur le déplacement effectué par une délégation de la commission au Liban et en Syrie, du 22 au 26 novembre 2026 (Mme Carole Guillerm, M. Jean-Paul Lecoq et M. Pierre Pribetich, rapporteurs).",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-13T09:30:00.000Z",
       "dateFin": null,
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462151",
+      "titre": "audition, en application de l’article 13 de la Constitution, de M. Éric Bothorel, dont la nomination aux fonctions de président de l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (Arcep) est envisagée par le Président de la République, et vote sur ce projet de nomination (Mme Hélène Laporte, rapporteure).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
+      "organisateur": "PO419610"
     },
     {
       "uid": "RUANR5L17S2027IDS31156",
@@ -1271,6 +1334,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462144",
+      "titre": "table ronde, ouverte à la presse, sur les enseignements de la 31ème conférence des parties (COP31) sur le climat, qui s’est tenue du 9 au 22 novembre 2026 à Antalya, et sur les perspectives de la COP32, prévue du 8 au 19 novembre 2027 à Addis-Abeba.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-20T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462135",
       "titre": "examen, ouvert à la presse, du rapport d’information sur la géopolitique de l’eau douce au XXIe siècle (M. Pierre-Yves Cadalen et M. Stéphane Rambaud, rapporteurs).",
       "type": "reunionCommission_type",
@@ -1377,6 +1449,33 @@
       "dateFin": null,
       "lieu": "Salle 4325 – Commission des affaires européennes,  9 rue de Bourgogne, 3ème étage",
       "organisateur": "PO415287"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462145",
+      "titre": "examen, ouvert à la presse, du rapport d’information sur la mise en application des lois autorisant la ratification ou l’approbation de textes internationaux depuis août 2025 (M. Bruno Fuchs, rapporteur).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462146",
+      "titre": "examen, ouvert à la presse, et vote sur le projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et l’Organisation internationale pour les aides à la navigation maritime relatif au siège de l’organisation (sous réserve de son dépôt) (Mme Dieynaba Diop, rapporteure).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T09:15:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462147",
+      "titre": "examen, ouvert à la presse, du rapport d’information sur les enjeux diplomatiques et de souveraineté pour le transport aérien français (Mme Christine Arrighi et M. Jean-François Portarrieu, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
+      "organisateur": "PO59047"
     },
     {
       "uid": "RUANR5L17S2027IDC462143",

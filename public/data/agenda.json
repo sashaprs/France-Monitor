@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:47:06.381Z",
+  "updatedAt": "2026-12-17T04:49:33.856Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDS31165",
@@ -407,6 +407,15 @@
       "organisateur": "PO419604"
     },
     {
+      "uid": "RUSNR5L17S2027IDS31184",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-16T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
+    },
+    {
       "uid": "RUANR5L17S2027IDC461684",
       "titre": "examen, ouvert à la presse, du rapport de la mission d’information sur l’avenir de la cavalerie (MM. Michel Criaud et Romain Tonussi, rapporteurs).",
       "type": "reunionCommission_type",
@@ -645,7 +654,7 @@
       "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
       "type": "seance_type",
       "dateDebut": "2026-12-16T14:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-16T19:10:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -707,8 +716,8 @@
       "uid": "RUANR5L17S2027IDC461870",
       "titre": "audition, à strict huis clos, de M. Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères, sur la situation internationale.",
       "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T16:00:00.000Z",
-      "dateFin": null,
+      "dateDebut": "2026-12-16T16:05:00.000Z",
+      "dateFin": "2026-12-16T17:45:00.000Z",
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
     },
@@ -929,15 +938,6 @@
       "organisateur": "PO838901"
     },
     {
-      "uid": "RUANR5L17S2027IDS31135",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-      "type": "seance_type",
-      "dateDebut": "2026-12-18T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462090",
       "titre": "table ronde de représentants de cabinets spécialisés dans le domaine de la mobilité internationale avec M. Jean-Baptiste Bohl, chef de service Welcome Office-Legal Expertise et Mmes Violaine Jaussaud, Vialto société d’avocats, Elsa Guillais, Fragomen et Nathalie Leroy, Inexpat.",
       "type": "reunionCommission_type",
@@ -951,6 +951,15 @@
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
       "type": "seance_type",
       "dateDebut": "2026-12-18T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Assemblée nationale",
+      "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDS31135",
+      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+      "type": "seance_type",
+      "dateDebut": "2026-12-18T15:00:00.000Z",
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"

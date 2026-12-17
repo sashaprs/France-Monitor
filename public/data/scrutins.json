@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:47:05.444Z",
+  "updatedAt": "2026-12-17T04:49:32.253Z",
   "scrutins": [
     {
       "numero": "10474",
@@ -20,6 +20,28 @@
       "nombreVotants": "135",
       "pour": "33",
       "contre": "100",
+      "abstentions": "2",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10501",
+      "titre": "le sous-amendement n° 302 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "207",
+      "pour": "29",
+      "contre": "152",
+      "abstentions": "26",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10496",
+      "titre": "l'amendement n° 181 de M. Peu et les amendements identiques suivants à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "199",
+      "pour": "55",
+      "contre": "142",
       "abstentions": "2",
       "nonVotants": "2"
     },
@@ -54,6 +76,17 @@
       "pour": "43",
       "contre": "129",
       "abstentions": "0",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10492",
+      "titre": "l'amendement n° 238 de M. Ratenon à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "189",
+      "pour": "51",
+      "contre": "137",
+      "abstentions": "1",
       "nonVotants": "2"
     },
     {
@@ -110,6 +143,17 @@
       "contre": "169",
       "abstentions": "11",
       "nonVotants": "1"
+    },
+    {
+      "numero": "10495",
+      "titre": "l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "202",
+      "pour": "127",
+      "contre": "75",
+      "abstentions": "0",
+      "nonVotants": "2"
     },
     {
       "numero": "10481",
@@ -189,6 +233,28 @@
       "nonVotants": "2"
     },
     {
+      "numero": "10500",
+      "titre": "le sous-amendement n° 303 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "214",
+      "pour": "76",
+      "contre": "118",
+      "abstentions": "20",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10499",
+      "titre": "le sous-amendement n° 301 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "209",
+      "pour": "46",
+      "contre": "119",
+      "abstentions": "44",
+      "nonVotants": "2"
+    },
+    {
       "numero": "10469",
       "titre": "l'amendement n° 256 de Mme Bentorki et l'amendement identique suivant à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
       "date": "2026-12-16",
@@ -244,6 +310,17 @@
       "nonVotants": "2"
     },
     {
+      "numero": "10493",
+      "titre": "l'amendement n° 239 de M. Piquemal à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "187",
+      "pour": "49",
+      "contre": "138",
+      "abstentions": "0",
+      "nonVotants": "2"
+    },
+    {
       "numero": "10486",
       "titre": "l'article 5 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
       "date": "2026-12-16",
@@ -252,6 +329,17 @@
       "pour": "93",
       "contre": "19",
       "abstentions": "57",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10491",
+      "titre": "l'amendement n° 278 (rect.) de M. Echaniz à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "188",
+      "pour": "58",
+      "contre": "129",
+      "abstentions": "1",
       "nonVotants": "2"
     },
     {
@@ -299,6 +387,17 @@
       "nonVotants": "2"
     },
     {
+      "numero": "10502",
+      "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "415",
+      "pour": "239",
+      "contre": "54",
+      "abstentions": "122",
+      "nonVotants": "1"
+    },
+    {
       "numero": "10465",
       "titre": "l'amendement n° 280 (rect.) de M. Michou à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
       "date": "2026-12-16",
@@ -306,6 +405,17 @@
       "nombreVotants": "213",
       "pour": "75",
       "contre": "128",
+      "abstentions": "10",
+      "nonVotants": "2"
+    },
+    {
+      "numero": "10498",
+      "titre": "le sous-amendement n° 300 de M. Cordier à l'amendement n° 105 de M. Falcon à l'article 10 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "221",
+      "pour": "92",
+      "contre": "119",
       "abstentions": "10",
       "nonVotants": "2"
     },
@@ -321,6 +431,17 @@
       "nonVotants": "2"
     },
     {
+      "numero": "10494",
+      "titre": "le sous-amendement n° 313 de Mme Carteron à l'amendement n° 112 de Mme Le Meur à l'article 7 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "197",
+      "pour": "136",
+      "contre": "55",
+      "abstentions": "6",
+      "nonVotants": "2"
+    },
+    {
       "numero": "10460",
       "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
       "date": "2026-12-16",
@@ -330,6 +451,17 @@
       "contre": "0",
       "abstentions": "0",
       "nonVotants": "1"
+    },
+    {
+      "numero": "10497",
+      "titre": "l'amendement n° 273 de Mme Le Meur à l'article 9 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
+      "date": "2026-12-16",
+      "sort": null,
+      "nombreVotants": "187",
+      "pour": "113",
+      "contre": "56",
+      "abstentions": "18",
+      "nonVotants": "2"
     },
     {
       "numero": "10470",
@@ -417,138 +549,6 @@
       "pour": "30",
       "contre": "91",
       "abstentions": "12",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10444",
-      "titre": "l'amendement n° 220 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "169",
-      "pour": "52",
-      "contre": "117",
-      "abstentions": "0",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10439",
-      "titre": "l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "165",
-      "pour": "98",
-      "contre": "42",
-      "abstentions": "25",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10436",
-      "titre": "l'amendement n° 217 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "160",
-      "pour": "40",
-      "contre": "105",
-      "abstentions": "15",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10446",
-      "titre": "l'amendement n° 167 de M. Tavernier et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "167",
-      "pour": "56",
-      "contre": "108",
-      "abstentions": "3",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10441",
-      "titre": "l'amendement n° 117 de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "165",
-      "pour": "75",
-      "contre": "77",
-      "abstentions": "13",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10451",
-      "titre": "l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "151",
-      "pour": "89",
-      "contre": "27",
-      "abstentions": "35",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10454",
-      "titre": "l'amendement n° 121 de Mme Bentorki de suppression de l'article 2 bis du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "130",
-      "pour": "23",
-      "contre": "103",
-      "abstentions": "4",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10432",
-      "titre": "l'amendement n° 151 de M. Tavernier et l'amendement identique suivant à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "105",
-      "pour": "33",
-      "contre": "72",
-      "abstentions": "0",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10450",
-      "titre": "le sous-amendement n° 307 de M. Duparay à l'amendement n° 113 de M. Jean-René Cazeneuve à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "165",
-      "pour": "28",
-      "contre": "71",
-      "abstentions": "66",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10442",
-      "titre": "l'amendement n° 118 (rect.) de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "167",
-      "pour": "70",
-      "contre": "91",
-      "abstentions": "6",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10429",
-      "titre": "l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "489",
-      "pour": "325",
-      "contre": "159",
-      "abstentions": "5",
-      "nonVotants": "2"
-    },
-    {
-      "numero": "10447",
-      "titre": "l'amendement n° 185 de M. Peu et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "159",
-      "pour": "34",
-      "contre": "124",
-      "abstentions": "1",
       "nonVotants": "1"
     }
   ]

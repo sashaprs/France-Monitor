@@ -1,60 +1,6 @@
 {
-  "updatedAt": "2026-12-17T04:49:33.856Z",
+  "updatedAt": "2026-12-17T10:50:34.926Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31165",
-      "titre": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T08:00:00.000Z",
-      "dateFin": "2026-12-14T13:20:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUSNR5L17S2027IDS31170",
-      "titre": "Discussion",
-      "type": "seance_type",
-      "dateDebut": "2026-12-14T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Sénat",
-      "organisateur": "PO78718"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462040",
-      "titre": "audition, ouverte à la presse, de M. Georges Fotinos, ancien inspecteur d’académie-inspecteur pédagogique régional (IA-IPR), chargé de mission d’inspection générale.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T09:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462056",
-      "titre": "Ministère de la justice – service statistique ministériel de la justice – M. Pascal Chevalier, chef du service, et M. Thierry Ziliotto, chef du bureau des études, de l’évaluation et de la communication",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T09:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887433"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462041",
-      "titre": "audition, ouverte à la presse, de M. Jean-Pierre Bellon, président du Centre de ressources et d’études systémiques contre les intimidations scolaires (ReSIS), Mmes Marie Quartier, directrice générale, et Camille Eudier-Blaizot, responsable de la communication et des partenariats.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T10:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884520"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462057",
-      "titre": "Ministère de l’enseignement supérieur, de la recherche et de l’espace – Direction générale de l'enseignement supérieur et de l'insertion professionnelle (Dgesip) – Mme Hélène Caplat-Lancry, cheffe de service de l’offre de formation et de la vie étudiante, et M. Charles Duportail, sous-directeur de la vie étudiante et des enjeux sociétaux",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-14T10:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887433"
-    },
     {
       "uid": "RUANR5L17S2027IDC462042",
       "titre": "audition, ouverte à la presse, du rectorat de l'académie de Nice, MM Jean-Claude Nicolas, chef du pôle Valeurs de la République, et Michaël Masson, conseiller technique sécurité et chef des équipes mobiles académiques de sécurité.",

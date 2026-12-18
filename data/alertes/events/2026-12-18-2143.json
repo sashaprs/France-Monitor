@@ -1,0 +1,16 @@
+{
+ "genere_le": "2026-12-18T21:43:39.712Z",
+ "evenements": [
+  {
+   "id": "odj:8524b045acfc792b",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-18T21:43:39.712Z",
+   "titre": "À l'ordre du jour — Lois : DLR5L15N37121",
+   "detail": "mercredi 6 janvier à 15:00 · Examen du texte",
+   "url": null,
+   "dossier_id": "DLR5L15N37121",
+   "texte_matchable": "Examen du texte Lois",
+   "profils": []
+  }
+ ]
+}

@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-18T07:47:53.914Z",
+  "updatedAt": "2026-12-18T10:24:22.549Z",
   "reunions": [
-    {
-      "uid": "RUSNR5L17S2027IDS31183",
-      "titre": "Discussion",
-      "type": "seance_type",
-      "dateDebut": "2026-12-15T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Sénat",
-      "organisateur": "PO78718"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462055",
-      "titre": "nomination du bureau ;",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T08:30:00.000Z",
-      "dateFin": "2026-12-15T09:00:00.000Z",
-      "lieu": "au Sénat, 15 rue de Vaugirard, Paris 6e, en salle 213 (commission des affaires sociales)",
-      "organisateur": "PO889814"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462064",
-      "titre": "audition de Google et YouTube – M. Arnaud Vergnes et Mme Sarah Cledy, responsables des affaires publiques et institutionnelles.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T08:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6550 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO883902"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461841",
-      "titre": "Audition de Son Exc. M. Alexis Loyer, ambassadeur de France à Maurice",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-15T10:00:00.000Z",
-      "dateFin": "2026-12-15T11:00:00.000Z",
-      "lieu": "salle 4088 ODG",
-      "organisateur": "PO851633"
-    },
     {
       "uid": "RUANR5L17S2027IDC462091",
       "titre": "audition du Général de division Benoît Aumonnier, adjoint au commandant du Commandement du combat futur.",
@@ -675,6 +639,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUSNR5L17S2027IDS31185",
+      "titre": "Discussion",
+      "type": "seance_type",
+      "dateDebut": "2026-12-17T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Sénat",
+      "organisateur": "PO78718"
     },
     {
       "uid": "RUANR5L17S2027IDC462123",

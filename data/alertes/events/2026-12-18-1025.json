@@ -1,0 +1,27 @@
+{
+ "genere_le": "2026-12-18T10:25:08.958Z",
+ "evenements": [
+  {
+   "id": "odj:ef810ecaf3f5f826",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-18T10:25:08.958Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55446",
+   "detail": "vendredi 18 décembre à 16:00 · Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLFSS pour 2027)",
+   "url": null,
+   "dossier_id": "DLR5L17N55446",
+   "texte_matchable": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLFSS pour 2027) Assemblée",
+   "profils": []
+  },
+  {
+   "id": "odj:1dd904dce04dc025",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-18T10:25:08.958Z",
+   "titre": "À l'ordre du jour de la séance publique : DLR5L17N55447",
+   "detail": "vendredi 18 décembre à 16:00 · Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLF pour 2027)",
+   "url": null,
+   "dossier_id": "DLR5L17N55447",
+   "texte_matchable": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLF pour 2027) Assemblée",
+   "profils": []
+  }
+ ]
+}

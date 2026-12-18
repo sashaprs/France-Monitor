@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:14:35.562Z",
+  "updatedAt": "2026-12-18T07:47:53.914Z",
   "reunions": [
     {
       "uid": "RUSNR5L17S2027IDS31183",
@@ -780,7 +780,7 @@
       "titre": "table ronde, dans le cadre des travaux d’enquête menés sur les événements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958), regroupant les organisations syndicales de la police suivants :",
       "type": "reunionCommission_type",
       "dateDebut": "2026-12-17T14:30:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-17T17:00:00.000Z",
       "lieu": "Salle Lamartine – 101 rue de l'Université, 1er sous-sol",
       "organisateur": "PO59051"
     },
@@ -1154,6 +1154,15 @@
       "organisateur": "PO59047"
     },
     {
+      "uid": "RUANR5L17S2027IDC462160",
+      "titre": "réunion décentralisée au Ministère des Armées et des Anciens combattants à Balard avec dépose d’une gerbe au monument aux Morts pour la France en opérations extérieurs (OPEX).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Déplacement",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462149",
       "titre": "audition de M. Jean-François Loiseau, président de l’Association nationale des industries alimentaires (Ania).",
       "type": "reunionCommission_type",
@@ -1334,6 +1343,15 @@
       "organisateur": "PO838901"
     },
     {
+      "uid": "RUANR5L17S2027IDC462161",
+      "titre": "en raison d’une rencontre avec une délégation de parlementaires britanniques de la chambre des communes et de la chambre des lords, à laquelle tous les commissaires sont conviés avec leurs homologues du Sénat, il n’y aura pas de réunion formelle de la commission.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-20T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462144",
       "titre": "table ronde, ouverte à la presse, sur les enseignements de la 31ème conférence des parties (COP31) sur le climat, qui s’est tenue du 9 au 22 novembre 2026 à Antalya, et sur les perspectives de la COP32, prévue du 8 au 19 novembre 2027 à Addis-Abeba.",
       "type": "reunionCommission_type",
@@ -1460,6 +1478,15 @@
       "organisateur": "PO59047"
     },
     {
+      "uid": "RUANR5L17S2027IDC462162",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information flash sur le contrôle de l’application des lois relevant de la compétence de la commission de la défense (M. Jean-Michel Jacques, président ; M. Matthieu Bloch et Mme Geneviève Darrieussecq, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462146",
       "titre": "examen, ouvert à la presse, et vote sur le projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et l’Organisation internationale pour les aides à la navigation maritime relatif au siège de l’organisation (sous réserve de son dépôt) (Mme Dieynaba Diop, rapporteure).",
       "type": "reunionCommission_type",
@@ -1476,6 +1503,15 @@
       "dateFin": null,
       "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
       "organisateur": "PO59047"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462163",
+      "titre": "examen pour avis, ouvert à la presse, du projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République des Fidji concernant la coopération en matière de défense et le statut des forces (sous réserve de son dépôt) (M. Bastien Lachaud, rapporteur).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-27T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
     },
     {
       "uid": "RUANR5L17S2027IDC462143",
@@ -1505,6 +1541,33 @@
       "organisateur": "PO854354"
     },
     {
+      "uid": "RUANR5L17S2027IDC462164",
+      "titre": "audition, à huis clos, du général de corps d’armée Patrick Justel, directeur du renseignement militaire (DRM), sur l’actualité géostratégique.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-03T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462165",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information sur l’avenir des hélicoptères (M. Édouard Bénard et Mme Josy Poueyto, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-03T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462166",
+      "titre": "Pas de réunion de la commission en raison de divers déplacements à l'étranger de membres de la commission.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-10T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Déplacement",
+      "organisateur": "PO59046"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462129",
       "titre": "Examen des conclusions de l’audition publique sur :\r• Les impacts de l’IA sur la recherche scientifique (rapporteurs : Joël Bruneau, député, et Vincent Louault, sénateur)\rExamen de trois notes scientifiques :\r• La vérification en ligne de l’âge des internautes (rapporteurs : Alexandre Sabatou, député, et David Ros, sénateur)\r• Les nouvelles technologies d’exploitation minière (rapporteurs : Gérard Leseul et Olga Givernet, députés, et Martine Berthet, sénatrice)\r• Les impacts environnementaux et sanitaires de l’acétamipride (rapporteurs : Emeric Salmon, député, et Michaël Weber, sénateur)",
       "type": "reunionCommission_type",
@@ -1521,6 +1584,42 @@
       "dateFin": null,
       "lieu": "salon Gabriel (101 rue de l'Université)",
       "organisateur": "PO854354"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462167",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information sur l’ouverture de la voie du Nord et les enjeux de défense (MM. Emmanuel Fernandes et Karl Olive, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-17T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462168",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information « Préparer le conflit de demain : du MCO de contrat au MCO de combat » (M. Thomas Gassilloud et Mme Marie Récalde, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-17T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462169",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information sur les drones et la lutte anti-drones (Mmes Catherine Hervieu et Corinne Vignon, rapporteures).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-24T08:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462170",
+      "titre": "examen, ouvert à la presse, des conclusions de la mission d’information sur l’avenir de l’industrie terrestre en Europe (MM. Laurent Jacobelli et Jean-Louis Thiériot, rapporteurs).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-02-24T10:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 4123 –  9 rue de Bourgogne, 1er étage",
+      "organisateur": "PO59046"
     },
     {
       "uid": "RUANR5L17S2027IDC462130",

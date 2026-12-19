@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-19T19:37:18.012Z",
+  "updatedAt": "2026-12-19T22:48:03.432Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC461935",
-      "titre": "éventuellement, suite de l’ordre du jour de l’après-midi.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T20:00:00.000Z",
-      "dateFin": null,
-      "lieu": "6ème Bureau – Palais Bourbon, 1er étage",
-      "organisateur": "PO59051"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31130",
-      "titre": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-      "type": "seance_type",
-      "dateDebut": "2026-12-16T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461877",
-      "titre": "éventuellement, suite de l’examen projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche (n° 2518) (Mme Danielle Brulebois et M. Jean-Luc Fugit, rapporteurs).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO419610"
-    },
     {
       "uid": "RUANR5L17S2027IDC462086",
       "titre": "audition de Mme Anne-Cécile Rigail, cheffe du service des risques technologiques, et M. Guillaume Gay, adjoint à la cheffe du bureau du sol et du sous-sol, direction générale de la prévention des risques (DGPR), ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature.",

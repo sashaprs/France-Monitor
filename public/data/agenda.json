@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:24:33.681Z",
+  "updatedAt": "2026-12-19T15:41:24.716Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC462105",
-      "titre": "M. Pierre Cordier, député",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T15:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Salle 6549 – Palais Bourbon, 2ème étage",
-      "organisateur": "PO888915"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462110",
-      "titre": "audition du Général de division Philippe Le Carff, sous-chef d'état-major « plans et programmes » de l’État-Major de l’armée de Terre.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T15:30:00.000Z",
-      "dateFin": "2026-12-16T16:30:00.000Z",
-      "lieu": "Salle 7042 – 103 rue de l'Université, 2ème sous-sol",
-      "organisateur": "PO880826"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461871",
-      "titre": "audition conjointe, ouverte à la presse, de M. Stéphane Troussel, président du conseil départemental de la Seine-Saint-Denis et de M. Olivier Veber, directeur général des services du département, ainsi que de M. Olivier Amrane, président du conseil départemental de l’Ardèche.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T15:35:00.000Z",
-      "dateFin": "2026-12-16T16:30:00.000Z",
-      "lieu": "Salle 6241 – Palais Bourbon, 2ème sous-sol",
-      "organisateur": "PO884567"
-    },
     {
       "uid": "RUANR5L17S2027IDC462061",
       "titre": "-Table ronde de syndicats de magistrats :",

@@ -1,0 +1,49 @@
+{
+ "genere_le": "2026-12-19T09:55:47.842Z",
+ "evenements": [
+  {
+   "id": "scrutin:10503",
+   "type": "resultat_scrutin",
+   "date": "2026-12-19T09:55:47.842Z",
+   "titre": "Scrutin n° 10503 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 114 députés.",
+   "detail": "119 pour · 0 contre · 0 abstentions (2026-12-18)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10503",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 114 députés.",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10504",
+   "type": "resultat_scrutin",
+   "date": "2026-12-19T09:55:47.842Z",
+   "titre": "Scrutin n° 10504 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "detail": "149 pour · 0 contre · 0 abstentions (2026-12-18)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10504",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10505",
+   "type": "resultat_scrutin",
+   "date": "2026-12-19T09:55:47.842Z",
+   "titre": "Scrutin n° 10505 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+   "detail": "120 pour · 0 contre · 0 abstentions (2026-12-18)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10505",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+   "profils": []
+  },
+  {
+   "id": "scrutin:10506",
+   "type": "resultat_scrutin",
+   "date": "2026-12-19T09:55:47.842Z",
+   "titre": "Scrutin n° 10506 : la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "detail": "142 pour · 0 contre · 0 abstentions (2026-12-18)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10506",
+   "dossier_id": null,
+   "texte_matchable": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+   "profils": []
+  }
+ ]
+}

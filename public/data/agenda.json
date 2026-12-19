@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:22:27.459Z",
+  "updatedAt": "2026-12-19T04:02:49.319Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDFL462030",
@@ -609,7 +609,7 @@
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
       "type": "seance_type",
       "dateDebut": "2026-12-18T15:00:00.000Z",
-      "dateFin": null,
+      "dateFin": "2026-12-18T20:20:00.000Z",
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
     },
@@ -714,7 +714,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462078",
-      "titre": "-examen de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (n°2479) (M. Jean Terlier, rapporteur) ;\r-examen de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale (n°3342) (M. Ludovic Mendes, rapporteur) ;\r-examen, en application de l’article 88 du Règlement, des amendements à :\r&#8722;la proposition de loi visant à réprimer les « gens du voyage » de façon discriminatoire (n°2163) (M. Xavier Albertini, rapporteur) ;\r&#8722;la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques (n° 880) (M. Henri\rAlfandari, rapporteur) ;\r&#8722;la proposition de loi visant à simplifier le régime des nullités en procédure pénale (n° 3234) (M. Laurent Marcangeli, rapporteur) ;\r&#8722;la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants (n° 3515) (Mme Agnès Firmin Le Bodo, rapporteure).",
+      "titre": "- examen de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire (n°2479) (M. Jean Terlier, rapporteur) ;\r- examen de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale (n°3342) (M. Ludovic Mendes, rapporteur) ;\r- examen, en application de l’article 88 du Règlement, des amendements à :\r- la proposition de loi visant à réprimer les « gens du voyage » de façon discriminatoire (n°2163) (M. Xavier Albertini, rapporteur) ;\r- la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques (n° 880) (M. Henri\rAlfandari, rapporteur) ;\r- la proposition de loi visant à simplifier le régime des nullités en procédure pénale (n° 3234) (M. Laurent Marcangeli, rapporteur) ;\r- la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants (n° 3515) (Mme Agnès Firmin Le Bodo, rapporteure).",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T08:00:00.000Z",
       "dateFin": null,
@@ -768,7 +768,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462176",
-      "titre": "table ronde, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958), regroupant les représentants des mouvements lycéens et étudiants suivants :\r•union syndicale lycéenne (USL) ;\r•les lycéens ! ;\r•renouveau lycéen ;\r•union nationale des étudiants de France (UNEF) ;\r•union étudiante ;\r•fédérations des associations générales étudiantes (FAGE).",
+      "titre": "table ronde, dans le cadre des travaux d’enquête menés sur les évènements liés aux manifestations du 17 octobre 2026 (article 5 ter de l’ordonnance n° 58-1100 du 17 novembre 1958), regroupant les représentants des mouvements lycéens et étudiants suivants :",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T14:00:00.000Z",
       "dateFin": null,

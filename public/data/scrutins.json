@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-18T23:22:25.531Z",
+  "updatedAt": "2026-12-19T04:02:48.216Z",
   "scrutins": [
+    {
+      "numero": "10503",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 114 députés.",
+      "date": "2026-12-18",
+      "sort": null,
+      "nombreVotants": "119",
+      "pour": "119",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10504",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "date": "2026-12-18",
+      "sort": null,
+      "nombreVotants": "149",
+      "pour": "149",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10505",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés.",
+      "date": "2026-12-18",
+      "sort": null,
+      "nombreVotants": "120",
+      "pour": "120",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
+    {
+      "numero": "10506",
+      "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+      "date": "2026-12-18",
+      "sort": null,
+      "nombreVotants": "142",
+      "pour": "142",
+      "contre": "0",
+      "abstentions": "0",
+      "nonVotants": "1"
+    },
     {
       "numero": "10474",
       "titre": "l'amendement n° 288 de M. Jean-René Cazeneuve à l'article 6 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
@@ -505,50 +549,6 @@
       "pour": "30",
       "contre": "75",
       "abstentions": "1",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10458",
-      "titre": "l'amendement n° 224 de Mme Nosbé à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "112",
-      "pour": "33",
-      "contre": "79",
-      "abstentions": "0",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10443",
-      "titre": "l'amendement n° 219 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "165",
-      "pour": "37",
-      "contre": "127",
-      "abstentions": "1",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10445",
-      "titre": "l'amendement n° 221 de Mme Bentorki à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "167",
-      "pour": "37",
-      "contre": "115",
-      "abstentions": "15",
-      "nonVotants": "1"
-    },
-    {
-      "numero": "10453",
-      "titre": "l'amendement n° 120 de M. Piquemal et l'amendement identique suivant de suppression de l'article 2 bis C du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
-      "date": "2026-12-15",
-      "sort": null,
-      "nombreVotants": "133",
-      "pour": "30",
-      "contre": "91",
-      "abstentions": "12",
       "nonVotants": "1"
     }
   ]

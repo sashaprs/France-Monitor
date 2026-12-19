@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:41:24.716Z",
+  "updatedAt": "2026-12-19T19:32:07.320Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC462061",
-      "titre": "-Table ronde de syndicats de magistrats :",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T15:45:00.000Z",
-      "dateFin": null,
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO887433"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC461870",
-      "titre": "audition, à strict huis clos, de M. Jean-Noël Barrot, ministre de l’Europe et des affaires étrangères, sur la situation internationale.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T16:05:00.000Z",
-      "dateFin": "2026-12-16T17:45:00.000Z",
-      "lieu": "Salle 4223 – Commission des affaires étrangères,  9 rue de Bourgogne, 2ème étage",
-      "organisateur": "PO59047"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462089",
-      "titre": "audition de Son Excellence M. Sylvain Riquier, ambassadeur de France au Cameroun.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T17:00:00.000Z",
-      "dateFin": "2026-12-16T18:00:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO885535"
-    },
-    {
-      "uid": "RUANR5L17S2027IDC462068",
-      "titre": "éventuellement, examen, en lecture définitive, du projet de loi de finances pour 2027, sous réserve de sa transmission par le Sénat (M. Philippe Juvin, rapporteur général).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-16T18:20:00.000Z",
-      "dateFin": "2026-12-16T19:05:00.000Z",
-      "lieu": "Salle 6350 – Palais Bourbon, 1er étage",
-      "organisateur": "PO59048"
-    },
     {
       "uid": "RUANR5L17S2027IDC461935",
       "titre": "éventuellement, suite de l’ordre du jour de l’après-midi.",

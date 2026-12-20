@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-20T19:51:29.553Z",
+  "updatedAt": "2026-12-20T23:05:52.632Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31133",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-      "type": "seance_type",
-      "dateDebut": "2026-12-17T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDC462090",
       "titre": "table ronde de représentants de cabinets spécialisés dans le domaine de la mobilité internationale avec M. Jean-Baptiste Bohl, chef de service Welcome Office-Legal Expertise et Mmes Violaine Jaussaud, Vialto société d’avocats, Elsa Guillais, Fragomen et Nathalie Leroy, Inexpat.",

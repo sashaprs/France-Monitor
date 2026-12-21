@@ -1,0 +1,27 @@
+{
+ "genere_le": "2026-12-21T20:56:30.397Z",
+ "evenements": [
+  {
+   "id": "odj:e2fe9dca6f70fcde",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-21T20:56:30.397Z",
+   "titre": "À l'ordre du jour de la séance publique : Proposition de loi organique portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+   "detail": "lundi 11 janvier à 16:00 · Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps jud…",
+   "url": null,
+   "dossier_id": "DLR5L17N53225",
+   "texte_matchable": "Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps jud… Assemblée Proposition de loi organique portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+   "profils": []
+  },
+  {
+   "id": "odj:1ed8cbf33d463956",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-21T20:56:30.397Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "detail": "lundi 11 janvier à 16:00 · Discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "url": null,
+   "dossier_id": "DLR5L17N53096",
+   "texte_matchable": "Discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres Assemblée Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "profils": []
+  }
+ ]
+}

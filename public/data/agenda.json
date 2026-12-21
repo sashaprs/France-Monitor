@@ -1,33 +1,6 @@
 {
-  "updatedAt": "2026-12-21T12:38:35.919Z",
+  "updatedAt": "2026-12-21T20:55:11.458Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDS31136",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-      "type": "seance_type",
-      "dateDebut": "2026-12-18T14:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31135",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-      "type": "seance_type",
-      "dateDebut": "2026-12-18T15:00:00.000Z",
-      "dateFin": "2026-12-18T20:20:00.000Z",
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
-    {
-      "uid": "RUANR5L17S2027IDS31137",
-      "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-      "type": "seance_type",
-      "dateDebut": "2026-12-18T20:30:00.000Z",
-      "dateFin": null,
-      "lieu": "Assemblée nationale",
-      "organisateur": "PO838901"
-    },
     {
       "uid": "RUANR5L17S2027IDC462179",
       "titre": "déplacement à Villacoublay et audition du général Éric Espinal, commandant des forces aériennes de la gendarmerie nationale.",
@@ -36,6 +9,15 @@
       "dateFin": "2026-12-21T15:00:00.000Z",
       "lieu": "Déplacement",
       "organisateur": "PO880730"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462180",
+      "titre": "table ronde d'experts économistes.",
+      "type": "reunionCommission_type",
+      "dateDebut": "2026-12-21T14:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO888178"
     },
     {
       "uid": "RUANR5L17S2027IDC462178",

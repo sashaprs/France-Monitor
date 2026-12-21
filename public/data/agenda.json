@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-21T11:36:52.836Z",
+  "updatedAt": "2026-12-21T12:38:35.919Z",
   "reunions": [
-    {
-      "uid": "RUANR5L17S2027IDC462090",
-      "titre": "table ronde de représentants de cabinets spécialisés dans le domaine de la mobilité internationale avec M. Jean-Baptiste Bohl, chef de service Welcome Office-Legal Expertise et Mmes Violaine Jaussaud, Vialto société d’avocats, Elsa Guillais, Fragomen et Nathalie Leroy, Inexpat.",
-      "type": "reunionCommission_type",
-      "dateDebut": "2026-12-18T12:30:00.000Z",
-      "dateFin": "2026-12-18T14:00:00.000Z",
-      "lieu": "Visioconférence sans salle",
-      "organisateur": "PO885535"
-    },
     {
       "uid": "RUANR5L17S2027IDS31136",
       "titre": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
@@ -228,7 +219,7 @@
     },
     {
       "uid": "RUANR5L17S2027IDC462157",
-      "titre": "Ministère de la justice, Direction des affaires criminelles et des grâces (DACG) – M. Jean-Cédric Gaux, sous-directeur de la justice pénale générale",
+      "titre": "Ministère de la justice, Direction des affaires criminelles et des grâces (DACG) – Mme Maud Gauthier, adjointe du sous-directeur de la justice pénale.",
       "type": "reunionCommission_type",
       "dateDebut": "2027-01-06T15:00:00.000Z",
       "dateFin": null,
@@ -425,15 +416,6 @@
       "organisateur": "PO59051"
     },
     {
-      "uid": "RUANR5L17S2027IDC462160",
-      "titre": "réunion décentralisée au Ministère des Armées et des Anciens combattants à Balard avec dépose d’une gerbe au monument aux Morts pour la France en opérations extérieurs (OPEX).",
-      "type": "reunionCommission_type",
-      "dateDebut": "2027-01-13T08:00:00.000Z",
-      "dateFin": null,
-      "lieu": "Déplacement",
-      "organisateur": "PO59046"
-    },
-    {
       "uid": "RUANR5L17S2027IDC462149",
       "titre": "audition de M. Jean-François Loiseau, président de l’Association nationale des industries alimentaires (Ania).",
       "type": "reunionCommission_type",
@@ -459,6 +441,15 @@
       "dateFin": null,
       "lieu": "Salle 6351 – Palais Bourbon, 1ème étage",
       "organisateur": "PO420120"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462160",
+      "titre": "réunion décentralisée au Ministère des Armées et des Anciens combattants à Balard avec dépose d’une gerbe au monument aux Morts pour la France en opérations extérieurs (OPEX).",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-13T08:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Déplacement",
+      "organisateur": "PO59046"
     },
     {
       "uid": "RUANR5L17S2027IDC462134",

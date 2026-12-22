@@ -1,0 +1,38 @@
+{
+ "genere_le": "2026-12-22T18:57:22.645Z",
+ "evenements": [
+  {
+   "id": "odj:19286b228b3b13c2",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-22T18:57:22.645Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "detail": "mardi 12 janvier à 15:00 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "url": null,
+   "dossier_id": "DLR5L17N53096",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres Assemblée Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "profils": []
+  },
+  {
+   "id": "odj:16a507b60851eee3",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-22T18:57:22.645Z",
+   "titre": "À l'ordre du jour — Affaires culturelles et éducation : DLR5L17N55451",
+   "detail": "mardi 12 janvier à 16:30 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N55451",
+   "texte_matchable": "Examen du texte Affaires culturelles et éducation",
+   "profils": []
+  },
+  {
+   "id": "odj:5f81b550760c7923",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-22T18:57:22.645Z",
+   "titre": "À l'ordre du jour — Affaires européennes : Refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz",
+   "detail": "mardi 12 janvier à 16:30 · examen de la proposition de résolution européenne de M. Jordan Guitton et plusieurs de ses collègues visant à refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le…",
+   "url": null,
+   "dossier_id": "DLR5L17N55395",
+   "texte_matchable": "examen de la proposition de résolution européenne de M. Jordan Guitton et plusieurs de ses collègues visant à refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le… Affaires européennes Refuser l'extension du marché européen du carbone, dit SEQE, créant une nouvelle taxe sur les carburants, le chauffage au fioul et le gaz",
+   "profils": []
+  }
+ ]
+}

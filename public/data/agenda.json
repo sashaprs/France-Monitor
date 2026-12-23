@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:28:11.559Z",
+  "updatedAt": "2026-12-23T23:57:45.976Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC462179",
@@ -200,6 +200,15 @@
       "organisateur": "PO419610"
     },
     {
+      "uid": "RUANR5L17S2027IDC462183",
+      "titre": "table ronde :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-06T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO890943"
+    },
+    {
       "uid": "RUANR5L17S2027IDC462157",
       "titre": "Ministère de la justice, Direction des affaires criminelles et des grâces (DACG) – Mme Maud Gauthier, adjointe du sous-directeur de la justice pénale.",
       "type": "reunionCommission_type",
@@ -279,6 +288,15 @@
       "dateFin": null,
       "lieu": "Salle 6237 – Palais Bourbon, 2ème sous-sol",
       "organisateur": "PO884520"
+    },
+    {
+      "uid": "RUANR5L17S2027IDC462184",
+      "titre": "audition conjointe :",
+      "type": "reunionCommission_type",
+      "dateDebut": "2027-01-07T15:00:00.000Z",
+      "dateFin": null,
+      "lieu": "Visioconférence sans salle",
+      "organisateur": "PO890943"
     },
     {
       "uid": "RUANR5L17S2027IDC462174",

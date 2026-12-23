@@ -1,0 +1,49 @@
+{
+ "genere_le": "2026-12-23T11:16:16.227Z",
+ "evenements": [
+  {
+   "id": "odj:f54ecf93717b071d",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T11:16:16.227Z",
+   "titre": "À l'ordre du jour — Affaires étrangères : Approbation de la convention d'entraide judiciaire entre la France et les Seychelles",
+   "detail": "mercredi 13 janvier à 09:00 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N55336",
+   "texte_matchable": "Examen du texte Affaires étrangères Approbation de la convention d'entraide judiciaire entre la France et les Seychelles",
+   "profils": []
+  },
+  {
+   "id": "odj:6fea04a13a5cfe3d",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T11:16:16.227Z",
+   "titre": "À l'ordre du jour — Lois : Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme",
+   "detail": "mercredi 13 janvier à 09:00 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N54696",
+   "texte_matchable": "Examen du texte Lois Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme",
+   "profils": []
+  },
+  {
+   "id": "odj:9256029e8b04634e",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T11:16:16.227Z",
+   "titre": "À l'ordre du jour — Affaires culturelles et éducation : DLR5L15N38410",
+   "detail": "mercredi 13 janvier à 09:30 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L15N38410",
+   "texte_matchable": "Examen du texte Affaires culturelles et éducation",
+   "profils": []
+  },
+  {
+   "id": "odj:c6787b3a6161e56c",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T11:16:16.227Z",
+   "titre": "À l'ordre du jour — Affaires culturelles et éducation : Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "detail": "mercredi 13 janvier à 09:30 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Examen du texte Affaires culturelles et éducation Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  }
+ ]
+}

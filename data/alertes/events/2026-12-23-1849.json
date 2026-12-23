@@ -1,0 +1,49 @@
+{
+ "genere_le": "2026-12-23T18:49:57.276Z",
+ "evenements": [
+  {
+   "id": "odj:1055a6b73332fd01",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T18:49:57.276Z",
+   "titre": "À l'ordre du jour de la séance publique : Simplifier l'ouverture des débits de boissons en zone rurale",
+   "detail": "mercredi 13 janvier à 14:00 · Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à simplifier l'ouverture des débits de boisson en zone rurale",
+   "url": null,
+   "dossier_id": "DLR5L17N51453",
+   "texte_matchable": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à simplifier l'ouverture des débits de boisson en zone rurale Assemblée Simplifier l'ouverture des débits de boissons en zone rurale",
+   "profils": []
+  },
+  {
+   "id": "odj:defa9f7a4b5a51de",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T18:49:57.276Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "detail": "mercredi 13 janvier à 14:00 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "url": null,
+   "dossier_id": "DLR5L17N53096",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres Assemblée Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "profils": []
+  },
+  {
+   "id": "odj:6dabaa519f738af2",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T18:49:57.276Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "detail": "mercredi 13 janvier à 14:00 · Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+   "url": null,
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé Assemblée Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  },
+  {
+   "id": "odj:5235734645e683c7",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-23T18:49:57.276Z",
+   "titre": "À l'ordre du jour — Affaires européennes : Les actes d’agression et de répression commis par la Fédération de Russie",
+   "detail": "mercredi 13 janvier à 15:00 · Examen du texte (sous réserve)",
+   "url": null,
+   "dossier_id": "DLR5L17N55271",
+   "texte_matchable": "Examen du texte Affaires européennes Les actes d’agression et de répression commis par la Fédération de Russie",
+   "profils": []
+  }
+ ]
+}

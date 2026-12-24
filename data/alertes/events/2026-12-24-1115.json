@@ -1,0 +1,38 @@
+{
+ "genere_le": "2026-12-24T11:15:35.064Z",
+ "evenements": [
+  {
+   "id": "odj:a85c8747d08cf24d",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-24T11:15:35.064Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la ré…",
+   "detail": "jeudi 14 janvier à 09:00 · Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+   "url": null,
+   "dossier_id": "DLR5L17N53388",
+   "texte_matchable": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes Assemblée Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la ré…",
+   "profils": []
+  },
+  {
+   "id": "odj:3a04dc6616e7bc3c",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-24T11:15:35.064Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’é…",
+   "detail": "jeudi 14 janvier à 09:00 · Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la Républiqu…",
+   "url": null,
+   "dossier_id": "DLR5L17N53706",
+   "texte_matchable": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la Républiqu… Assemblée Projet de loi autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’é…",
+   "profils": []
+  },
+  {
+   "id": "odj:740d05f0f3f0b843",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-24T11:15:35.064Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "detail": "jeudi 14 janvier à 09:00 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+   "url": null,
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé Assemblée Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  }
+ ]
+}

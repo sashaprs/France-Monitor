@@ -1,0 +1,27 @@
+{
+ "genere_le": "2026-12-24T00:02:29.585Z",
+ "evenements": [
+  {
+   "id": "odj:0179df99c02b372a",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-24T00:02:29.585Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "detail": "mercredi 13 janvier à 21:30 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "url": null,
+   "dossier_id": "DLR5L17N53096",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres Assemblée Projet de loi relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+   "profils": []
+  },
+  {
+   "id": "odj:eed8b334d2edbeb0",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-24T00:02:29.585Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "detail": "mercredi 13 janvier à 21:30 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+   "url": null,
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé Assemblée Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  }
+ ]
+}

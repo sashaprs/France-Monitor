@@ -1,0 +1,16 @@
+{
+ "genere_le": "2026-12-25T18:30:37.748Z",
+ "evenements": [
+  {
+   "id": "odj:3d63078fabe22139",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-25T18:30:37.748Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "detail": "vendredi 15 janvier à 15:00 · Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+   "url": null,
+   "dossier_id": "DLR5L17N54344",
+   "texte_matchable": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé Assemblée Projet de loi relatif à la régulation de l'enseignement supérieur privé",
+   "profils": []
+  }
+ ]
+}

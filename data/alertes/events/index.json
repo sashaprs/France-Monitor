@@ -1,6 +1,12 @@
 {
  "lots": [
   {
+   "fichier": "2026-12-27-1100.json",
+   "genere_le": "2026-12-27T11:00:35.157Z",
+   "nb_evenements": 4462,
+   "nb_matches": 20
+  },
+  {
    "fichier": "2026-12-26-0000.json",
    "genere_le": "2026-12-26T00:00:14.854Z",
    "nb_evenements": 1,
@@ -172,12 +178,6 @@
    "fichier": "2026-12-09-1744.json",
    "genere_le": "2026-12-09T17:44:02.693Z",
    "nb_evenements": 237,
-   "nb_matches": 0
-  },
-  {
-   "fichier": "2026-12-09-0327.json",
-   "genere_le": "2026-12-09T03:27:34.945Z",
-   "nb_evenements": 432,
    "nb_matches": 0
   }
  ]

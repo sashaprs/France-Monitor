@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:38:08.067Z",
+  "updatedAt": "2026-12-28T23:41:44.135Z",
   "reunions": [
     {
       "uid": "RUANR5L17S2027IDC462155",
@@ -711,6 +711,15 @@
       "dateFin": null,
       "lieu": "Assemblée nationale",
       "organisateur": "PO838901"
+    },
+    {
+      "uid": "RUANR5L17S2027IDFL462201",
+      "titre": "1/ Audition du M. Thierry DUBOIS, Président du CNETh (Conseil National des Établissements Thermaux).Cette audition sera l’occasion d’aborder plusieurs sujets d’actualité pour la filière thermale.- Faire le point sur les débats budgétaires récents, notamment sur la menace d’un transfert de la prise en charge des cures thermales de l’Assurance maladie vers les complémentaires santé ;- Échanger sur la situation actuelle du thermalisme, notamment sur le niveau des réservations pour la prochaine saison et les éventuelles conséquences de la séquence budgétaire sur l’activité des établissements ;- Faire un point sur l’évaluation de la Haute Autorité de Santé (HAS), actuellement en cours.",
+      "type": "reunionInitParlementaire_type",
+      "dateDebut": "2027-01-26T12:30:00.000Z",
+      "dateFin": null,
+      "lieu": "Salle 7042",
+      "organisateur": "PO854364"
     },
     {
       "uid": "RUANR5L17S2027IDC462142",

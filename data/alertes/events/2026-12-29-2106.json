@@ -1,0 +1,27 @@
+{
+ "genere_le": "2026-12-29T21:06:49.799Z",
+ "evenements": [
+  {
+   "id": "odj:9220ad2a126eeca0",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-29T21:06:49.799Z",
+   "titre": "À l'ordre du jour de la séance publique : Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "detail": "mardi 19 janvier à 15:00 · Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "url": null,
+   "dossier_id": "DLR5L17N55122",
+   "texte_matchable": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire Assemblée Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+   "profils": []
+  },
+  {
+   "id": "odj:7df123f4f44d88a9",
+   "type": "inscription_ordre_du_jour",
+   "date": "2026-12-29T21:06:49.799Z",
+   "titre": "À l'ordre du jour de la séance publique : Moderniser et simplifier la protection juridique des majeurs",
+   "detail": "mardi 19 janvier à 15:00 · Sous réserve de sa transmission, discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+   "url": null,
+   "dossier_id": "DLR5L17N52958",
+   "texte_matchable": "Sous réserve de sa transmission, discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme Assemblée Moderniser et simplifier la protection juridique des majeurs",
+   "profils": []
+  }
+ ]
+}
